@@ -1,0 +1,321 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Wer durfte mitbestimmen?
+  en: Who could have a say?
+description:
+  de: "Wer in Athen mitbestimmen durfte und wer nicht: Bürger, Frauen, Fremde und Sklaven."
+  en: "Who could have a say in Athens and who could not: citizens, women, foreigners and slaves."
+competencies:
+  - buerger-und-nichtbuerger
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Einstieg
+      en: Start
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Wer durfte in Athen mitbestimmen, und wer nicht? Du bist wieder auf der Agora. Dort
+            stehen vier Menschen. Alle vier sind **erfunden**, gestützt auf das, was wir aus Quellen wissen. Frag dich bei jedem:
+            Darf er oder sie in der Volksversammlung abstimmen?"
+          en:
+            "On this page you learn: Who could have a say in Athens, and who could not? You are on the agora again. Four people
+            stand there. All four are **invented**, based on what we know from sources. Ask yourself about each one: may he or
+            she vote in the assembly?"
+      - type: labelled-figure
+        image: images/agora.svg
+        alt:
+          de:
+            "Zeichnung der Agora von Athen mit einer langen Säulenhalle im Hintergrund und vier Menschen davor, von links nach
+            rechts: ein Mann im weißen Mantel (1), eine Frau im roten Kleid mit einem Wasserkrug (2), ein Mann mit Reisehut und
+            grünem Gewand (3) und ein Mann in grauer, einfacher Kleidung mit einer Last (4)."
+          en:
+            "Drawing of the agora of Athens with a long colonnade in the background and four people in front, from left to right:
+            a man in a white cloak (1), a woman in a red dress with a water jug (2), a man with a travelling hat and green clothes
+            (3) and a man in plain grey clothes carrying a load (4)."
+        legend: true
+        labels:
+          - marker: "1"
+            x: 18
+            y: 70
+            text:
+              de: Demetrios, Bürger (erfunden)
+              en: Demetrios, citizen (invented)
+          - marker: "2"
+            x: 42
+            y: 70
+            text:
+              de: Melitta, Frau eines Bürgers (erfunden)
+              en: Melitta, wife of a citizen (invented)
+          - marker: "3"
+            x: 68
+            y: 70
+            text:
+              de: Xenon, Metöke (erfunden)
+              en: Xenon, metic (invented)
+          - marker: "4"
+            x: 88
+            y: 72
+            text:
+              de: Manes, Sklave (erfunden)
+              en: Manes, slave (invented)
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+        caption:
+          de: Die Agora von Athen. Darstellung, keine Quelle.
+          en: The agora of Athens. A modern drawing, not a source.
+      - type: text
+        text:
+          de:
+            "**Demetrios** (Bürger, erfunden): „Ich bin Töpfer. Mein Vater war Athener, meine Mutter auch. Ich gehe zur Volksversammlung.“
+
+
+            **Melitta** (Frau eines Bürgers, erfunden): „Ich leite den Haushalt und gehe zu den Festen der Göttin. In die Volksversammlung
+            darf ich nicht.“
+
+
+            **Xenon** (Metöke, erfunden): „Ich bin aus Milet und lebe seit Jahren hier. Ich zahle eine Steuer und kämpfe im Heer.
+            Abstimmen darf ich nicht.“
+
+
+            **Manes** (Sklave, erfunden): „Ich gehöre meinem Herrn. Ich arbeite in seiner Werkstatt. Fragen musst du ihn.“"
+          en:
+            '**Demetrios** (citizen, invented): "I am a potter. My father was an Athenian, and my mother too. I go to the assembly."
+
+
+            **Melitta** (wife of a citizen, invented): "I run the household and go to the festivals of the goddess. I may not
+            go to the assembly."
+
+
+            **Xenon** (metic, invented): "I come from Miletus and have lived here for years. I pay a tax and fight in the army.
+            I may not vote."
+
+
+            **Manes** (slave, invented): "I belong to my master. I work in his workshop. You must ask him."'
+  - type: section
+    id: lernen
+    title:
+      de: Wer gehörte dazu?
+      en: Who belonged?
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Bürger** waren erwachsene Männer, deren Eltern beide Athener waren. Nur sie stimmten ab. Das war nur etwa jeder
+            Zehnte der Menschen in Attika, nach groben Schätzungen.
+
+
+            **Frauen** aus Bürgerfamilien galten als Bürgerinnen, aber sie hatten keine politischen Rechte. Sie leiteten den Haushalt
+            und hatten Aufgaben bei Festen.
+
+
+            **Metöken** waren Fremde, die in Athen frei lebten. Sie zahlten eine Steuer und dienten im Heer, durften aber nicht
+            abstimmen und kein Land kaufen.
+
+
+            **Sklaven** gehörten einem Besitzer wie eine Sache. Sie arbeiteten in Häusern, Werkstätten und Bergwerken. Sie hatten
+            keine Rechte."
+          en:
+            "**Citizens** were adult men whose parents were both Athenians. Only they voted. According to rough estimates this
+            was only about one in ten of the people in Attica.
+
+
+            **Women** from citizen families counted as citizens, but they had no political rights. They ran the household and
+            had tasks at festivals.
+
+
+            **Metics** were foreigners who lived in Athens as free people. They paid a tax and served in the army, but could not
+            vote or buy land.
+
+
+            **Slaves** belonged to an owner like a thing. They worked in houses, workshops and mines. They had no rights."
+      - type: definition
+        term:
+          de: Bürger
+          en: Citizen
+        explanation:
+          de: In Athen ist ein Bürger ein erwachsener Mann, dessen Eltern beide Athener sind. Nur Bürger durften abstimmen.
+          en: In Athens a citizen is an adult man whose parents are both Athenians. Only citizens could vote.
+      - type: definition
+        term:
+          de: Metöke
+          en: Metic
+        explanation:
+          de: Ein Metöke ist ein freier Fremder, der in Athen lebt. Er zahlt Steuern, darf aber nicht abstimmen.
+          en: A metic is a free foreigner living in Athens. He pays taxes but may not vote.
+      - type: definition
+        term:
+          de: Nichtbürger
+          en: Non-citizen
+        explanation:
+          de: "Nichtbürger sind alle, die nicht abstimmen durften: Frauen, Metöken und Sklaven."
+          en: "Non-citizens are all who could not vote: women, metics and slaves."
+      - type: table
+        caption:
+          de: Wer durfte was?
+          en: Who could do what?
+        rows:
+          - - de: Bürger
+              en: Citizens
+            - de: ja
+              en: "yes"
+            - de: ja
+              en: "yes"
+          - - de: Frauen
+              en: Women
+            - de: nein
+              en: "no"
+            - de: nein
+              en: "no"
+          - - de: Metöken
+              en: Metics
+            - de: nein
+              en: "no"
+            - de: ja
+              en: "yes"
+          - - de: Sklaven
+              en: Slaves
+            - de: nein
+              en: "no"
+            - de: nein
+              en: "no"
+        header:
+          - de: Gruppe
+            en: Group
+          - de: Abstimmen
+            en: Vote
+          - de: Im Heer
+            en: In the army
+        rowHeaders: true
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: gruppen
+        type: matching
+        text:
+          de: "Ordne zu: Zu welcher Gruppe gehört die Person?"
+          en: "Match: which group does the person belong to?"
+        pairs:
+          - left:
+              de: Ein Mann aus Milet, der seit Jahren in Athen lebt und Steuern zahlt
+              en: A man from Miletus who has lived in Athens for years and pays taxes
+            right:
+              de: Metöke
+              en: Metic
+          - left:
+              de: Ein Töpfer, dessen Eltern beide Athener sind
+              en: A potter whose parents are both Athenians
+            right:
+              de: Bürger
+              en: Citizen
+          - left:
+              de: Eine Frau aus einer Athener Familie, die den Haushalt leitet
+              en: A woman from an Athenian family who runs the household
+            right:
+              de: Frau ohne politische Rechte
+              en: Woman without political rights
+          - left:
+              de: Ein Mensch, der seinem Herrn gehört und im Bergwerk arbeitet
+              en: A person who belongs to his master and works in the mine
+            right:
+              de: Sklave
+              en: Slave
+        distractors:
+          - de: Stratege
+            en: General
+        explanation:
+          de: Die Gruppe entscheidet über die Rechte.
+          en: The group decides the rights.
+      - id: nicht-abstimmen
+        type: multiple-choice
+        text:
+          de: Wer durfte in der Volksversammlung nicht abstimmen? Wähle alles, was stimmt.
+          en: Who could not vote in the assembly? Choose everything that is true.
+        options:
+          - text:
+              de: Frauen
+              en: Women
+            correct: true
+            info:
+              de: Frauen hatten keine politischen Rechte.
+              en: Women had no political rights.
+          - text:
+              de: Metöken
+              en: Metics
+            correct: true
+            info:
+              de: Fremde durften nicht abstimmen, auch wenn sie lange da lebten.
+              en: Foreigners could not vote even after living there for long.
+          - text:
+              de: Sklaven
+              en: Slaves
+            correct: true
+            info:
+              de: Sie hatten keine Rechte.
+              en: They had no rights.
+          - text:
+              de: Bürger
+              en: Citizens
+            correct: false
+            info:
+              de: Bürger durften abstimmen.
+              en: Citizens could vote.
+        explanation:
+          de: Nur erwachsene Bürger stimmten ab.
+          en: Only adult citizens voted.
+      - id: zehn
+        type: number
+        text:
+          de: Von zehn Menschen in Attika durften nach groben Schätzungen etwa wie viele abstimmen?
+          en: According to rough estimates, about how many of ten people in Attica could vote?
+        answer: 1
+        tolerance: 0
+        unit:
+          de: von zehn
+          en: out of ten
+        mistakes:
+          - answer: 9
+            message:
+              de: Das wäre fast alle. In Athen durften nur die Bürger abstimmen.
+              en: That would be almost everyone. In Athens only the citizens could vote.
+        explanation:
+          de: Etwa einer von zehn.
+          en: About one in ten.
+      - id: urteil-demokratie
+        type: single-choice
+        text:
+          de: War Athen eine Demokratie? Wie lautet das Urteil?
+          en: Was Athens a democracy? What is the judgement?
+        options:
+          - text:
+              de: "Ja, aber nur für einen kleinen Teil der Menschen: die erwachsenen Bürger."
+              en: "Yes, but only for a small part of the people: the adult citizens."
+            correct: true
+            info:
+              de: Die Bürger bestimmten selbst mit, die anderen nicht.
+              en: The citizens had a say themselves, the others did not.
+          - text:
+              de: Ja, alle bestimmten mit.
+              en: Yes, everyone had a say.
+            correct: false
+            info:
+              de: Frauen, Metöken und Sklaven durften nicht.
+              en: Women, metics and slaves could not.
+          - text:
+              de: Nein, es war eine Monarchie.
+              en: No, it was a monarchy.
+            correct: false
+            info:
+              de: Es gab keinen König.
+              en: There was no king.
+        explanation:
+          de: Das Urteil nennt, wer mitbestimmen durfte und wer nicht.
+          en: The judgement names who could have a say and who could not.

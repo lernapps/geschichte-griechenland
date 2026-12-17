@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Das brauchst du hier: Epochen"
+  en: "What you need here: periods"
+description:
+  de: "Wiederholung: Wo liegt die Antike auf dem Zeitstrahl?"
+  en: "Recap: where do ancient times lie on the timeline?"
+recap:
+  - geschichte/epochen
+blocks:
+  - type: text
+    text:
+      de: "**Leitfrage dieses Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
+
+
+        Kannst du das schon? Du bist hier richtig, wenn du die Epochen kennst. Dazu gehört der Baustein „Epochen der Geschichte“.
+        Er sagt: Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige Reihenfolge bringen und
+        ungefähr datieren.
+
+
+        Die Antike beginnt mit den ersten Hochkulturen, zum Beispiel in Ägypten. Die Griechen leben in der Antike. Auf dem Zeitstrahl
+        siehst du, wo ihre Zeit liegt."
+      en:
+        '**Guiding question of this chapter: What held the Greeks together although they lived in many cities of their own?**
+
+
+        Do you know this already? You are in the right place if you know the periods. This belongs to the building block "Historical
+        periods". It says: I can put the periods prehistory, ancient times, the Middle Ages and modern times in the right order
+        and date them roughly.
+
+
+        Ancient times begin with the first great civilisations, for example in Egypt. The Greeks live in ancient times. The
+        timeline shows where their time lies.'
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: gross
+      abschnitt:
+        von: -800
+        bis: -30
+        name:
+          de: Griechenland
+          en: Greece
+      texte:
+        massstab:
+          de: "Maßstab: große Zeitleiste"
+          en: "Scale: the big timeline"
+        ur:
+          de: Ur­ge­schich­te
+          en: Pre­his­tory
+        antike:
+          de: Antike
+          en: Ancient times
+        mittelalter:
+          de: Mittel­alter
+          en: Middle Ages
+        neuzeit:
+          de: Neuzeit
+          en: Modern times
+        schrift:
+          de: ca. 3000 v. Chr.
+          en: about 3000 BC
+        christi:
+          de: Christi Geburt
+          en: Birth of Christ
+        heute:
+          de: heute
+          en: today
+        vChr:
+          de: v. Chr.
+          en: BC
+        ereignisse:
+          de: "Eingetragen:"
+          en: "Marked:"
+        davor:
+          de: "Davor schon eingetragen:"
+          en: "Already marked before:"
+        kaestchen:
+          de: Ein Kästchen ist ein Jahr.
+          en: One box is one year.
+        satz:
+          de: "Zeitstrahl: Griechenland von etwa 800 v. Chr. bis 30 v. Chr., mitten in der Antike. Davor liegt Ägypten."
+          en: "Timeline: Greece from about 800 BC to 30 BC, in the middle of ancient times. Egypt comes before."
+      frueher:
+        - name:
+            de: Ägypten
+            en: Egypt
+          jahr: -3000
+    nojs:
+      de:
+        "Zeitstrahl mit vier Epochen: Urgeschichte, Antike, Mittelalter, Neuzeit. Hervorgehoben ist Griechenland von etwa
+        800 v. Chr. bis 30 v. Chr. in der Antike. Davor schon eingetragen: Ägypten um 3000 v. Chr."
+      en:
+        "Timeline with four periods: prehistory, ancient times, the Middle Ages, modern times. Greece is highlighted from
+        about 800 BC to 30 BC within ancient times. Marked before: Egypt about 3000 BC."
+  - type: self-test
+    question:
+      de: Welche Epoche beginnt nach der Antike?
+      en: Which period begins after ancient times?
+    options:
+      - text:
+          de: Die Urgeschichte
+          en: Prehistory
+        correct: false
+        info:
+          de: Die Urgeschichte liegt vor der Antike.
+          en: Prehistory comes before ancient times.
+      - text:
+          de: Das Mittelalter
+          en: The Middle Ages
+        correct: true
+        info:
+          de: Die Reihenfolge ist Urgeschichte, Antike, Mittelalter, Neuzeit.
+          en: The order is prehistory, ancient times, the Middle Ages, modern times.
+      - text:
+          de: Die Neuzeit
+          en: Modern times
+        correct: false
+        info:
+          de: Die Neuzeit kommt erst nach dem Mittelalter.
+          en: Modern times only come after the Middle Ages.

@@ -1,0 +1,264 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Götter und Olympia
+  en: Gods and Olympia
+description:
+  de: Woran die Griechen glaubten und welche Rolle die Olympischen Spiele für sie spielten.
+  en: What the Greeks believed and what role the Olympic Games played for them.
+competencies:
+  - goetter-und-olympia
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Einstieg
+      en: Start
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Was hatten die Griechen gemeinsam, obwohl sie in vielen Poleis lebten? Zuerst eine
+            Quelle. Ein Athener sagt, was Griechen ausmacht."
+          en:
+            "On this page you learn: What did the Greeks have in common although they lived in many poleis? First a source.
+            An Athenian says what makes people Greek."
+      - type: quote
+        text:
+          de:
+            "Griechisch sein, das heißt: dasselbe Blut und dieselbe Sprache haben, gemeinsame Heiligtümer und Opfer und gleiche
+            Sitten."
+          en:
+            "Being Greek means: having the same blood and the same language, shared sanctuaries and sacrifices, and the same
+            customs."
+        origin:
+          author:
+            de: Herodot
+            en: Herodotus
+          work:
+            de: Historien 8,144, freie Übersetzung
+            en: Histories 8.144, free translation
+          year:
+            de: um 430 v. Chr.
+            en: um 430 BC
+        source:
+          de: Herodot, Historien 8,144, eigene freie Übersetzung
+          en: Herodotus, Histories 8.144, own free translation
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Herodot
+          en: Source card for Herodotus
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Eine Rede der Athener, die Herodot wiedergibt
+              en: A speech of the Athenians that Herodotus reports
+          - - de: Wer?
+              en: Who?
+            - de: Herodot, ein Geschichtsschreiber aus Halikarnassos
+              en: Herodotus, a historian from Halicarnassus
+          - - de: Wann?
+              en: When?
+            - de: um 430 v. Chr., über Ereignisse von 479 v. Chr.
+              en: about 430 BC, about events of 479 BC
+          - - de: Für wen?
+              en: For whom?
+            - de: Für ein griechisches Publikum
+              en: For a Greek audience
+          - - de: Warum?
+              en: Why?
+            - de: Herodot will erklären, warum Griechen zusammenhielten. Die Rede hat er vielleicht selbst gestaltet.
+              en: Herodotus wants to explain why Greeks held together. He may have shaped the speech himself.
+          - - de: Überrest oder Tradition?
+              en: Remains or tradition?
+            - de: "Tradition: abgeschriebene Handschriften"
+              en: "Tradition: copied manuscripts"
+        rowHeaders: true
+  - type: section
+    id: lernen
+    title:
+      de: Götter, Mythen und Spiele
+      en: Gods, myths and games
+    blocks:
+      - type: text
+        text:
+          de:
+            "Alle Griechen glaubten an dieselben Götter. Die wichtigsten wohnten nach dem Glauben auf dem Berg Olymp: **Zeus**
+            war der Herr des Himmels, **Hera** seine Frau, **Athene** die Göttin der Weisheit, **Poseidon** der Gott des Meeres,
+            **Apollon** der Gott des Lichts und der Musik. Von den Göttern erzählten **Mythen**. Das sind alte Geschichten, die
+            erklären, wie die Welt ist. Der Dichter **Homer** erzählte von Helden und Göttern.
+
+
+            Viele Poleis hatten ihre Schutzgöttin oder ihren Schutzgott: Athen zum Beispiel Athene. Und es gab Orte für alle,
+            etwa **Delphi**: Dort befragten Menschen aus ganz Griechenland das Orakel."
+          en:
+            "All Greeks believed in the same gods. The most important ones lived, so people believed, on Mount Olympus: **Zeus**
+            was lord of the sky, **Hera** his wife, **Athena** goddess of wisdom, **Poseidon** god of the sea, **Apollo** god
+            of light and music. **Myths** told of the gods. These are old stories that explain how the world is. The poet **Homer**
+            told of heroes and gods.
+
+
+            Many poleis had a protecting goddess or god: Athens, for example, had Athena. And there were places for everyone,
+            such as **Delphi**: people from all over Greece asked the oracle there."
+      - type: definition
+        term:
+          de: Mythos
+          en: Myth
+        explanation:
+          de: Ein Mythos ist eine alte Erzählung von Göttern und Helden, die erklärt, wie die Welt ist.
+          en: A myth is an old story of gods and heroes that explains how the world is.
+      - type: definition
+        term:
+          de: Orakel
+          en: Oracle
+        explanation:
+          de: Ein Orakel ist ein heiliger Ort, an dem Menschen die Götter um Rat fragen, und die Antwort, die sie bekommen.
+          en: An oracle is a holy place where people ask the gods for advice, and the answer they get.
+      - type: text
+        text:
+          de:
+            "Alle vier Jahre trafen sich Griechen in **Olympia** zu den Olympischen Spielen. Sie ehrten Zeus. Nach der Überlieferung
+            begannen sie im Jahr 776 v. Chr. Während der Spiele ruhten Kriege: Es galt ein heiliger Friede. Teilnehmen durften
+            freie Männer, die Griechisch sprachen. Sieger bekamen einen Kranz aus Olivenzweigen."
+          en:
+            "Every four years Greeks met at **Olympia** for the Olympic Games. They honoured Zeus. According to tradition they
+            began in 776 BC. During the games wars stopped: a holy peace applied. Free men who spoke Greek could take part. Winners
+            received a wreath of olive branches."
+      - type: table
+        caption:
+          de: Olympia damals und heute
+          en: Olympia then and now
+        rows:
+          - - de: Wer macht mit?
+              en: Who takes part?
+            - de: Freie Männer, die Griechisch sprechen
+              en: Free men who speak Greek
+            - de: Frauen und Männer aus fast allen Ländern der Welt
+              en: Women and men from almost all countries of the world
+          - - de: Wo?
+              en: Where?
+            - de: Immer in Olympia
+              en: Always at Olympia
+            - de: Jedes Mal in einer anderen Stadt
+              en: In a different city each time
+          - - de: Wofür?
+              en: What for?
+            - de: Zur Ehre von Zeus
+              en: To honour Zeus
+            - de: Sport und Wettkampf der Länder
+              en: Sport and competition between countries
+          - - de: Preis?
+              en: Prize?
+            - de: Ein Kranz aus Olivenzweigen
+              en: A wreath of olive branches
+            - de: Medaillen
+              en: Medals
+          - - de: Vor dem Spiel?
+              en: Before the games?
+            - de: Heiliger Friede in Griechenland
+              en: Holy peace in Greece
+            - de: Der Olympische Friede wird gefordert, aber Kriege gehen oft weiter
+              en: A peace is called for, but wars often go on
+        header:
+          - de: Frage
+            en: Question
+          - de: Damals
+            en: Then
+          - de: Heute
+            en: Today
+        rowHeaders: true
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: goetter
+        type: matching
+        text:
+          de: "Ordne zu: Wofür war der Gott oder die Göttin zuständig?"
+          en: "Match: what was the god or goddess responsible for?"
+        pairs:
+          - left:
+              de: Zeus
+              en: Zeus
+            right:
+              de: Himmel und Gewitter, Herr der Götter
+              en: Sky and thunder, lord of the gods
+          - left:
+              de: Athene
+              en: Athena
+            right:
+              de: Weisheit, Schutzgöttin Athens
+              en: Wisdom, protecting goddess of Athens
+          - left:
+              de: Poseidon
+              en: Poseidon
+            right:
+              de: Das Meer
+              en: The sea
+          - left:
+              de: Apollon
+              en: Apollo
+            right:
+              de: Licht, Musik und das Orakel von Delphi
+              en: Light, music and the oracle of Delphi
+        distractors:
+          - de: Die Ernte der Römer
+            en: The harvest of the Romans
+        explanation:
+          de: Jede Gottheit hatte ihr Gebiet. Alle Griechen kannten sie.
+          en: Each deity had a field of its own. All Greeks knew them.
+      - id: verband
+        type: single-choice
+        text:
+          de: Was verband die Griechen auf den Olympischen Spielen besonders?
+          en: What especially united the Greeks at the Olympic Games?
+        options:
+          - text:
+              de: Sie feierten gemeinsam ihre Götter und hielten Frieden.
+              en: They celebrated their gods together and kept the peace.
+            correct: true
+            info:
+              de: Gemeinsame Feste und Götter machten aus vielen Poleis eine Kultur.
+              en: Shared festivals and gods made one culture out of many poleis.
+          - text:
+              de: Sie wählten dort ihre gemeinsame Regierung.
+              en: They elected their common government there.
+            correct: false
+            info:
+              de: Es gab keine gemeinsame Regierung.
+              en: There was no common government.
+          - text:
+              de: Sie kämpften dort gegeneinander in einem Krieg.
+              en: They fought each other in a war there.
+            correct: false
+            info:
+              de: Während der Spiele ruhten die Kriege.
+              en: During the games wars stopped.
+        explanation:
+          de: Götter, Feste und Spiele verbanden die Poleis.
+          en: Gods, festivals and games linked the poleis.
+      - id: olympia-abstand
+        type: number
+        text:
+          de: Alle wie viele Jahre fanden die Olympischen Spiele im alten Griechenland statt?
+          en: How many years passed between two Olympic Games in ancient Greece?
+        answer: 4
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        explanation:
+          de: Alle vier Jahre. Das ist heute noch so.
+          en: Every four years. This is still so today.
+      - id: frauen
+        type: true-false
+        text:
+          de: Freie Frauen durften in Olympia als Wettkämpferinnen bei den Spielen mitmachen.
+          en: Free women could take part in the games at Olympia as competitors.
+        answer: false
+        explanation:
+          de: Bei den Olympischen Spielen traten nur freie Männer an. Für Mädchen gab es eigene Läufe zu Ehren der Hera.
+          en: Only free men competed at the Olympic Games. Girls had their own races in honour of Hera.

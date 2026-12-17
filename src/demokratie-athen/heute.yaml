@@ -1,0 +1,545 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Demokratie damals und heute
+  en: Democracy then and now
+description:
+  de: Die Demokratie in Athen mit unserer Demokratie vergleichen und begründet urteilen.
+  en: Compare democracy in Athens with our democracy and give a reasoned judgement.
+competencies:
+  - demokratie-damals-heute
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Einstieg
+      en: Start
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Was ist in Athen und bei uns gleich, was ist anders? Du kennst das Schaubild Athens.
+            Daneben steht ein einfaches Schaubild von Deutschland heute. Vergleiche, wer wen wählt."
+          en:
+            "On this page you learn: What is the same in Athens and in our country, and what is different? You know the diagram
+            of Athens. Next to it is a simple diagram of Germany today. Compare who elects whom."
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: volk
+              art: volk
+              platz: unten
+              name:
+                de: Bürger
+                en: Citizens
+              zeile:
+                de: Männer, in Athen geboren
+                en: men born in Athens
+              satzVon:
+                de: Die Bürger
+                en: The citizens
+              satzNach:
+                de: die Bürger
+                en: the citizens
+              mehrzahl: true
+            - id: versammlung
+              art: versammlung
+              platz: oben
+              name:
+                de: Volksversammlung
+                en: Assembly
+              zeile:
+                de: etwa 40-mal im Jahr
+                en: about 40 times a year
+              satzVon:
+                de: Die Volksversammlung
+                en: The assembly
+              satzNach:
+                de: die Volksversammlung
+                en: the assembly
+            - id: rat
+              art: versammlung
+              platz: links
+              name:
+                de: Rat der 500
+                en: Council of 500
+              zeile:
+                de: per Los, ein Jahr
+                en: by lot, one year
+              satzVon:
+                de: Der Rat der 500
+                en: The Council of 500
+              satzNach:
+                de: den Rat der 500
+                en: the Council of 500
+            - id: strategen
+              art: amt
+              platz: rechts
+              name:
+                de: 10 Strategen
+                en: 10 generals
+              zeile:
+                de: gewählt, ein Jahr
+                en: elected, one year
+              satzVon:
+                de: Die Strategen
+                en: The generals
+              satzNach:
+                de: die Strategen
+                en: the generals
+              mehrzahl: true
+            - id: gerichte
+              art: versammlung
+              platz: unten-rechts
+              name:
+                de: Volksgerichte
+                en: People's courts
+              zeile:
+                de: Geschworene per Los
+                en: jurors by lot
+              satzVon:
+                de: Die Volksgerichte
+                en: The people's courts
+              satzNach:
+                de: die Volksgerichte
+                en: the people's courts
+              mehrzahl: true
+          pfeile:
+            - von: volk
+              nach: versammlung
+              verb: bildet
+            - von: volk
+              nach: rat
+              verb: setzt-ein
+            - von: volk
+              nach: strategen
+              verb: waehlt
+            - von: volk
+              nach: gerichte
+              verb: setzt-ein
+            - von: rat
+              nach: versammlung
+              verb: beraet
+            - von: versammlung
+              nach: strategen
+              verb: kontrolliert
+            - von: gerichte
+              nach: strategen
+              verb: kontrolliert
+          verben: &id001
+            - id: bildet
+              text:
+                de: bildet
+                en: forms
+              mehr:
+                de: bilden
+                en: form
+            - id: setzt-ein
+              text:
+                de: setzt ein
+                en: appoints
+              mehr:
+                de: setzen ein
+                en: appoint
+            - id: waehlt
+              text:
+                de: wählt
+                en: elects
+              mehr:
+                de: wählen
+                en: elect
+            - id: beraet
+              text:
+                de: berät
+                en: advises
+              mehr:
+                de: beraten
+                en: advise
+            - id: kontrolliert
+              text:
+                de: kontrolliert
+                en: checks
+              mehr:
+                de: kontrollieren
+                en: check
+            - id: beschliesst
+              text:
+                de: beschließt
+                en: decides
+              mehr:
+                de: beschließen
+                en: decide
+          texte:
+            satz: &id002
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz: &id003
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+            weg: &id004
+              de: bis
+              en: until
+            liste: &id005
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk: &id006
+              de: Volk
+              en: People
+            amt: &id007
+              de: Amt
+              en: Office
+            versammlung: &id008
+              de: Versammlung
+              en: Assembly
+            herrscher: &id009
+              de: Herrscher
+              en: Ruler
+            titel:
+              de: "Schaubild: Athen um 430 v. Chr."
+              en: "Diagram: Athens about 430 BC"
+        nojs:
+          de:
+            "Schaubild der Demokratie in Athen: Die Bürger bilden die Volksversammlung, setzen per Los den Rat der 500 und die
+            Volksgerichte ein und wählen die 10 Strategen. Der Rat berät die Volksversammlung. Volksversammlung und Volksgerichte
+            kontrollieren die Strategen."
+          en:
+            "Diagram of democracy in Athens: the citizens form the assembly, appoint the Council of 500 and the people's courts
+            by lot, and elect the 10 generals. The council advises the assembly. Assembly and courts check the generals."
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: volk
+              art: volk
+              platz: unten
+              name:
+                de: Wahlberechtigte
+                en: Voters
+              zeile:
+                de: alle ab 18 Jahren
+                en: everyone aged 18 and over
+              satzVon:
+                de: Die Wahlberechtigten
+                en: The voters
+              satzNach:
+                de: die Wahlberechtigten
+                en: the voters
+              mehrzahl: true
+            - id: bundestag
+              art: versammlung
+              platz: links
+              name:
+                de: Bundestag
+                en: Bundestag
+              zeile:
+                de: alle 4 Jahre gewählt
+                en: elected every 4 years
+              satzVon:
+                de: Der Bundestag
+                en: The Bundestag
+              satzNach:
+                de: den Bundestag
+                en: the Bundestag
+            - id: regierung
+              art: amt
+              platz: rechts
+              name:
+                de: Bundesregierung
+                en: Federal government
+              zeile:
+                de: Kanzler und Minister
+                en: chancellor and ministers
+              satzVon:
+                de: Die Bundesregierung
+                en: The federal government
+              satzNach:
+                de: die Bundesregierung
+                en: the federal government
+            - id: gericht
+              art: amt
+              platz: oben
+              name:
+                de: Verfassungsgericht
+                en: Constitutional Court
+              zeile:
+                de: schützt das Grundgesetz
+                en: protects the Basic Law
+              satzVon:
+                de: Das Bundesverfassungsgericht
+                en: The Federal Constitutional Court
+              satzNach:
+                de: das Bundesverfassungsgericht
+                en: the Federal Constitutional Court
+          pfeile:
+            - von: volk
+              nach: bundestag
+              verb: waehlt
+            - von: bundestag
+              nach: regierung
+              verb: waehlt
+            - von: gericht
+              nach: bundestag
+              verb: kontrolliert
+            - von: gericht
+              nach: regierung
+              verb: kontrolliert
+          verben: *id001
+          texte:
+            satz: *id002
+            wegSatz: *id003
+            weg: *id004
+            liste: *id005
+            volk: *id006
+            amt: *id007
+            versammlung: *id008
+            herrscher: *id009
+            titel:
+              de: "Schaubild: Deutschland heute (einfach)"
+              en: "Diagram: Germany today (simplified)"
+        nojs:
+          de:
+            "Schaubild der Demokratie in Deutschland heute, vereinfacht: Die Wahlberechtigten wählen den Bundestag. Der Bundestag
+            wählt die Bundesregierung. Das Verfassungsgericht kontrolliert Bundestag und Bundesregierung."
+          en:
+            "Diagram of democracy in Germany today, simplified: the voters elect the Bundestag. The Bundestag elects the federal
+            government. The Constitutional Court checks the Bundestag and the federal government."
+  - type: section
+    id: lernen
+    title:
+      de: Der Vergleich
+      en: The comparison
+    blocks:
+      - type: text
+        text:
+          de:
+            "Der größte Unterschied: In Athen stimmten die Bürger **selbst** ab. Das nennt man **direkte Demokratie**. Heute
+            wählen wir **Abgeordnete**, die für uns entscheiden: eine **repräsentative Demokratie**. Und heute dürfen alle Erwachsenen
+            wählen, nicht nur Männer. Dazu schützen **Grundrechte** jeden Menschen, auch Minderheiten, und ein Verfassungsgericht
+            achtet darauf."
+          en:
+            "The biggest difference: in Athens the citizens voted **themselves**. This is called **direct democracy**. Today
+            we elect **representatives** who decide for us: a **representative democracy**. And today all adults may vote, not
+            only men. In addition **basic rights** protect every person, including minorities, and a constitutional court watches
+            over this."
+      - type: definition
+        term:
+          de: Direkte Demokratie
+          en: Direct democracy
+        explanation:
+          de: In einer direkten Demokratie stimmen die Bürger selbst über die Entscheidungen ab.
+          en: In a direct democracy the citizens vote on decisions themselves.
+      - type: definition
+        term:
+          de: Repräsentative Demokratie
+          en: Representative democracy
+        explanation:
+          de: In einer repräsentativen Demokratie wählen die Bürger Abgeordnete, die für sie entscheiden.
+          en: In a representative democracy the citizens elect representatives who decide for them.
+      - type: table
+        caption:
+          de: Athen damals und Deutschland heute
+          en: Athens then and Germany today
+        rows:
+          - - de: Wer darf wählen?
+              en: Who may vote?
+            - de: Erwachsene Bürger (Männer)
+              en: Adult citizens (men)
+            - de: Alle Staatsbürgerinnen und Staatsbürger ab 18 Jahren
+              en: All citizens aged 18 and over
+          - - de: Wer entscheidet?
+              en: Who decides?
+            - de: Die Bürger selbst in der Volksversammlung
+              en: The citizens themselves in the assembly
+            - de: Gewählte Abgeordnete im Bundestag
+              en: Elected representatives in the Bundestag
+          - - de: Wie werden Ämter besetzt?
+              en: How are offices filled?
+            - de: Oft per Los, Strategen gewählt
+              en: Often by lot, generals elected
+            - de: Durch Wahl und Ernennung
+              en: By election and appointment
+          - - de: Rechte für alle?
+              en: Rights for all?
+            - de: "Nein: Frauen, Metöken, Sklaven ohne Stimme"
+              en: "No: women, metics, slaves without a vote"
+            - de: Grundrechte für jeden Menschen
+              en: Basic rights for every person
+        header:
+          - de: Frage
+            en: Question
+          - de: Athen um 430 v. Chr.
+            en: Athens about 430 BC
+          - de: Deutschland heute
+            en: Germany today
+        rowHeaders: true
+      - type: text
+        text:
+          de:
+            "**Gegenwart:** Wenn du im Klassenrat abstimmst oder später zur Wahl gehst, nutzt du eine Idee, die in Athen begann.
+            Wie wir sie heute verstehen, ist aber anders: Bei uns zählt jede Stimme, auch die von Frauen. Mehr zu Herrschaftsformen
+            findest du im Explainer zu Rom."
+          en:
+            "**Today:** When you vote in your class council or later at an election, you use an idea that began in Athens. But
+            how we understand it today is different: with us every vote counts, including women's. You can read more about forms
+            of government in the explainer on Rome."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: vergleich
+        type: matching
+        text:
+          de: "Ordne zu: Was passt zu welcher Ordnung?"
+          en: "Match: what fits which order?"
+        pairs:
+          - left:
+              de: "Athen: Wer durfte abstimmen?"
+              en: "Athens: who could vote?"
+            right:
+              de: Nur erwachsene Bürger
+              en: Only adult citizens
+          - left:
+              de: "Deutschland: Wer darf wählen?"
+              en: "Germany: who may vote?"
+            right:
+              de: Alle Staatsbürger ab 18 Jahren
+              en: All citizens aged 18 and over
+          - left:
+              de: "Athen: Wie wurden viele Ämter besetzt?"
+              en: "Athens: how were many offices filled?"
+            right:
+              de: Oft per Los
+              en: Often by lot
+          - left:
+              de: "Deutschland: Wie wird der Bundestag bestimmt?"
+              en: "Germany: how is the Bundestag chosen?"
+            right:
+              de: Durch Wahlen
+              en: By elections
+        explanation:
+          de: Athen war direkter und schloss viele aus; heute ist die Demokratie offen für alle Erwachsenen.
+          en: Athens was more direct and excluded many; today democracy is open to all adults.
+      - id: direkt
+        type: single-choice
+        text:
+          de: Was ist heute anders als in Athen?
+          en: What is different today from Athens?
+        options:
+          - text:
+              de: Wir wählen Abgeordnete, die für uns entscheiden.
+              en: We elect representatives who decide for us.
+            correct: true
+            info:
+              de: Das heißt repräsentative Demokratie.
+              en: This is called representative democracy.
+          - text:
+              de: Alle Bürger stimmen in einer Versammlung selbst über jedes Gesetz ab.
+              en: All citizens vote themselves on every law in one assembly.
+            correct: false
+            info:
+              de: So war es in Athen.
+              en: That is how it was in Athens.
+          - text:
+              de: Ein Los entscheidet über alle Ämter.
+              en: Lot decides all offices.
+            correct: false
+            info:
+              de: Heute wählt man oder ernennt.
+              en: Today people elect or appoint.
+        explanation:
+          de: "Athen: direkt. Heute: über Abgeordnete."
+          en: "Athens: direct. Today: through representatives."
+      - id: gleich
+        type: multiple-choice
+        text:
+          de: Was haben die Demokratie in Athen und unsere gemeinsam? Wähle alles, was stimmt.
+          en: What do democracy in Athens and ours have in common? Choose everything that is true.
+        options:
+          - text:
+              de: Das Volk bestimmt mit.
+              en: The people have a say.
+            correct: true
+            info:
+              de: Das ist der Kern.
+              en: That is the core.
+          - text:
+              de: Mehrere Organe kontrollieren sich.
+              en: Several bodies check each other.
+            correct: true
+            info:
+              de: In Athen Volksversammlung, Rat und Gerichte; heute Bundestag, Regierung und Gericht.
+              en: In Athens assembly, council and courts; today Bundestag, government and court.
+          - text:
+              de: Alle Erwachsenen dürfen wählen.
+              en: All adults may vote.
+            correct: false
+            info:
+              de: Das gilt nur heute.
+              en: That is true only today.
+        explanation:
+          de: Gleich ist die Idee, anders sind die Regeln.
+          en: The idea is the same, the rules differ.
+      - id: antwort-kap2
+        type: single-choice
+        text:
+          de: "Leitfrage: Wer durfte in Athen mitbestimmen, und was ist heute anders? Welche Antwort ist begründet?"
+          en: "Guiding question: Who could have a say in Athens, and what is different today? Which answer is reasoned?"
+        options:
+          - text:
+              de: In Athen nur erwachsene Bürger, heute alle Erwachsenen, und wir wählen Abgeordnete.
+              en: In Athens only adult citizens, today all adults, and we elect representatives.
+            correct: true
+            info:
+              de: Die Antwort nennt, wer mitbestimmte und was heute anders ist.
+              en: The answer says who had a say and what is different today.
+          - text:
+              de: In Athen alle, heute nur Männer.
+              en: In Athens everyone, today only men.
+            correct: false
+            info:
+              de: Das stimmt nicht.
+              en: That is not true.
+          - text:
+              de: In Athen entschied ein König, heute das Volk.
+              en: In Athens a king decided, today the people.
+            correct: false
+            info:
+              de: In Athen gab es keinen König.
+              en: There was no king in Athens.
+        explanation:
+          de: Eine begründete Antwort ist belegt und vergleicht.
+          en: A reasoned answer is backed by evidence and compares.
+      - id: belege-kap2
+        type: multiple-choice
+        text:
+          de: Welche Belege stützen die Antwort „Athens Demokratie war nur für einen Teil der Menschen“? Wähle alles, was stimmt.
+          en:
+            Which evidence supports the answer "Democracy in Athens was only for part of the people"? Choose everything that
+            is true.
+        options:
+          - text:
+              de: Frauen durften nicht abstimmen.
+              en: Women could not vote.
+            correct: true
+            info:
+              de: Das belegen die Quellen.
+              en: The sources show this.
+          - text:
+              de: Metöken und Sklaven hatten keine Stimme.
+              en: Metics and slaves had no vote.
+            correct: true
+            info:
+              de: Auch sie waren ausgeschlossen.
+              en: They too were excluded.
+          - text:
+              de: Die Volksversammlung traf sich oft.
+              en: The assembly met often.
+            correct: false
+            info:
+              de: Das sagt nichts darüber, wer abstimmen durfte.
+              en: This does not say who could vote.
+        explanation:
+          de: Belege nennen, wer ausgeschlossen war.
+          en: Evidence names who was excluded.

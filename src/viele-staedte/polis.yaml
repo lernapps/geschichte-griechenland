@@ -3,56 +3,339 @@ title:
   de: "Poleis: viele Städte statt eines Landes"
   en: "Poleis: many cities instead of one country"
 description:
-  de: "Warum es in Griechenland viele selbstständige Stadtstaaten gab, und was eine Polis ausmacht."
-  en: "Why Greece had many independent city-states, and what a polis is."
-competencies: [polis]
+  de: Warum es in Griechenland viele selbstständige Stadtstaaten gab, und was eine Polis ausmacht.
+  en: Why Greece had many independent city-states, and what a polis is.
+competencies:
+  - polis
 blocks:
   - type: section
     id: einstieg
-    title: { de: Einstieg, en: Start }
+    title:
+      de: Einstieg
+      en: Start
     blocks:
+      - type: text
+        text:
+          de: "**Leitfrage des Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
+
+
+            Auf dieser Seite lernst du: Warum gab es in Griechenland viele kleine Stadtstaaten, und was gehört zu einer Polis?
+            Du weißt schon, dass die Griechen in der Antike leben. Jetzt schaust du auf die Landschaft."
+          en:
+            "**Guiding question of the chapter: What held the Greeks together although they lived in many cities of their own?**
+
+
+            On this page you learn: Why did Greece have many small city-states, and what belongs to a polis? You already know
+            that the Greeks live in ancient times. Now you look at the landscape."
       - type: vue-component
         component: KarteAnzeige
         props:
-          grundkarte: { data: mittelmeer-grundkarte }
-          gebiete: { data: mittelmeer-gebiete }
-          orte: { data: mittelmeer-orte }
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelmeer-gebiete
+          orte:
+            data: mittelmeer-orte
           start: poleis
           staende:
             - id: poleis
-              name: { de: "Um 700 v. Chr.", en: "About 700 BC" }
-              gebiete: [attika, lakonien, korinthia, boeotien, argolis, elis]
+              name:
+                de: Um 700 v. Chr.
+                en: About 700 BC
+              gebiete:
+                - attika
+                - lakonien
+                - korinthia
+                - boeotien
+                - argolis
+                - elis
               satz:
-                {
-                  de: "Um 700 v. Chr.: Athen, Sparta, Korinth, Theben und Argos regieren sich selbst.",
-                  en: "About 700 BC: Athens, Sparta, Corinth, Thebes and Argos each govern themselves.",
-                }
-              ausschnitt: { west: 20.4, ost: 25.0, sued: 36.1, nord: 39.2 }
+                de: "Um 700 v. Chr.: Athen, Sparta, Korinth, Theben und Argos regieren sich selbst."
+                en: "About 700 BC: Athens, Sparta, Corinth, Thebes and Argos each govern themselves."
+              ausschnitt:
+                west: 20.4
+                ost: 25.0
+                sued: 36.1
+                nord: 39.2
           texte:
-            staende: { de: "Stand der Karte", en: "Stage of the map" }
-            gebiete: { de: "Gebiete:", en: "Areas:" }
-            orte: { de: "Orte:", en: "Places:" }
-            neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
             schmal:
-              {
-                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
-                en: "The letters are in the map, the names in the list.",
-              }
-            karte: { de: "Karte von Griechenland.", en: "Map of Greece." }
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte des Mittelmeerraums.
+              en: Map of the Mediterranean world.
         nojs:
-          de: "Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos (Argolis) und Elis mit Olympia sind eigene Gebiete."
-          en: "Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia), Argos (Argolis) and Elis with Olympia are areas of their own."
+          de:
+            "Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos (Argolis)
+            und Elis mit Olympia sind eigene Gebiete, getrennt durch Berge und Meer."
+          en:
+            "Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia), Argos (Argolis) and Elis
+            with Olympia are areas of their own, separated by mountains and sea."
+      - type: text
+        text:
+          de:
+            "Schau auf die Karte: Griechenland besteht aus Halbinseln, Bergen und vielen Inseln. Zwischen den Tälern liegen
+            hohe Berge. Wer von einem Tal ins nächste will, geht zu Fuß lange oder fährt mit dem Schiff. Eine große Straße durch
+            das ganze Land gibt es nicht."
+          en:
+            "Look at the map: Greece is made of peninsulas, mountains and many islands. High mountains lie between the valleys.
+            Anyone who wants to go from one valley to the next walks a long way or goes by ship. There is no big road through
+            the whole country."
+  - type: section
+    id: lernen
+    title:
+      de: Was eine Polis ist
+      en: What a polis is
+    blocks:
+      - type: text
+        text:
+          de:
+            Darum entstanden viele kleine Gemeinschaften. Jede hatte eine Stadt in der Mitte und Land ringsum. Eine solche Stadt
+            mit ihrem Umland nennen die Griechen **Polis**. Die Mehrzahl heißt **Poleis**. Jede Polis macht ihre eigenen Gesetze,
+            hat ihr eigenes Heer und oft eigene Münzen. Man spricht von **Stadtstaaten**.
+          en:
+            So many small communities grew up. Each had a city in the middle and land around it. The Greeks call such a city
+            with its land a **polis**. The plural is **poleis**. Each polis makes its own laws, has its own army and often its
+            own coins. We speak of **city-states**.
+      - type: definition
+        term:
+          de: Polis
+          en: Polis
+        explanation:
+          de: "Eine Polis ist ein Stadtstaat: eine Stadt mit dem Land ringsum, die sich selbst regiert. Die Mehrzahl heißt Poleis."
+          en: "A polis is a city-state: a city with the land around it that governs itself. The plural is poleis."
+      - type: definition
+        term:
+          de: Akropolis
+          en: Acropolis
+        explanation:
+          de: Die Akropolis ist der Burgberg einer Polis. Oben stehen Tempel.
+          en: The acropolis is the hill fort of a polis. Temples stand on top.
+      - type: definition
+        term:
+          de: Agora
+          en: Agora
+        explanation:
+          de: Die Agora ist der Marktplatz einer Polis. Dort kaufen die Menschen ein, treffen sich und reden über Politik.
+          en: The agora is the market square of a polis. People shop there, meet and talk about politics.
+      - type: labelled-figure
+        image: images/polis-plan.svg
+        alt:
+          de:
+            Zeichnung einer Polis. Links oben (A) ein Burgberg mit Tempel, die Akropolis. In der Mitte (B) ein Platz mit Säulenhallen,
+            die Agora. Rechts um die Stadt läuft eine dicke Mauer (C). Außerhalb der Mauer liegen grüne Felder (D). Rechts am
+            Meer ist ein Hafen mit zwei Schiffen (E).
+          en:
+            Drawing of a polis. Top left (A) a hill with a temple, the acropolis. In the middle (B) a square with colonnades,
+            the agora. A thick wall (C) runs round the town on the right. Outside the wall lie green fields (D). On the right
+            by the sea is a harbour with two ships (E).
+        legend: true
+        labels:
+          - marker: A
+            x: 25
+            y: 30
+            text:
+              de: Akropolis
+              en: Acropolis
+          - marker: B
+            x: 52
+            y: 60
+            text:
+              de: Agora
+              en: Agora
+          - marker: C
+            x: 67
+            y: 40
+            text:
+              de: Stadtmauer
+              en: City wall
+          - marker: D
+            x: 14
+            y: 90
+            text:
+              de: Felder im Umland
+              en: Fields in the countryside
+          - marker: E
+            x: 88
+            y: 68
+            text:
+              de: Hafen
+              en: Harbour
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+        caption:
+          de: "Eine Polis: Stadt mit Burgberg, Markt, Mauer, Hafen und Land ringsum. Das ist eine Darstellung, keine Quelle."
+          en: "A polis: a city with hill fort, market, wall, harbour and land around it. This is a modern drawing, not a source."
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de:
+                "Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörfer ringsum. Und Griechenland war
+                **kein** gemeinsames Land mit einer Regierung."
+              en:
+                "A polis is **more than the town**: the fields and villages around it belong to it too. And Greece was **not**
+                one country with one government."
   - type: section
     id: uebung
-    title: { de: Übung, en: Practice }
+    title:
+      de: Übung
+      en: Practice
     blocks:
-      - type: true-false
-        id: ein-staat
+      - id: warum-viele
+        type: single-choice
         text:
-          {
-            de: "Um 700 v. Chr. gab es ein Land Griechenland mit einer Regierung.",
-            en: "About 700 BC there was a country called Greece with one government.",
-          }
+          de: Warum gab es in Griechenland viele selbstständige Poleis?
+          en: Why did Greece have many independent poleis?
+        options:
+          - text:
+              de: Berge und Meer trennten die Täler, darum lebten die Gemeinschaften getrennt.
+              en: Mountains and sea separated the valleys, so the communities lived apart.
+            correct: true
+            info:
+              de: "Genau: Wege waren lang und schwer, jede Gemeinschaft regelte ihre Dinge selbst."
+              en: "Right: routes were long and hard, so each community ran its own affairs."
+          - text:
+              de: Ein König teilte das Land in Städte auf.
+              en: A king divided the land into cities.
+            correct: false
+            info:
+              de: Es gab keinen König über ganz Griechenland.
+              en: There was no king over the whole of Greece.
+          - text:
+              de: Die Städte wurden von den Persern gegründet.
+              en: The cities were founded by the Persians.
+            correct: false
+            info:
+              de: Die Poleis entstanden aus eigener Kraft, lange vor den Perserkriegen.
+              en: The poleis grew from within, long before the Persian Wars.
+        explanation:
+          de: Die Landschaft machte Reisen schwer. So blieben die Gemeinschaften klein und unabhängig.
+          en: The landscape made travel hard. So the communities stayed small and independent.
+      - id: teile-polis
+        type: matching
+        text:
+          de:
+            "Ordne zu: Welcher Teil einer Polis ist das? Die Zeichnung zeigt eine Polis mit fünf Teilen, die mit Buchstaben
+            markiert sind."
+          en: "Match: which part of a polis is it? The drawing shows a polis with five parts marked by letters."
+        material:
+          - type: labelled-figure
+            image: images/polis-plan.svg
+            alt:
+              de:
+                "Zeichnung einer Polis mit fünf markierten Teilen A bis E: Burgberg mit Tempel links oben (A), Marktplatz in der
+                Mitte (B), Stadtmauer rechts (C), Felder unten links (D), Hafen am Meer rechts (E)."
+              en:
+                "Drawing of a polis with five marked parts A to E: hill with temple top left (A), market square in the middle
+                (B), city wall on the right (C), fields bottom left (D), harbour by the sea on the right (E)."
+            legend: false
+            labels:
+              - marker: A
+                x: 25
+                y: 30
+                text:
+                  de: Akropolis
+                  en: Acropolis
+              - marker: B
+                x: 52
+                y: 60
+                text:
+                  de: Agora
+                  en: Agora
+              - marker: C
+                x: 67
+                y: 40
+                text:
+                  de: Stadtmauer
+                  en: City wall
+              - marker: D
+                x: 14
+                y: 90
+                text:
+                  de: Felder im Umland
+                  en: Fields in the countryside
+              - marker: E
+                x: 88
+                y: 68
+                text:
+                  de: Hafen
+                  en: Harbour
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC-BY-4.0
+            author: Oliver Jägle
+        pairsFrom: material
+        explanation:
+          de:
+            Auf der Zeichnung steht A für den Burgberg mit Tempeln, B für den Marktplatz, C für die Mauer, D für die Felder
+            und E für den Hafen.
+          en: In the drawing A is the hill fort with temples, B the market square, C the wall, D the fields and E the harbour.
+      - id: ein-staat
+        type: true-false
+        text:
+          de: Um 700 v. Chr. gab es ein Land Griechenland mit einer gemeinsamen Regierung.
+          en: About 700 BC there was a country called Greece with one common government.
         answer: false
-        explanation: { de: "Jede Polis regierte sich selbst.", en: "Each polis governed itself." }
+        explanation:
+          de: Jede Polis regierte sich selbst. Gemeinsam waren Sprache, Götter und Feste, aber keine Regierung.
+          en: Each polis governed itself. Language, gods and festivals were shared, but not a government.
+      - id: gehoert-polis
+        type: multiple-choice
+        text:
+          de: Was gehört zu einer Polis? Wähle alles, was stimmt.
+          en: What belongs to a polis? Choose everything that is true.
+        options:
+          - text:
+              de: Die Stadt
+              en: The town
+            correct: true
+            info:
+              de: Das Zentrum der Polis.
+              en: The centre of the polis.
+          - text:
+              de: Das Land und die Dörfer ringsum
+              en: The land and villages around it
+            correct: true
+            info:
+              de: Auch das Umland gehört zur Polis.
+              en: The countryside belongs to the polis too.
+          - text:
+              de: Eigene Gesetze
+              en: Its own laws
+            correct: true
+            info:
+              de: Jede Polis machte ihre Gesetze selbst.
+              en: Each polis made its own laws.
+          - text:
+              de: Ein König für alle Griechen
+              en: One king for all Greeks
+            correct: false
+            info:
+              de: Es gab keinen gemeinsamen König.
+              en: There was no common king.
+        explanation:
+          de: Eine Polis ist Stadt und Umland mit eigenen Gesetzen, aber ohne gemeinsamen Herrscher.
+          en: A polis is a town and its land with its own laws, but without a common ruler.

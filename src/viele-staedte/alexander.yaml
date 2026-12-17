@@ -1,0 +1,354 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alexander der Große und der Hellenismus
+  en: Alexander the Great and Hellenism
+description:
+  de: Wie Alexander ein Weltreich eroberte und wie sich die griechische Kultur ausbreitete.
+  en: How Alexander conquered a world empire and how Greek culture spread.
+competencies:
+  - alexander-und-hellenismus
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Einstieg
+      en: Start
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Wie kam die griechische Kultur bis nach Ägypten und Indien? Schalte die Karte durch
+            und achte auf die dicken Ränder."
+          en:
+            "On this page you learn: How did Greek culture reach Egypt and India? Switch through the map and look at the thick
+            borders."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelmeer-gebiete
+          orte:
+            data: mittelmeer-orte
+          start: a336
+          staende:
+            - id: a336
+              name:
+                de: 336 v. Chr.
+                en: 336 BC
+              gebiete:
+                - makedonien
+                - mutterland
+              orte:
+                - pella
+              satz:
+                de: "336 v. Chr.: Alexander wird König von Makedonien. Die griechischen Poleis stehen unter makedonischer Führung."
+                en: "336 BC: Alexander becomes king of Macedon. The Greek poleis are under Macedonian leadership."
+              ausschnitt:
+                west: 18
+                ost: 74
+                sued: 24
+                nord: 46
+            - id: a323
+              name:
+                de: 323 v. Chr.
+                en: 323 BC
+              gebiete:
+                - alexanderreich
+              orte:
+                - pella
+                - issos
+                - gaugamela
+                - babylon
+                - persepolis
+                - alexandria
+              satz:
+                de: "323 v. Chr.: Das Reich Alexanders reicht von Griechenland bis an den Indus."
+                en: "323 BC: Alexander's empire reaches from Greece to the Indus."
+              ausschnitt:
+                west: 18
+                ost: 74
+                sued: 24
+                nord: 46
+            - id: a280
+              name:
+                de: Um 280 v. Chr.
+                en: About 280 BC
+              gebiete:
+                - antigoniden
+                - ptolemaeer
+                - seleukiden
+              orte:
+                - alexandria
+                - pergamon-ort
+              satz:
+                de: "Um 280 v. Chr.: Das Reich zerfällt in drei große Reiche."
+                en: "About 280 BC: the empire splits into three big kingdoms."
+              ausschnitt:
+                west: 18
+                ost: 74
+                sued: 24
+                nord: 46
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte des Mittelmeerraums.
+              en: Map of the Mediterranean world.
+        nojs:
+          de:
+            "Karte von Griechenland bis Indien in drei Ständen: 336 v. Chr. Makedonien, 323 v. Chr. das Reich Alexanders von
+            Griechenland über Ägypten und Persien bis zum Indus, um 280 v. Chr. die drei Reiche der Antigoniden, Ptolemäer und
+            Seleukiden."
+          en:
+            "Map from Greece to India in three stages: 336 BC Macedon, 323 BC Alexander's empire from Greece through Egypt
+            and Persia to the Indus, about 280 BC the three kingdoms of the Antigonids, Ptolemies and Seleucids."
+  - type: section
+    id: lernen
+    title:
+      de: Ein König erobert die Welt
+      en: A king conquers the world
+    blocks:
+      - type: text
+        text:
+          de:
+            "Alexander war kein Athener. Er stammte aus **Makedonien**, einem Reich nördlich von Griechenland. 336 v. Chr. wurde
+            er mit 20 Jahren König. Er besiegte den Großkönig der Perser in mehreren Schlachten, bei Issos und bei Gaugamela.
+            Er eroberte Ägypten und gründete dort die Stadt **Alexandria**. Sein Heer zog weiter bis an den Indus. 323 v. Chr.
+            starb Alexander in Babylon.
+
+
+            Danach stritten seine Feldherren, die Nachfolger. Das Reich zerfiel in große Reiche, zum Beispiel das der **Ptolemäer**
+            in Ägypten und das der **Seleukiden** in Asien."
+          en:
+            "Alexander was not an Athenian. He came from **Macedon**, a kingdom north of Greece. In 336 BC he became king at
+            the age of 20. He defeated the Great King of the Persians in several battles, at Issus and at Gaugamela. He conquered
+            Egypt and founded the city of **Alexandria** there. His army went on as far as the Indus. In 323 BC Alexander died
+            in Babylon.
+
+
+            After that his generals, the successors, fought each other. The empire split into big kingdoms, for example that of
+            the **Ptolemies** in Egypt and that of the **Seleucids** in Asia."
+      - type: text
+        text:
+          de:
+            So verbreitete sich die griechische Sprache und Kultur weit über Griechenland hinaus. Das nennt man **Hellenismus**.
+            Griechisch wurde in vielen Ländern die Sprache der Gebildeten. In Alexandria entstand eine berühmte Bibliothek. Dabei
+            mischte sich Griechisches mit Ägyptischem und Persischem.
+          en:
+            This is how Greek language and culture spread far beyond Greece. This is called **Hellenism**. Greek became the
+            language of educated people in many countries. A famous library was built in Alexandria. Greek things mixed with Egyptian
+            and Persian ones.
+      - type: definition
+        term:
+          de: Hellenismus
+          en: Hellenism
+        explanation:
+          de:
+            Der Hellenismus ist die Zeit nach Alexander, in der sich griechische Sprache und Kultur über ein riesiges Gebiet
+            ausbreiteten.
+          en: Hellenism is the time after Alexander in which Greek language and culture spread over a huge area.
+      - type: definition
+        term:
+          de: Diadochen
+          en: Successors
+        explanation:
+          de: "Die Diadochen sind die Nachfolger Alexanders: Feldherren, die sein Reich unter sich aufteilten."
+          en: "The successors are Alexander's followers: generals who divided his empire among themselves."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: alexander-reihe
+        type: ordering
+        text:
+          de: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put these events in the right order, the earliest first.
+        items:
+          - de: Alexander wird König von Makedonien
+            en: Alexander becomes king of Macedon
+          - de: Schlacht bei Issos
+            en: Battle of Issus
+          - de: Gründung von Alexandria in Ägypten
+            en: Founding of Alexandria in Egypt
+          - de: Tod Alexanders in Babylon
+            en: Alexander dies in Babylon
+        explanation:
+          de: "Reihenfolge: 336 v. Chr. König, 333 v. Chr. Issos, 331 v. Chr. Alexandria, 323 v. Chr. Tod."
+          en: "Order: 336 BC king, 333 BC Issus, 331 BC Alexandria, 323 BC death."
+      - id: athener
+        type: true-false
+        text:
+          de: Alexander der Große kam aus Athen.
+          en: Alexander the Great came from Athens.
+        answer: false
+        explanation:
+          de: Er war Makedone. Athen gehörte zu den Poleis, die Makedonien beherrschte.
+          en: He was Macedonian. Athens was one of the poleis Macedon ruled.
+      - id: nachfolger
+        type: multiple-choice
+        text:
+          de: Welche Reiche entstanden nach Alexanders Tod? Wähle alles, was stimmt.
+          en: Which kingdoms arose after Alexander's death? Choose everything that is true.
+        options:
+          - text:
+              de: Das Reich der Ptolemäer in Ägypten
+              en: The kingdom of the Ptolemies in Egypt
+            correct: true
+            info:
+              de: Ja, mit der Hauptstadt Alexandria.
+              en: Yes, with Alexandria as capital.
+          - text:
+              de: Das Reich der Seleukiden in Asien
+              en: The kingdom of the Seleucids in Asia
+            correct: true
+            info:
+              de: Ja, es reichte über weite Teile des alten Perserreichs.
+              en: Yes, it covered large parts of the old Persian empire.
+          - text:
+              de: Das Reich der Antigoniden in Makedonien und Griechenland
+              en: The kingdom of the Antigonids in Macedon and Greece
+            correct: true
+            info:
+              de: Ja, sie herrschten über Makedonien und große Teile Griechenlands.
+              en: Yes, they ruled Macedon and much of Greece.
+          - text:
+              de: Ein einziges Reich mit einem Nachfolger
+              en: One single kingdom with one successor
+            correct: false
+            info:
+              de: Die Feldherren teilten das Reich unter sich auf.
+              en: The generals divided the empire among themselves.
+        explanation:
+          de: Aus dem einen Reich wurden mehrere.
+          en: The one empire became several.
+      - id: hellenismus
+        type: single-choice
+        text:
+          de: Was bedeutet Hellenismus?
+          en: What does Hellenism mean?
+        options:
+          - text:
+              de: Griechische Sprache und Kultur verbreiten sich weit über Griechenland hinaus.
+              en: Greek language and culture spread far beyond Greece.
+            correct: true
+            info:
+              de: "So ist es: von Ägypten bis nach Asien."
+              en: "Yes: from Egypt to Asia."
+          - text:
+              de: Die Griechen fliehen vor den Persern.
+              en: The Greeks flee from the Persians.
+            correct: false
+            info:
+              de: Es geht um die Ausbreitung der Kultur, nicht um Flucht.
+              en: It is about the spread of culture, not about flight.
+          - text:
+              de: Die Römer erobern Griechenland.
+              en: The Romans conquer Greece.
+            correct: false
+            info:
+              de: Das ist ein späteres Ereignis.
+              en: That is a later event.
+        explanation:
+          de: Hellenismus meint die Ausbreitung der griechischen Kultur.
+          en: Hellenism means the spread of Greek culture.
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zum Kapitel
+      en: Judgement for the chapter
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Leitfrage: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?** Gib jetzt eine begründete
+            Antwort."
+          en:
+            "**Guiding question: What held the Greeks together although they lived in many cities of their own?** Now give a
+            reasoned answer."
+      - id: urteil-belege
+        type: multiple-choice
+        text:
+          de: Welche Belege stützen die Antwort „Die Griechen hatten eine gemeinsame Kultur“? Wähle alles, was stimmt.
+          en: Which pieces of evidence support the answer "The Greeks shared one culture"? Choose everything that is true.
+        options:
+          - text:
+              de: Sie sprachen dieselbe Sprache.
+              en: They spoke the same language.
+            correct: true
+            info:
+              de: Das nennt auch Herodot.
+              en: Herodotus names this too.
+          - text:
+              de: Sie glaubten an dieselben Götter.
+              en: They believed in the same gods.
+            correct: true
+            info:
+              de: Götter und Mythen kannten alle.
+              en: Everyone knew the gods and myths.
+          - text:
+              de: Sie feierten gemeinsam in Olympia.
+              en: They celebrated together at Olympia.
+            correct: true
+            info:
+              de: Die Spiele ruhten alle Kriege.
+              en: The games stopped all wars.
+          - text:
+              de: Sie hatten dieselbe Regierung.
+              en: They had the same government.
+            correct: false
+            info:
+              de: Jede Polis regierte sich selbst.
+              en: Each polis governed itself.
+        explanation:
+          de: Sprache, Götter und Feste waren gemeinsam, die Regierung nicht.
+          en: Language, gods and festivals were shared, the government was not.
+      - id: urteil-art
+        type: single-choice
+        text:
+          de: Welcher Satz fasst das Kapitel am besten zusammen?
+          en: Which sentence sums up the chapter best?
+        options:
+          - text:
+              de: Die Griechen waren politisch getrennt, aber kulturell verbunden.
+              en: The Greeks were politically divided but linked by culture.
+            correct: true
+            info:
+              de: Eigene Poleis, gemeinsame Sprache, Götter und Spiele.
+              en: Poleis of their own, shared language, gods and games.
+          - text:
+              de: Die Griechen waren ein einziger Staat.
+              en: The Greeks were one single state.
+            correct: false
+            info:
+              de: Es gab viele selbstständige Poleis.
+              en: There were many independent poleis.
+          - text:
+              de: Die Griechen hatten nichts gemeinsam.
+              en: The Greeks had nothing in common.
+            correct: false
+            info:
+              de: Sprache, Götter und Spiele verbanden sie.
+              en: Language, gods and games linked them.
+        explanation:
+          de: Eine Antwort braucht einen Satz und Belege.
+          en: An answer needs a sentence and evidence.
