@@ -58,6 +58,11 @@ const props = defineProps<{
     name: string;
     x: number;
     y: number;
+    /**
+     * Wo der Name steht: r (rechts), l (links), o (oben) oder u (unten).
+     * @verbatim
+     */
+    seite: string;
   }[];
   /** Die Stände in zeitlicher Folge. */
   staende: {
@@ -218,7 +223,15 @@ const ist = (g: { id: string }) => neu.value.includes(g.id);
         </template>
         <g v-for="o in orteImStand" :key="o.id" class="ort">
           <circle :cx="o.x" :cy="o.y" :r="schrift * 0.32" />
-          <text v-if="!schmal" :x="o.x + schrift * 0.6" :y="o.y" dominant-baseline="central">{{ o.name }}</text>
+          <text
+            v-if="!schmal"
+            :x="o.x + (o.seite === 'r' ? schrift * 0.6 : o.seite === 'l' ? -schrift * 0.6 : 0)"
+            :y="o.y + (o.seite === 'u' ? schrift * 1.1 : o.seite === 'o' ? -schrift * 0.9 : 0)"
+            :text-anchor="o.seite === 'l' ? 'end' : o.seite === 'r' ? 'start' : 'middle'"
+            dominant-baseline="central"
+          >
+            {{ o.name }}
+          </text>
         </g>
       </g>
     </svg>
@@ -229,7 +242,7 @@ const ist = (g: { id: string }) => neu.value.includes(g.id);
           <rect x="1" y="1" width="26" height="14" :fill="`url(#${id}-m${g.muster})`" />
         </svg>
         <span v-if="schmal" class="kz">{{ g.kuerzel }}</span>
-        {{ g.name }}<template v-if="ist(g)"> ({{ texte.neuLegende }})</template>
+        {{ g.name }}<template v-if="ist(g)"> ({{ texte.neu }})</template>
       </li>
     </ul>
     <p v-if="orteImStand.length" class="karte-orte">

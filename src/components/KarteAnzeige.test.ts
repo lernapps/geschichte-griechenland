@@ -54,8 +54,8 @@ test("ein unbekannter Start fällt auf den ersten Stand", () => {
 
 test("Gebiete und Orte eines Stands bleiben in der Reihenfolge der Daten, Unbekanntes fällt weg", () => {
   expect(gebieteVon({ ...stand(2), gebiete: ["c", "a", "q"] }, gebiete).map((g) => g.id)).toEqual(["a", "c"]);
-  expect(orteVon(stand(1), [{ id: "x", name: "X", x: 0, y: 0 }]).length).toBe(1);
-  expect(orteVon(stand(0), [{ id: "x", name: "X", x: 0, y: 0 }]).length).toBe(0);
+  expect(orteVon(stand(1), [{ id: "x", name: "X", x: 0, y: 0, seite: "r" }]).length).toBe(1);
+  expect(orteVon(stand(0), [{ id: "x", name: "X", x: 0, y: 0, seite: "r" }]).length).toBe(0);
 });
 
 test("Ausschnitt in Grad wird in Karteneinheiten umgerechnet", () => {

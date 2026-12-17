@@ -70,11 +70,11 @@ blocks:
                   "490 bis 479 v. Chr.: Die Perser greifen Griechenland an. Orte der Schlachten: Marathon, Thermopylen, Salamis,
                   Plataiai."
                 en: "490 to 479 BC: the Persians attack Greece. Places of the battles: Marathon, Thermopylae, Salamis, Plataea."
-              ausschnitt: &id001
-                west: 19.5
-                ost: 30
-                sued: 34.2
-                nord: 41.5
+              ausschnitt:
+                west: 20.0
+                ost: 29.5
+                sued: 35.0
+                nord: 41.2
             - id: p450
               name:
                 de: Um 450 v. Chr.
@@ -88,7 +88,11 @@ blocks:
               satz:
                 de: "Um 450 v. Chr.: Der Attische Seebund unter Führung Athens umfasst viele Inseln und Küsten der Ägäis."
                 en: "About 450 BC: the Delian League led by Athens covers many islands and coasts of the Aegean."
-              ausschnitt: *id001
+              ausschnitt:
+                west: 20.5
+                ost: 28
+                sued: 35.5
+                nord: 40.5
           texte:
             staende:
               de: Stand der Karte

@@ -21,7 +21,7 @@ export type Grundkarte = {
 export type Ausschnitt = { west: number; ost: number; sued: number; nord: number };
 
 export type Gebiet = { id: string; name: string; kuerzel: string; muster: number; pfad: string; x: number; y: number };
-export type Ort = { id: string; name: string; x: number; y: number };
+export type Ort = { id: string; name: string; x: number; y: number; seite: string };
 export type Stand = {
   id: string;
   name: string;

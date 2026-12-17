@@ -47,7 +47,7 @@ blocks:
                 en: "336 BC: Alexander becomes king of Macedon. The Greek poleis are under Macedonian leadership."
               ausschnitt:
                 west: 18
-                ost: 74
+                ost: 72
                 sued: 24
                 nord: 46
             - id: a323
@@ -68,7 +68,7 @@ blocks:
                 en: "323 BC: Alexander's empire reaches from Greece to the Indus."
               ausschnitt:
                 west: 18
-                ost: 74
+                ost: 72
                 sued: 24
                 nord: 46
             - id: a280
@@ -87,7 +87,7 @@ blocks:
                 en: "About 280 BC: the empire splits into three big kingdoms."
               ausschnitt:
                 west: 18
-                ost: 74
+                ost: 72
                 sued: 24
                 nord: 46
           texte:

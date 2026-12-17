@@ -46,35 +46,35 @@
   x: 392.2
   y: 287.8
 - id: "mutterland"
-  name: { "de": "Mutterland (Griechenland)", "en": "Greek homeland" }
+  name: { "de": "Mutterland", "en": "Homeland" }
   kuerzel: "M"
   muster: 1
   pfad: "M375.9 257.9L388.0 245.4L404.8 245.4L415.7 251.6L422.9 270.5L421.7 289.4L412.0 308.3L402.4 308.3L394.0 302.0L391.6 286.2L386.7 275.2L379.5 270.5Z"
-  x: 396.4
-  y: 264.2
+  x: 404.8
+  y: 259.5
 - id: "ionien"
-  name: { "de": "Ionien (Kleinasien)", "en": "Ionia (Asia Minor)" }
+  name: { "de": "Ionien", "en": "Ionia" }
   kuerzel: "I"
   muster: 2
   pfad: "M448.2 262.7L462.7 262.7L465.1 280.0L465.1 294.1L451.8 297.3L448.2 283.1Z"
-  x: 472.3
-  y: 281.5
+  x: 485.5
+  y: 276.8
 - id: "grossgriechenland"
-  name: { "de": "Süditalien und Sizilien", "en": "Southern Italy and Sicily" }
+  name: { "de": "Süditalien, Sizilien", "en": "S. Italy, Sicily" }
   kuerzel: "G"
   muster: 3
   pfad: "M281.9 284.7L294.0 280.0L320.5 278.4L320.5 294.1L314.5 303.5L306.0 303.5L284.3 289.4ZM321.1 283.1L327.7 268.9L332.5 251.6L339.8 243.8L354.2 250.1L339.8 262.7L332.5 270.5L325.3 283.1Z"
-  x: 300
-  y: 284.7
+  x: 284.3
+  y: 262.7
 - id: "massalia"
-  name: { "de": "Massalia (Südfrankreich)", "en": "Massalia (southern France)" }
+  name: { "de": "Massalia", "en": "Massalia" }
   kuerzel: "F"
   muster: 4
   pfad: "M188.0 198.2L204.8 201.3L219.3 195.0L192.8 190.3Z"
   x: 197.6
   y: 188.7
 - id: "kyrene"
-  name: { "de": "Kyrene (Libyen)", "en": "Cyrene (Libya)" }
+  name: { "de": "Kyrene", "en": "Cyrene" }
   kuerzel: "L"
   muster: 5
   pfad: "M379.5 363.3L406.0 363.3L406.0 377.5L380.7 374.3Z"
