@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Viele Städte, eine Kultur"
+  en: "Many cities, one culture"
+summary:
+  de: "Leitfrage: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?"
+  en: "Guiding question: What held the Greeks together although they lived in many cities of their own?"
+pages: [polis]

@@ -1,10 +1,18 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/antike
+title:
+  de: "Griechenland: Poleis und Demokratie"
+  en: "Greece: city-states and democracy"
+intro:
+  de: |
+    Die Griechen lebten nicht in einem Staat, sondern in vielen selbstständigen Städten. Und in einer dieser Städte,
+    in Athen, entstand eine Demokratie, die anders war als unsere. Auf einer Karte des Mittelmeers siehst du, wie
+    die griechische Welt wächst. Auf der Agora von Athen triffst du Menschen und fragst sie, ob sie mitbestimmen
+    dürfen.
+  en: |
+    The Greeks did not live in one state but in many independent cities. In one of them, Athens, a democracy
+    began that was different from ours. On a map of the Mediterranean you see how the Greek world grows. On the
+    agora of Athens you meet people and ask them whether they may have a say.
+languages: [de, en]
+chapters: [viele-staedte, demokratie-athen]

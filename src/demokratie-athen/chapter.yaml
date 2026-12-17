@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Demokratie in Athen"
+  en: "Democracy in Athens"
+summary:
+  de: "Leitfrage: Wer durfte in Athen mitbestimmen, und was ist heute anders?"
+  en: "Guiding question: Who could have a say in Athens, and what is different today?"
+pages: [demokratie]
