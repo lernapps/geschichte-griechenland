@@ -84,18 +84,20 @@ blocks:
       - type: text
         text:
           de:
-            "Alle Griechen glaubten an dieselben Götter. Die wichtigsten wohnten nach dem Glauben auf dem Berg Olymp: **Zeus**
-            war der Herr des Himmels, **Hera** seine Frau, **Athene** die Göttin der Weisheit, **Poseidon** der Gott des Meeres,
-            **Apollon** der Gott des Lichts und der Musik. Von den Göttern erzählten **Mythen**. Das sind alte Geschichten, die
-            erklären, wie die Welt ist. Der Dichter **Homer** erzählte von Helden und Göttern.
+            "Die Griechen verehrten viele gemeinsame Götter; daneben hatte jede Polis eigene Kulte. Die wichtigsten wohnten
+            nach dem Glauben auf dem Berg Olymp: **Zeus** war der Herr des Himmels, **Hera** seine Frau, **Athene** die Göttin
+            der Weisheit, **Poseidon** der Gott des Meeres, **Apollon** der Gott des Lichts und der Musik, **Artemis** die Göttin
+            der Jagd, **Demeter** die Göttin der Ernte. Von den Göttern erzählten **Mythen**. Das sind alte Geschichten, die erklären,
+            wie die Welt ist. Der Dichter **Homer** erzählte von Helden und Göttern.
 
 
             Viele Poleis hatten ihre Schutzgöttin oder ihren Schutzgott: Athen zum Beispiel Athene. Und es gab Orte für alle,
             etwa **Delphi**: Dort befragten Menschen aus ganz Griechenland das Orakel."
           en:
-            "All Greeks believed in the same gods. The most important ones lived, so people believed, on Mount Olympus: **Zeus**
-            was lord of the sky, **Hera** his wife, **Athena** goddess of wisdom, **Poseidon** god of the sea, **Apollo** god
-            of light and music. **Myths** told of the gods. These are old stories that explain how the world is. The poet **Homer**
+            "The Greeks worshipped many gods in common; besides, each polis had cults of its own. The most important ones lived,
+            so people believed, on Mount Olympus: **Zeus** was lord of the sky, **Hera** his wife, **Athena** goddess of wisdom,
+            **Poseidon** god of the sea, **Apollo** god of light and music, **Artemis** goddess of hunting, **Demeter** goddess
+            of the harvest. **Myths** told of the gods. These are old stories that explain how the world is. The poet **Homer**
             told of heroes and gods.
 
 
@@ -205,8 +207,8 @@ blocks:
               de: Licht, Musik und das Orakel von Delphi
               en: Light, music and the oracle of Delphi
         distractors:
-          - de: Die Ernte der Römer
-            en: The harvest of the Romans
+          - de: Die Schrift der Ägypter
+            en: The writing of the Egyptians
         explanation:
           de: Jede Gottheit hatte ihr Gebiet. Alle Griechen kannten sie.
           en: Each deity had a field of its own. All Greeks knew them.

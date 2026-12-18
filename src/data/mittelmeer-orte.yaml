@@ -1,8 +1,8 @@
 # Orte der Mittelmeerkarte
 # Küsten: Natural Earth land 1:50m (gemeinfrei) über das npm-Paket world-atlas 2.0.2 (ISC), vereinfacht und projiziert
 # (Plattkarte, Längengrade mit cos 40° gestaucht; x = (Länge - -11) * 12.0, y = (56 - Breite) * 15.7).
-# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden, nach frei lizenzierten Karten
-# (Wikimedia Commons) und Fachliteratur (z. B. Alexanderreich, Persisches Reich). Keine Schulatlanten abgezeichnet.
+# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden, aus Fachwissen (Koordinaten
+# sind Tatsachen). Keine Karte und kein Schulatlas wurde abgezeichnet; die Grenzen sind grob und vereinfacht.
 - id: "athen"
   name: { "de": "Athen", "en": "Athens" }
   x: 418.4

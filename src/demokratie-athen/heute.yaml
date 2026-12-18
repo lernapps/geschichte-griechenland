@@ -33,8 +33,8 @@ blocks:
                 de: Bürger
                 en: Citizens
               zeile:
-                de: Männer, in Athen geboren
-                en: men born in Athens
+                de: Söhne athenischer Eltern
+                en: sons of Athenian parents
               satzVon:
                 de: Die Bürger
                 en: The citizens
@@ -313,14 +313,16 @@ blocks:
         text:
           de:
             "Der größte Unterschied: In Athen stimmten die Bürger **selbst** ab. Das nennt man **direkte Demokratie**. Heute
-            wählen wir **Abgeordnete**, die für uns entscheiden: eine **repräsentative Demokratie**. Und heute dürfen alle Erwachsenen
-            wählen, nicht nur Männer. Dazu schützen **Grundrechte** jeden Menschen, auch Minderheiten, und ein Verfassungsgericht
-            achtet darauf."
+            wählen wir **Abgeordnete**, die für uns entscheiden: eine **repräsentative Demokratie**. Und heute dürfen alle Staatsbürgerinnen
+            und Staatsbürger ab 18 wählen, auch Frauen. Das gilt in Deutschland erst seit 1918. Auch heute dürfen Ausländerinnen
+            und Ausländer bei Bundestagswahlen nicht wählen: Das erinnert an die Metöken. Dazu schützen **Grundrechte** jeden
+            Menschen, auch Minderheiten, und ein Verfassungsgericht achtet darauf."
           en:
             "The biggest difference: in Athens the citizens voted **themselves**. This is called **direct democracy**. Today
-            we elect **representatives** who decide for us: a **representative democracy**. And today all adults may vote, not
-            only men. In addition **basic rights** protect every person, including minorities, and a constitutional court watches
-            over this."
+            we elect **representatives** who decide for us: a **representative democracy**. And today all citizens aged 18 and
+            over may vote, women too. In Germany this has been so only since 1918. Even today foreigners may not vote in Bundestag
+            elections, which is a little like the metics. In addition **basic rights** protect every person, including minorities,
+            and a constitutional court watches over this."
       - type: definition
         term:
           de: Direkte Demokratie
@@ -472,12 +474,12 @@ blocks:
               de: In Athen Volksversammlung, Rat und Gerichte; heute Bundestag, Regierung und Gericht.
               en: In Athens assembly, council and courts; today Bundestag, government and court.
           - text:
-              de: Alle Erwachsenen dürfen wählen.
-              en: All adults may vote.
+              de: Frauen dürfen wählen.
+              en: Women may vote.
             correct: false
             info:
-              de: Das gilt nur heute.
-              en: That is true only today.
+              de: Das gilt nur heute. In Athen durften Frauen nicht abstimmen.
+              en: That is true only today. In Athens women could not vote.
         explanation:
           de: Gleich ist die Idee, anders sind die Regeln.
           en: The idea is the same, the rules differ.
@@ -488,8 +490,8 @@ blocks:
           en: "Guiding question: Who could have a say in Athens, and what is different today? Which answer is reasoned?"
         options:
           - text:
-              de: In Athen nur erwachsene Bürger, heute alle Erwachsenen, und wir wählen Abgeordnete.
-              en: In Athens only adult citizens, today all adults, and we elect representatives.
+              de: In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und wir wählen Abgeordnete.
+              en: In Athens only adult citizens, today all citizens aged 18 and over, and we elect representatives.
             correct: true
             info:
               de: Die Antwort nennt, wer mitbestimmte und was heute anders ist.

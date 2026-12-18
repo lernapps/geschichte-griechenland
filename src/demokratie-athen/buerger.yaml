@@ -119,7 +119,7 @@ blocks:
 
 
             **Sklaven** gehörten einem Besitzer wie eine Sache. Sie arbeiteten in Häusern, Werkstätten und Bergwerken. Sie hatten
-            keine Rechte."
+            fast keine Rechte."
           en:
             "**Citizens** were adult men whose parents were both Athenians. Only they voted. According to rough estimates this
             was only about one in ten of the people in Attica.
@@ -133,7 +133,7 @@ blocks:
             vote or buy land.
 
 
-            **Slaves** belonged to an owner like a thing. They worked in houses, workshops and mines. They had no rights."
+            **Slaves** belonged to an owner like a thing. They worked in houses, workshops and mines. They had almost no rights."
       - type: definition
         term:
           de: Bürger
@@ -153,8 +153,12 @@ blocks:
           de: Nichtbürger
           en: Non-citizen
         explanation:
-          de: "Nichtbürger sind alle, die nicht abstimmen durften: Frauen, Metöken und Sklaven."
-          en: "Non-citizens are all who could not vote: women, metics and slaves."
+          de:
+            "Nichtbürger sind alle ohne politische Rechte: Frauen, Metöken und Sklaven. Frauen aus Bürgerfamilien galten aber
+            als Bürgerinnen."
+          en:
+            "Non-citizens are all without political rights: women, metics and slaves. Women from citizen families still counted
+            as citizens."
       - type: table
         caption:
           de: Wer durfte was?
@@ -259,8 +263,8 @@ blocks:
               en: Slaves
             correct: true
             info:
-              de: Sie hatten keine Rechte.
-              en: They had no rights.
+              de: Sie hatten fast keine Rechte.
+              en: They had almost no rights.
           - text:
               de: Bürger
               en: Citizens

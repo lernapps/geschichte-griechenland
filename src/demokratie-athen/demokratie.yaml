@@ -95,8 +95,8 @@ blocks:
                 de: Bürger
                 en: Citizens
               zeile:
-                de: Männer, in Athen geboren
-                en: men born in Athens
+                de: Söhne athenischer Eltern
+                en: sons of Athenian parents
               satzVon:
                 de: Die Bürger
                 en: The citizens
@@ -331,8 +331,8 @@ blocks:
             Athen gefunden.
           en: Representation (redrawn) of a shard with the name Themistocles. Such shards were found in excavations in Athens.
         source:
-          de: eigene Zeichnung nach Funden aus Athen
-          en: own drawing after finds from Athens
+          de: eigene freie Zeichnung im Stil der Themistokles-Scherben aus Athen, nicht nach einer bestimmten Abbildung
+          en: own free drawing in the style of the Themistocles shards from Athens, not after a particular picture
         licence: CC-BY-4.0
         author: Oliver Jägle
       - type: quote

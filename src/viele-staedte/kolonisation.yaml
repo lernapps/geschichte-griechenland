@@ -187,12 +187,12 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: Ein Satz aus einem Gespräch, das Platon aufschrieb
-              en: A sentence from a conversation that Plato wrote down
+            - de: Ein Satz aus einem Gespräch, das Platon aufschrieb. Es ist ein Bild, kein Bericht über Siedlungen.
+              en: A sentence from a conversation that Plato wrote down. It is a picture, not a report on settlements.
           - - de: Wer?
               en: Who?
-            - de: Platon, ein Philosoph aus Athen
-              en: Plato, a philosopher from Athens
+            - de: Platon, ein Philosoph aus Athen. Er lässt Sokrates sprechen.
+              en: Plato, a philosopher from Athens. He lets Socrates speak.
           - - de: Wann?
               en: When?
             - de: um 360 v. Chr.
@@ -329,8 +329,8 @@ blocks:
       - id: platon
         type: single-choice
         text:
-          de: Was sagt der Satz von Platon über die Griechen?
-          en: What does Plato's sentence say about the Greeks?
+          de: Was sagt der Satz, den Platon Sokrates sagen lässt, über die Griechen?
+          en: What does the sentence that Plato lets Socrates say tell us about the Greeks?
         options:
           - text:
               de: Sie wohnten verstreut rund um ein Meer, jede Gruppe nur an einem kleinen Stück.

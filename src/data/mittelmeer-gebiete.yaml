@@ -1,8 +1,8 @@
 # Gebiete der Mittelmeerkarte (grob gezeichnet)
 # Küsten: Natural Earth land 1:50m (gemeinfrei) über das npm-Paket world-atlas 2.0.2 (ISC), vereinfacht und projiziert
 # (Plattkarte, Längengrade mit cos 40° gestaucht; x = (Länge - -11) * 12.0, y = (56 - Breite) * 15.7).
-# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden, nach frei lizenzierten Karten
-# (Wikimedia Commons) und Fachliteratur (z. B. Alexanderreich, Persisches Reich). Keine Schulatlanten abgezeichnet.
+# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden, aus Fachwissen (Koordinaten
+# sind Tatsachen). Keine Karte und kein Schulatlas wurde abgezeichnet; die Grenzen sind grob und vereinfacht.
 - id: "attika"
   name: { "de": "Athen (Attika)", "en": "Athens (Attica)" }
   kuerzel: "A"
@@ -91,7 +91,7 @@
   name: { "de": "Persisches Reich", "en": "Persian Empire" }
   kuerzel: "P"
   muster: 2
-  pfad: "M448.2 250.1L475.9 232.8L506.0 232.8L556.6 220.2L632.5 226.5L686.7 232.8L722.9 275.2L783.1 298.8L855.4 283.1L939.8 275.2L1000.0 306.7L1000.0 416.8L975.9 487.6L879.5 495.4L819.3 471.8L759.0 448.2L710.8 408.9L698.8 385.3L638.6 393.2L590.4 393.2L554.2 416.8L545.8 443.5L536.1 487.6L530.1 500.1L433.7 503.3L433.7 380.6L457.8 377.5L481.9 372.7L542.2 377.5L556.6 338.1L566.3 308.3L548.2 300.4L518.1 308.3L494.0 308.3L463.9 300.4L460.2 286.2L450.6 275.2L448.2 267.4Z"
+  pfad: "M445.8 248.5L475.9 232.8L506.0 232.8L556.6 220.2L632.5 226.5L686.7 232.8L722.9 275.2L783.1 298.8L855.4 283.1L939.8 275.2L1000.0 306.7L1000.0 416.8L975.9 487.6L879.5 495.4L819.3 471.8L759.0 448.2L710.8 408.9L698.8 385.3L638.6 393.2L590.4 393.2L554.2 416.8L545.8 443.5L536.1 487.6L530.1 500.1L433.7 503.3L433.7 380.6L457.8 377.5L481.9 372.7L542.2 377.5L556.6 338.1L566.3 308.3L548.2 300.4L518.1 308.3L494.0 308.3L445.8 298.8L444.6 275.2L444.6 264.2Z"
   x: 710.8
   y: 330.3
 - id: "seebund"
@@ -126,14 +126,14 @@
   name: { "de": "Reich der Ptolemäer", "en": "Ptolemaic kingdom" }
   kuerzel: "Y"
   muster: 5
-  pfad: "M433.7 503.3L433.7 380.6L397.6 368.0L379.5 363.3L406.0 377.5L431.3 383.8L481.9 372.7L542.2 386.9L545.8 443.5L536.1 487.6L530.1 500.1Z"
+  pfad: "M433.7 503.3L433.7 380.6L397.6 368.0L379.5 363.3L406.0 377.5L431.3 383.8L481.9 372.7L556.6 353.9L566.3 338.1L566.3 393.2L545.8 443.5L536.1 487.6L530.1 500.1Z"
   x: 488
   y: 440.4
 - id: "seleukiden"
   name: { "de": "Reich der Seleukiden", "en": "Seleucid empire" }
   kuerzel: "Z"
   muster: 6
-  pfad: "M475.9 289.4L494.0 305.1L530.1 305.1L556.6 305.1L566.3 308.3L556.6 338.1L542.2 377.5L590.4 393.2L638.6 393.2L698.8 385.3L710.8 408.9L759.0 448.2L819.3 471.8L879.5 495.4L927.7 487.6L951.8 408.9L988.0 346.0L1000.0 306.7L939.8 275.2L855.4 283.1L783.1 298.8L722.9 275.2L686.7 232.8L632.5 235.9L566.3 251.6L500.0 262.7Z"
+  pfad: "M475.9 289.4L494.0 305.1L530.1 305.1L556.6 305.1L566.3 308.3L568.7 338.1L590.4 361.7L638.6 369.6L698.8 385.3L710.8 408.9L759.0 448.2L819.3 471.8L879.5 495.4L879.5 408.9L927.7 361.7L951.8 314.6L939.8 275.2L855.4 283.1L783.1 298.8L722.9 275.2L686.7 232.8L632.5 235.9L566.3 251.6L500.0 262.7Z"
   x: 734.9
   y: 361.7
 - id: "antigoniden"

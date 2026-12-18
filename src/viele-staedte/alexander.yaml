@@ -71,10 +71,10 @@ blocks:
                 ost: 72
                 sued: 24
                 nord: 46
-            - id: a280
+            - id: a270
               name:
-                de: Um 280 v. Chr.
-                en: About 280 BC
+                de: Um 270 v. Chr.
+                en: About 270 BC
               gebiete:
                 - antigoniden
                 - ptolemaeer
@@ -83,8 +83,12 @@ blocks:
                 - alexandria
                 - pergamon-ort
               satz:
-                de: "Um 280 v. Chr.: Das Reich zerfällt in drei große Reiche."
-                en: "About 280 BC: the empire splits into three big kingdoms."
+                de:
+                  "Um 270 v. Chr.: Das Reich zerfällt in drei große Reiche. Im Osten fehlt Land, das an das Maurya-Reich in Indien
+                  fiel."
+                en:
+                  "About 270 BC: the empire splits into three big kingdoms. In the east some land is missing that went to the
+                  Maurya empire in India."
               ausschnitt:
                 west: 18
                 ost: 72
@@ -115,11 +119,11 @@ blocks:
         nojs:
           de:
             "Karte von Griechenland bis Indien in drei Ständen: 336 v. Chr. Makedonien, 323 v. Chr. das Reich Alexanders von
-            Griechenland über Ägypten und Persien bis zum Indus, um 280 v. Chr. die drei Reiche der Antigoniden, Ptolemäer und
+            Griechenland über Ägypten und Persien bis zum Indus, um 270 v. Chr. die drei Reiche der Antigoniden, Ptolemäer und
             Seleukiden."
           en:
             "Map from Greece to India in three stages: 336 BC Macedon, 323 BC Alexander's empire from Greece through Egypt
-            and Persia to the Indus, about 280 BC the three kingdoms of the Antigonids, Ptolemies and Seleucids."
+            and Persia to the Indus, about 270 BC the three kingdoms of the Antigonids, Ptolemies and Seleucids."
   - type: section
     id: lernen
     title:
@@ -130,22 +134,24 @@ blocks:
         text:
           de:
             "Alexander war kein Athener. Er stammte aus **Makedonien**, einem Reich nördlich von Griechenland. 336 v. Chr. wurde
-            er mit 20 Jahren König. Er besiegte den Großkönig der Perser in mehreren Schlachten, bei Issos und bei Gaugamela.
-            Er eroberte Ägypten und gründete dort die Stadt **Alexandria**. Sein Heer zog weiter bis an den Indus. 323 v. Chr.
-            starb Alexander in Babylon.
+            er mit 20 Jahren König. Wer sich wehrte, wurde hart bestraft: Die Stadt Theben ließ er zerstören. Er besiegte den
+            Großkönig der Perser bei Issos. Er eroberte Ägypten und gründete dort die Stadt **Alexandria**. Dann siegte er bei
+            Gaugamela. Sein Heer zog weiter bis an den Indus. 323 v. Chr. starb Alexander in Babylon.
 
 
             Danach stritten seine Feldherren, die Nachfolger. Das Reich zerfiel in große Reiche, zum Beispiel das der **Ptolemäer**
-            in Ägypten und das der **Seleukiden** in Asien."
+            in Ägypten und das der **Seleukiden** in Asien. Nicht alle Poleis gehörten dazu: Sparta und zwei Bünde von Poleis
+            blieben unabhängig."
           en:
             "Alexander was not an Athenian. He came from **Macedon**, a kingdom north of Greece. In 336 BC he became king at
-            the age of 20. He defeated the Great King of the Persians in several battles, at Issus and at Gaugamela. He conquered
-            Egypt and founded the city of **Alexandria** there. His army went on as far as the Indus. In 323 BC Alexander died
-            in Babylon.
+            the age of 20. Those who resisted were punished hard: he had the city of Thebes destroyed. He defeated the Great King
+            of the Persians at Issus. He conquered Egypt and founded the city of **Alexandria** there. Then he won at Gaugamela.
+            His army went on as far as the Indus. In 323 BC Alexander died in Babylon.
 
 
             After that his generals, the successors, fought each other. The empire split into big kingdoms, for example that of
-            the **Ptolemies** in Egypt and that of the **Seleucids** in Asia."
+            the **Ptolemies** in Egypt and that of the **Seleucids** in Asia. Not all poleis belonged to them: Sparta and two
+            leagues of poleis stayed independent."
       - type: text
         text:
           de:

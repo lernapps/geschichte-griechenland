@@ -198,8 +198,12 @@ blocks:
               en: For Athenians and Greek readers
           - - de: Warum?
               en: Why?
-            - de: Herodot zeigt, wie die Athener auf die Flotte setzten. Die „Mauer“ deuteten sie als Schiffe.
-              en: Herodotus shows how the Athenians put their trust in the fleet. They read the "wall" as ships.
+            - de:
+                Herodot zeigt, wie die Athener auf die Flotte setzten. Themistokles deutete die „Mauer“ als Schiffe, andere meinten
+                eine Mauer aus Holz auf der Akropolis.
+              en:
+                Herodotus shows how the Athenians put their trust in the fleet. Themistocles read the "wall" as ships; others
+                thought of a wooden fence on the acropolis.
           - - de: Überrest oder Tradition?
               en: Remains or tradition?
             - de: "Tradition: abgeschriebene Handschriften"
@@ -209,14 +213,16 @@ blocks:
         text:
           de:
             "Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten Geld, Athen baute dafür eine große
-            Flotte: Athen wurde die führende **Seemacht**. Auf den Schiffen ruderten Tausende ärmere Bürger. Sie sagten: „Wir
-            haben Athen gerettet, also wollen wir mitbestimmen.“ Das stärkte die Demokratie. Am Ende hatten auch die armen Bürger
-            Rechte und bekamen Geld für Ämter."
+            Flotte. Wer austreten wollte, wurde mit Gewalt gehalten, zum Beispiel Naxos. Den Sieg zu Lande bei Plataiai führte
+            Sparta an: Athen wurde die führende **Seemacht**. Auf den Schiffen ruderten Tausende ärmere Bürger. Sie sagten: „Wir
+            haben Athen gerettet, also wollen wir mitbestimmen.“ Antike Schriftsteller deuten es so: Das stärkte die Demokratie.
+            Um 450 v. Chr. bekamen Bürger sogar Geld für Ämter, sodass auch Arme sie übernehmen konnten."
           en:
             'After that Athens founded the **Delian League** with many poleis. All paid money, and Athens built a large fleet
-            with it: Athens became the leading **sea power**. Thousands of poorer citizens rowed on the ships. They said: "We
-            saved Athens, so we want a say." This strengthened democracy. In the end poor citizens too had rights and were paid
-            for holding office.'
+            with it. Those who wanted to leave were held by force, for example Naxos. Sparta led the victory on land at Plataea:
+            Athens became the leading **sea power**. Thousands of poorer citizens rowed on the ships. They said: "We saved Athens,
+            so we want a say." Ancient writers read it this way: this strengthened democracy. About 450 BC citizens even received
+            pay for holding office, so that poor people could do it too.'
   - type: section
     id: uebung
     title:
