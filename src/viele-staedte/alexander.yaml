@@ -111,11 +111,14 @@ blocks:
               de: "Neu:"
               en: "New:"
             schmal:
-              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
-              en: The letters are in the map, the names in the list.
+              de: Die Kürzel und Nummern stehen in der Karte, die Namen in der Liste.
+              en: The letters and numbers are in the map, the names in the list.
             karte:
               de: Karte des Mittelmeerraums.
               en: Map of the Mediterranean world.
+            hinweis:
+              de: Mit den Pfeiltasten wechselst du den Stand.
+              en: Use the arrow keys to change the stage.
         nojs:
           de:
             "Karte von Griechenland bis Indien in drei Ständen: 336 v. Chr. Makedonien, 323 v. Chr. das Reich Alexanders von
@@ -140,8 +143,8 @@ blocks:
 
 
             Danach stritten seine Feldherren, die Nachfolger. Das Reich zerfiel in große Reiche, zum Beispiel das der **Ptolemäer**
-            in Ägypten und das der **Seleukiden** in Asien. Nicht alle Poleis gehörten dazu: Sparta und zwei Bünde von Poleis
-            blieben unabhängig."
+            in Ägypten und das der **Seleukiden** in Asien. In Makedonien und Griechenland herrschten die **Antigoniden**. Nicht
+            alle Poleis gehörten dazu: Sparta und zwei Bünde von Poleis blieben unabhängig."
           en:
             "Alexander was not an Athenian. He came from **Macedon**, a kingdom north of Greece. In 336 BC he became king at
             the age of 20. Those who resisted were punished hard: he had the city of Thebes destroyed. He defeated the Great King
@@ -150,8 +153,8 @@ blocks:
 
 
             After that his generals, the successors, fought each other. The empire split into big kingdoms, for example that of
-            the **Ptolemies** in Egypt and that of the **Seleucids** in Asia. Not all poleis belonged to them: Sparta and two
-            leagues of poleis stayed independent."
+            the **Ptolemies** in Egypt and that of the **Seleucids** in Asia. In Macedon and Greece the **Antigonids** ruled.
+            Not all poleis belonged to them: Sparta and two leagues of poleis stayed independent."
       - type: text
         text:
           de:

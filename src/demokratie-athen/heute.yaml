@@ -313,16 +313,18 @@ blocks:
         text:
           de:
             "Der größte Unterschied: In Athen stimmten die Bürger **selbst** ab. Das nennt man **direkte Demokratie**. Heute
-            wählen wir **Abgeordnete**, die für uns entscheiden: eine **repräsentative Demokratie**. Und heute dürfen alle Staatsbürgerinnen
-            und Staatsbürger ab 18 wählen, auch Frauen. Das gilt in Deutschland erst seit 1918. Auch heute dürfen Ausländerinnen
-            und Ausländer bei Bundestagswahlen nicht wählen: Das erinnert an die Metöken. Dazu schützen **Grundrechte** jeden
-            Menschen, auch Minderheiten, und ein Verfassungsgericht achtet darauf."
+            wählen wir **Abgeordnete** (gewählte Vertreter), die für uns entscheiden: eine **repräsentative Demokratie**. Und
+            heute dürfen alle Staatsbürgerinnen und Staatsbürger ab 18 wählen, auch Frauen. Das gilt in Deutschland erst seit
+            1918. Auch heute dürfen Ausländerinnen und Ausländer bei Bundestagswahlen nicht wählen: Das erinnert an die Metöken.
+            Dazu schützen **Grundrechte** (Rechte, die jeder Mensch hat, zum Beispiel Meinungsfreiheit) jeden Menschen, auch Minderheiten,
+            und ein Verfassungsgericht achtet darauf."
           en:
             "The biggest difference: in Athens the citizens voted **themselves**. This is called **direct democracy**. Today
-            we elect **representatives** who decide for us: a **representative democracy**. And today all citizens aged 18 and
-            over may vote, women too. In Germany this has been so only since 1918. Even today foreigners may not vote in Bundestag
-            elections, which is a little like the metics. In addition **basic rights** protect every person, including minorities,
-            and a constitutional court watches over this."
+            we elect **representatives** (elected delegates) who decide for us: a **representative democracy**. And today all
+            citizens aged 18 and over may vote, women too. In Germany this has been so only since 1918. Even today foreigners
+            may not vote in Bundestag elections, which is a little like the metics. In addition **basic rights** (rights every
+            person has, for example freedom of speech) protect every person, including minorities, and a constitutional court
+            watches over this."
       - type: definition
         term:
           de: Direkte Demokratie
@@ -358,8 +360,8 @@ blocks:
               en: How are offices filled?
             - de: Oft per Los, Strategen gewählt
               en: Often by lot, generals elected
-            - de: Durch Wahl und Ernennung
-              en: By election and appointment
+            - de: Durch Wahl und durch Berufung
+              en: By election and by appointment
           - - de: Rechte für alle?
               en: Rights for all?
             - de: "Nein: Frauen, Metöken, Sklaven ohne Stimme"
@@ -379,11 +381,11 @@ blocks:
           de:
             "**Gegenwart:** Wenn du im Klassenrat abstimmst oder später zur Wahl gehst, nutzt du eine Idee, die in Athen begann.
             Wie wir sie heute verstehen, ist aber anders: Bei uns zählt jede Stimme, auch die von Frauen. Mehr zu Herrschaftsformen
-            findest du im Explainer zu Rom."
+            findest du in der Lern-App zu Rom."
           en:
             "**Today:** When you vote in your class council or later at an election, you use an idea that began in Athens. But
             how we understand it today is different: with us every vote counts, including women's. You can read more about forms
-            of government in the explainer on Rome."
+            of government in the learning app on Rome."
   - type: section
     id: uebung
     title:
@@ -467,8 +469,8 @@ blocks:
               de: Das ist der Kern.
               en: That is the core.
           - text:
-              de: Mehrere Organe kontrollieren sich.
-              en: Several bodies check each other.
+              de: Mehrere Einrichtungen kontrollieren sich.
+              en: Several institutions check each other.
             correct: true
             info:
               de: In Athen Volksversammlung, Rat und Gerichte; heute Bundestag, Regierung und Gericht.

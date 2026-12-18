@@ -83,11 +83,14 @@ blocks:
               de: "Neu:"
               en: "New:"
             schmal:
-              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
-              en: The letters are in the map, the names in the list.
+              de: Die Kürzel und Nummern stehen in der Karte, die Namen in der Liste.
+              en: The letters and numbers are in the map, the names in the list.
             karte:
               de: Karte des Mittelmeerraums.
               en: Map of the Mediterranean world.
+            hinweis:
+              de: Mit den Pfeiltasten wechselst du den Stand.
+              en: Use the arrow keys to change the stage.
         nojs:
           de:
             Karte des Mittelmeers. Um 750 v. Chr. leben Griechen im Mutterland und in Ionien. Um 550 v. Chr. kommen Süditalien
@@ -257,11 +260,9 @@ blocks:
         type: matching
         text:
           de:
-            "Ordne zu: Wo lagen diese griechischen Kolonien? Die Karte zeigt das Mittelmeer mit dem griechischen Mutterland
-            (A) und vier Kolonie-Gebieten."
-          en:
-            "Match: where were these Greek colonies? The map shows the Mediterranean with the Greek homeland (A) and four colony
-            areas."
+            "Ordne zu: Wo lagen diese griechischen Kolonien? Die Karte zeigt das Mittelmeer mit fünf Gebieten, die mit A bis
+            E markiert sind."
+          en: "Match: where were these Greek colonies? The map shows the Mediterranean with five areas marked A to E."
         material:
           - type: labelled-figure
             image: images/karte-kolonien.svg

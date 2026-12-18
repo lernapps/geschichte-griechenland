@@ -110,11 +110,14 @@ blocks:
               de: "Neu:"
               en: "New:"
             schmal:
-              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
-              en: The letters are in the map, the names in the list.
+              de: Die Kürzel und Nummern stehen in der Karte, die Namen in der Liste.
+              en: The letters and numbers are in the map, the names in the list.
             karte:
               de: Karte des Mittelmeerraums.
               en: Map of the Mediterranean world.
+            hinweis:
+              de: Mit den Pfeiltasten wechselst du den Stand.
+              en: Use the arrow keys to change the stage.
         nojs:
           de:
             "Karte des Perserreichs und Griechenlands in drei Ständen: um 500 v. Chr. das große Perserreich, 490 bis 479 v.

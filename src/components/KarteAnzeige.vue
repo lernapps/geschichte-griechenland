@@ -90,6 +90,7 @@ const props = defineProps<{
     neuLegende: string;
     schmal: string;
     karte: string;
+    hinweis: string;
   };
 }>();
 
@@ -140,6 +141,7 @@ async function taste(e: KeyboardEvent): Promise<void> {
   knoepfe.value[i]?.focus();
 }
 const ist = (g: { id: string }) => neu.value.includes(g.id);
+const nummer = (ortId: string): number => orteImStand.value.findIndex((o) => o.id === ortId) + 1;
 </script>
 
 <template>
@@ -222,7 +224,10 @@ const ist = (g: { id: string }) => neu.value.includes(g.id);
           <text v-else class="name" :x="g.x" :y="g.y" text-anchor="middle">{{ g.name }}</text>
         </template>
         <g v-for="o in orteImStand" :key="o.id" class="ort">
-          <circle :cx="o.x" :cy="o.y" :r="schrift * 0.32" />
+          <circle :cx="o.x" :cy="o.y" :r="schmal ? schrift * 0.7 : schrift * 0.32" />
+          <text v-if="schmal" class="nummer" :x="o.x" :y="o.y" text-anchor="middle" dominant-baseline="central">
+            {{ nummer(o.id) }}
+          </text>
           <text
             v-if="!schmal"
             :x="o.x + (o.seite === 'r' ? schrift * 0.6 : o.seite === 'l' ? -schrift * 0.6 : 0)"
@@ -246,8 +251,9 @@ const ist = (g: { id: string }) => neu.value.includes(g.id);
       </li>
     </ul>
     <p v-if="orteImStand.length" class="karte-orte">
-      {{ texte.orte }} {{ orteImStand.map((o) => o.name).join(", ") }}.
+      {{ texte.orte }} {{ orteImStand.map((o) => (schmal ? `${nummer(o.id)} ${o.name}` : o.name)).join(", ") }}.
     </p>
+    <p v-if="staende.length > 1" class="karte-orte">{{ texte.hinweis }}</p>
     <p v-if="schmal" class="karte-orte">{{ texte.schmal }}</p>
   </figure>
 </template>
@@ -415,6 +421,13 @@ text {
 .kuerzel text {
   stroke: none;
   font-weight: 700;
+}
+
+.nummer {
+  stroke: none;
+  fill: var(--page-background);
+  font-weight: 700;
+  font-size: 0.85em;
 }
 
 .ort circle {

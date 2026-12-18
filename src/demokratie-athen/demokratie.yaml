@@ -282,7 +282,8 @@ blocks:
 
             Ein **Rat der 500** bereitete die Beschlüsse vor. Seine Mitglieder wurden per **Los** bestimmt, für ein Jahr. Auch
             viele andere Ämter gab es per Los: So kam jeder einmal dran. Nur die zehn **Strategen** (Heerführer) wurden gewählt,
-            denn sie mussten etwas können. **Volksgerichte** mit vielen Geschworenen sprachen Recht."
+            denn sie mussten etwas können. **Volksgerichte** sprachen Recht. Dort urteilten viele Geschworene: Bürger, die als
+            Richter dienten."
           en:
             '**Democracy** means "rule of the people". In Athens the **citizens** took part in decisions themselves. They met
             on a hill, the Pnyx, for the **assembly**. There they decided laws, war and peace, and money.
@@ -290,7 +291,7 @@ blocks:
 
             A **Council of 500** prepared the decisions. Its members were chosen by **lot**, for one year. Many other offices
             were filled by lot too: so everyone got a turn. Only the ten **generals** (army leaders) were elected, because they
-            needed skills. **People''s courts** with many jurors gave judgement.'
+            needed skills. **People''s courts** gave judgement. Many jurors, citizens serving as judges, decided there.'
       - type: definition
         term:
           de: Demokratie
@@ -403,8 +404,8 @@ blocks:
       - id: aufgaben
         type: matching
         text:
-          de: "Ordne zu: Welche Aufgabe hatte das Organ in Athen?"
-          en: "Match: what was the task of this body in Athens?"
+          de: "Ordne zu: Welche Aufgabe hatte die Einrichtung in Athen?"
+          en: "Match: what was the task of this institution in Athens?"
         pairs:
           - left:
               de: Volksversammlung
@@ -431,8 +432,8 @@ blocks:
               de: Geschworene sprechen Recht
               en: Jurors give judgement
         explanation:
-          de: Jedes Organ hatte eine eigene Aufgabe; zusammen hielten sie die Macht verteilt.
-          en: Each body had its own task; together they spread the power.
+          de: Jede Einrichtung hatte eine eigene Aufgabe; zusammen hielten sie die Macht verteilt.
+          en: Each institution had its own task; together they spread the power.
       - id: quelle-demokratie
         type: single-choice
         text:
