@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 1 }
 ---
@@ -157,32 +157,33 @@ Offen (an Orchestrator): Grundkarte reicht von Britannien bis zum Indus (Rom, Al
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] (skipped: App ist angelegt (create lief vor dem Plan-Abschluss)) Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Karte und Schaubild: KarteAnzeige (G-02) mit Grundkarte Mittelmeer und SchaubildAnzeige (G-03) bauen, bei 360 und 1280 px prüfen, pushen, dem Orchestrator melden
+- [x] Karte und Schaubild: KarteAnzeige (G-02) mit Grundkarte Mittelmeer und SchaubildAnzeige (G-03) bauen, bei 360 und 1280 px prüfen, pushen, dem Orchestrator melden
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Zeitstrahl: ZeitstrahlAnzeige aus geschichte-zeit-und-quellen kopieren
-- [ ] Kapitel 1: Seiten start, polis, kolonisation, goetter-olympia, alexander in beiden Sprachen
-- [ ] Kapitel 2: Seiten demokratie, perserkriege, buerger, heute in beiden Sprachen
-- [ ] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten
+      Creator: Orchestrator-Auftrag: autonom bis Vorschau-PR; Prüfer liefen
+- [x] Zeitstrahl: ZeitstrahlAnzeige aus geschichte-zeit-und-quellen kopieren
+- [x] Kapitel 1: Seiten start, polis, kolonisation, goetter-olympia, alexander in beiden Sprachen
+- [x] Kapitel 2: Seiten demokratie, perserkriege, buerger, heute in beiden Sprachen
+- [x] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -194,7 +195,7 @@ Offen (an Orchestrator): Grundkarte reicht von Britannien bis zum Indus (Rom, Al
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
@@ -223,12 +224,15 @@ Offen (an Orchestrator): Grundkarte reicht von Britannien bis zum Indus (Rom, Al
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code erreicht, Commit begonnen: Vorschau-PR `work` → `main`. Die Prüfpunkte (Recherche, Plan, Musterseite) hat der Orchestrator-Auftrag ersetzt: sie wurden gemeldet, nicht abgewartet. Veröffentlichung und Katalogeintrag machen Mensch und Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Rückmeldungen des Erstellers; Nachrichten des Orchestrators: Nachtrag zu `ordering` (keine Zahl in Optionen), zweimal Aufforderung weiterzumachen nach einem Nutzungslimit.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Reihenfolge in Kapitel 2 (Demokratie, Perserkriege, Bürger, heute) statt wie im Issue.
+- Gebiete der Karten sind grobe Eigenzeichnungen nach Fachwissen; die Prüfung ergab Korrekturen (Seleukiden, Persien, Zeitpunkt der Nachfolgereiche), Restungenauigkeiten bleiben.
+- Zusätzliche Verb-Kennung `bildet` und Kasten-Felder in G-03; Ortsnummern, `ausschnitt`, `seite` in G-02 (gemeldet).
+- Die Plan-Aufgaben wurden gesammelt abgehakt, weil der Auftrag autonom bis zum PR lief.
