@@ -88,14 +88,15 @@ Athen damals und Deutschland heute:
 
 ### Aufgabe direkt
 
-- Aufgabe: Was ist heute anders als in Athen?
+- Aufgabe: Ein Kind sagt: „Bei uns stimmen alle über jedes Gesetz selbst ab, wie in Athen.“ Was stimmt daran nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wir wählen Abgeordnete, die für uns entscheiden. – Das heißt repräsentative Demokratie.
-  - ✗ Alle Bürger stimmen in einer Versammlung selbst über jedes Gesetz ab. – So war es in Athen.
-  - ✗ Ein Los entscheidet über alle Ämter. – Heute wählt man oder ernennt.
-- Lösung: Wir wählen Abgeordnete, die für uns entscheiden.
-- Erklärung: Athen: direkt. Heute: über Abgeordnete.
+  - ✓ Bei uns wählen wir Abgeordnete, die im Bundestag über Gesetze entscheiden. – Das heißt repräsentative Demokratie.
+  - ✗ Bei uns entscheidet das Los, wer über Gesetze abstimmen darf. – Bei uns entscheiden Wahlen.
+  - ✗ Bei uns bestimmt eine Regierung ohne Wahlen, welche Gesetze gelten. – Der Bundestag wird gewählt.
+  - ✗ Bei uns dürfen nur Männer über Gesetze abstimmen, wie in Athen. – Heute dürfen auch Frauen wählen.
+- Lösung: Bei uns wählen wir Abgeordnete, die im Bundestag über Gesetze entscheiden.
+- Erklärung: Athen: Bürger stimmten selbst ab (direkt). Heute: Abgeordnete entscheiden (repräsentativ).
 - Link: [../?via=tutor#direkt](../?via=tutor#direkt)
 
 ### Aufgabe gleich
@@ -103,11 +104,13 @@ Athen damals und Deutschland heute:
 - Aufgabe: Was haben die Demokratie in Athen und unsere gemeinsam? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Volk bestimmt mit. – Das ist der Kern.
-  - ✓ Mehrere Einrichtungen kontrollieren sich. – In Athen Volksversammlung, Rat und Gerichte; heute Bundestag, Regierung und Gericht.
-  - ✗ Frauen dürfen wählen. – Das gilt nur heute. In Athen durften Frauen nicht abstimmen.
-- Lösung: Das Volk bestimmt mit.; Mehrere Einrichtungen kontrollieren sich.
-- Erklärung: Gleich ist die Idee, anders sind die Regeln.
+  - ✓ Das Volk wählt oder entscheidet mit. – Das ist der Kern.
+  - ✓ Mehrere Einrichtungen kontrollieren sich gegenseitig. – Athen: Volksversammlung, Rat, Gerichte. Heute: Bundestag, Regierung, Gericht.
+  - ✗ Frauen dürfen wählen und Ämter übernehmen. – Das gilt nur heute. In Athen durften Frauen nicht abstimmen.
+  - ✗ Die Bürger entscheiden alles selbst, ohne Abgeordnete. – Das war nur in Athen so.
+  - ✗ Alle Menschen im Land haben dieselben politischen Rechte. – In Athen nicht, und heute dürfen zum Beispiel Ausländer nicht wählen.
+- Lösung: Das Volk wählt oder entscheidet mit.; Mehrere Einrichtungen kontrollieren sich gegenseitig.
+- Erklärung: Gleich ist die Idee und die Kontrolle der Macht, anders sind die Regeln.
 - Link: [../?via=tutor#gleich](../?via=tutor#gleich)
 
 ### Aufgabe antwort-kap2
@@ -115,21 +118,24 @@ Athen damals und Deutschland heute:
 - Aufgabe: Leitfrage: Wer durfte in Athen mitbestimmen, und was ist heute anders? Welche Antwort ist begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und wir wählen Abgeordnete. – Die Antwort nennt, wer mitbestimmte und was heute anders ist.
-  - ✗ In Athen alle, heute nur Männer. – Das stimmt nicht.
-  - ✗ In Athen entschied ein König, heute das Volk. – In Athen gab es keinen König.
-- Lösung: In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und wir wählen Abgeordnete.
-- Erklärung: Eine begründete Antwort ist belegt und vergleicht.
+  - ✓ In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und über Abgeordnete. – Sie nennt, wer mitbestimmte, und was heute anders ist.
+  - ✗ In Athen alle Menschen der Stadt, heute nur wohlhabende Männer, aber ohne Abgeordnete. – Das stimmt für beide Zeiten nicht.
+  - ✗ In Athen nur die Adligen, heute alle Menschen im Land ohne jede Altersgrenze. – Die Bürger bestimmten mit, nicht nur Adlige.
+  - ✗ In Athen entschied ein Herrscher, heute das Los über alle Ämter. – Es gab keinen Herrscher in Athen, und heute wählt man.
+- Lösung: In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und über Abgeordnete.
+- Erklärung: Eine begründete Antwort vergleicht und nennt, wer mitbestimmen durfte.
 - Link: [../?via=tutor#antwort-kap2](../?via=tutor#antwort-kap2)
 
 ### Aufgabe belege-kap2
 
-- Aufgabe: Welche Belege stützen die Antwort „Athens Demokratie war nur für einen Teil der Menschen“? Wähle alles, was stimmt.
+- Aufgabe: „Athens Demokratie war nur für einen Teil der Menschen.“ Welche Belege stützen das? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Frauen durften nicht abstimmen. – Das belegen die Quellen.
-  - ✓ Metöken und Sklaven hatten keine Stimme. – Auch sie waren ausgeschlossen.
-  - ✗ Die Volksversammlung traf sich oft. – Das sagt nichts darüber, wer abstimmen durfte.
-- Lösung: Frauen durften nicht abstimmen.; Metöken und Sklaven hatten keine Stimme.
-- Erklärung: Belege nennen, wer ausgeschlossen war.
+  - ✓ Frauen durften in der Volksversammlung nicht abstimmen. – Das belegen die Quellen.
+  - ✓ Metöken lebten dauerhaft in Athen, hatten aber keine Stimme. – Auch sie waren ausgeschlossen.
+  - ✓ Nur etwa jeder Zehnte Mensch in Attika war stimmberechtigt. – Das ist eine grobe Schätzung.
+  - ✗ Die Volksversammlung tagte etwa 40-mal im Jahr. – Das sagt nichts darüber, wer abstimmen durfte.
+  - ✗ Viele Ämter wurden per Los an Bürger vergeben. – Das betrifft die Bürger, nicht die Ausgeschlossenen.
+- Lösung: Frauen durften in der Volksversammlung nicht abstimmen.; Metöken lebten dauerhaft in Athen, hatten aber keine Stimme.; Nur etwa jeder Zehnte Mensch in Attika war stimmberechtigt.
+- Erklärung: Belege nennen, wer ausgeschlossen war und wie groß die Gruppe der Bürger war.
 - Link: [../?via=tutor#belege-kap2](../?via=tutor#belege-kap2)

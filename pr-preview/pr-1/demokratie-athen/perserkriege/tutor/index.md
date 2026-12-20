@@ -89,14 +89,15 @@ Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten
 
 ### Aufgabe ruderer
 
-- Aufgabe: Warum stärkten die Perserkriege die Demokratie in Athen?
+- Aufgabe: Nach dem Sieg bei Salamis fordern Ruderer aus armen Familien mehr Mitsprache in Athen. Warum hatte das Gewicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ärmere Bürger ruderten die Schiffe zum Sieg und forderten dafür Mitbestimmung. – Genau: Wer zum Sieg beitrug, wollte mitbestimmen.
-  - ✗ Die Perser führten die Demokratie in Athen ein. – Die Perser waren Gegner Athens.
-  - ✗ Ein König rettete Athen und gab das Land dem Volk. – Athen hatte keinen König.
-- Lösung: Ärmere Bürger ruderten die Schiffe zum Sieg und forderten dafür Mitbestimmung.
-- Erklärung: Die Flotte brauchte viele Ruderer. Wer sie stellte, bekam mehr Gewicht.
+  - ✓ Die Flotte hatte Athen gerettet und brauchte sie, deshalb wollten sie mitentscheiden. – Wer zum Sieg beitrug, forderte Rechte.
+  - ✗ Reiche Bürger hatten nach dem Sieg freiwillig alle Ämter abgegeben. – Davon berichten die Quellen nicht.
+  - ✗ Sparta hatte Athen nach dem Sieg zu einer Volksherrschaft gezwungen. – Sparta war keine Demokratie.
+  - ✗ Die Perser hatten den Ruderern Land und Ämter versprochen. – Die Perser waren Gegner Athens.
+- Lösung: Die Flotte hatte Athen gerettet und brauchte sie, deshalb wollten sie mitentscheiden.
+- Erklärung: Antike Schriftsteller deuten es so: Die Ruderer der Flotte stärkten die Demokratie.
 - Link: [../?via=tutor#ruderer](../?via=tutor#ruderer)
 
 ### Aufgabe orte-ereignisse
@@ -109,12 +110,13 @@ Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten
 
 ### Aufgabe folgen
 
-- Aufgabe: Welche Folgen hatten die Perserkriege? Wähle alles, was stimmt.
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Welche Aussage über die Folgen der Perserkriege lässt sich mit der Seite begründen?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Athen wurde die führende Seemacht. – Mit dem Seebund und der Flotte.
-  - ✓ Die Demokratie in Athen wurde stärker. – Die Ruderer wollten mitbestimmen.
-  - ✗ Griechenland wurde ein Teil des Perserreichs. – Die Perser verloren.
-- Lösung: Athen wurde die führende Seemacht.; Die Demokratie in Athen wurde stärker.
-- Erklärung: Der Sieg machte Athen stark.
+  - ✓ Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund. – Der Seebund machte Athen mächtig.
+  - ✗ Athen verlor seine Flotte und musste sie den Spartanern ausliefern. – Athen baute eine große Flotte auf.
+  - ✗ Die Poleis schlossen sich zu einem einzigen Staat zusammen. – Sie blieben selbstständig, nur Athen führte einen Bund.
+  - ✗ Das Perserreich zerfiel und die Perser wurden aus Asien vertrieben. – Das Perserreich blieb bestehen.
+- Lösung: Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund.
+- Erklärung: Der Sieg machte Athen stark und gab dem Seebund seine Macht.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)

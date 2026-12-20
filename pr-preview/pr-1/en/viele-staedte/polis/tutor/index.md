@@ -79,14 +79,15 @@ A polis is **more than the town**: the fields and villages around it belong to i
 
 ### Exercise warum-viele
 
-- Task: Why did Greece have many independent poleis?
+- Task: About 700 BC a traveller says that Greece has hundreds of independent cities. How do you best explain this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Mountains and sea separated the valleys, so the communities lived apart. – Right: routes were long and hard, so each community ran its own affairs.
-  - ✗ A king divided the land into cities. – There was no king over the whole of Greece.
-  - ✗ The cities were founded by the Persians. – The poleis grew from within, long before the Persian Wars.
-- Solution: Mountains and sea separated the valleys, so the communities lived apart.
-- Explanation: The landscape made travel hard. So the communities stayed small and independent.
+  - ✓ Mountains and sea separated the valleys, so each community ran its own affairs. – Right: routes were long, so each community stayed on its own.
+  - ✗ A powerful king had divided the land into many cities for administration. – There was no king over the whole of Greece.
+  - ✗ The Greeks were quarrelsome and did not want any common faith. – They had gods in common. The reason lies in the landscape.
+  - ✗ Foreign conquerors had gradually divided the land into city territories. – The poleis grew from within, not through conquerors.
+- Solution: Mountains and sea separated the valleys, so each community ran its own affairs.
+- Explanation: The landscape separated the valleys. So the communities stayed small and independent.
 - Link: [../?via=tutor#warum-viele](../?via=tutor#warum-viele)
 
 ### Exercise teile-polis
@@ -99,10 +100,10 @@ A polis is **more than the town**: the fields and villages around it belong to i
 
 ### Exercise ein-staat
 
-- Task: About 700 BC there was a country called Greece with one common government.
+- Task: An Athenian and a Spartan meet about 700 BC. They speak the same language and pray to the same gods. Conclusion: they live in the same state.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Each polis governed itself. Language, gods and festivals were shared, but not a government.
+- Explanation: Language and gods linked them, but Athens and Sparta were two poleis with laws and armies of their own.
 - Link: [../?via=tutor#ein-staat](../?via=tutor#ein-staat)
 
 ### Exercise gehoert-polis
@@ -110,10 +111,11 @@ A polis is **more than the town**: the fields and villages around it belong to i
 - Task: What belongs to a polis? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The town – The centre of the polis.
-  - ✓ The land and villages around it – The countryside belongs to the polis too.
-  - ✓ Its own laws – Each polis made its own laws.
-  - ✗ One king for all Greeks – There was no common king.
-- Solution: The town; The land and villages around it; Its own laws
-- Explanation: A polis is a town and its land with its own laws, but without a common ruler.
+  - ✓ The town with hill fort and market square – The centre of the polis.
+  - ✓ The villages and fields around the town – The countryside belongs to the polis too.
+  - ✓ Its own laws and its own army – Each polis arranged this itself.
+  - ✗ A common army of all Greeks – There was no such army. Armies belonged to the single poleis.
+  - ✗ Only the city wall and what lies inside – The polis also included the land outside.
+- Solution: The town with hill fort and market square; The villages and fields around the town; Its own laws and its own army
+- Explanation: A polis is a town and its land with its own laws and its own army.
 - Link: [../?via=tutor#gehoert-polis](../?via=tutor#gehoert-polis)

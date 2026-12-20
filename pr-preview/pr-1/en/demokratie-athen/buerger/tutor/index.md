@@ -111,22 +111,24 @@ Who could do what?:
 
 ### Exercise zehn
 
-- Task: According to rough estimates, about how many of ten people in Attica could vote?
-- Answer format: type a number (out of ten)
-- Solution: 1 out of ten
-- Explanation: About one in ten.
+- Task: In Attica about 300,000 people lived about 430 BC according to rough estimates, of whom about 30,000 were citizens. About how many out of 100 people could vote?
+- Answer format: type a number (out of 100)
+- Solution: 10 out of 100
+- Explanation: 30,000 out of 300,000 is 10 out of 100. Women, metics and slaves are missing.
 - Typical mistakes and what the app says:
-  - 9: That would be almost everyone. In Athens only the citizens could vote.
+  - 90: Those are the ones who could not vote. The question asks for the small group of citizens.
+  - 1: You divided by 3,000,000. Work out 30,000 : 300,000 times 100.
 - Link: [../?via=tutor#zehn](../?via=tutor#zehn)
 
 ### Exercise urteil-demokratie
 
-- Task: Was Athens a democracy? What is the judgement?
+- Task: A child says: "Athens was a democracy because the people had a say." What is a reasoned judgement?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Yes, but only for a small part of the people: the adult citizens. – The citizens had a say themselves, the others did not.
-  - ✗ Yes, everyone had a say. – Women, metics and slaves could not.
-  - ✗ No, it was a monarchy. – There was no king.
-- Solution: Yes, but only for a small part of the people: the adult citizens.
+  - ✓ Yes, but only for citizens: women, metics and slaves had no say. – The judgement names who had a say and who did not.
+  - ✗ Yes, because in Athens every adult could vote in the assembly. – Many adults could not vote.
+  - ✗ No, because offices were filled by lot and not elected. – The lot gave all citizens equal chances. It does not make Athens undemocratic.
+  - ✗ No, because the generals decided everything alone without the citizens. – The assembly decided.
+- Solution: Yes, but only for citizens: women, metics and slaves had no say.
 - Explanation: The judgement names who could have a say and who could not.
 - Link: [../?via=tutor#urteil-demokratie](../?via=tutor#urteil-demokratie)

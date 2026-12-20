@@ -89,15 +89,16 @@ Source card for Plato:
 
 ### Exercise gruende
 
-- Task: What reasons did Greeks have for founding a colony? Choose everything that is true.
+- Task: A man from a crowded polis thinks of moving to a colony. Which reasons fit? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ There was too little land for everyone. – Yes, land became scarce in the narrow valleys.
-  - ✓ Traders looked for metals and grain. – Yes, new harbours helped trade.
-  - ✓ After a conflict some left. – Yes, the losers started anew elsewhere.
-  - ✗ A great king ordered it. – There was no king over all Greeks; the cities decided for themselves.
-- Solution: There was too little land for everyone.; Traders looked for metals and grain.; After a conflict some left.
-- Explanation: Land, trade and conflict drove the Greeks across the sea.
+  - ✓ The land is no longer enough for all families. – This was a main reason.
+  - ✓ Traders look for new harbours for metals and grain. – Trade was a main reason.
+  - ✓ His group lost a quarrel and has to leave. – Losers started anew elsewhere.
+  - ✗ The mother city wants to conquer and rule foreign land. – Colonies were mostly poleis of their own, not conquests of the mother city.
+  - ✗ A law of all Greeks demands that everyone leaves. – There was no law for all Greeks.
+- Solution: The land is no longer enough for all families.; Traders look for new harbours for metals and grain.; His group lost a quarrel and has to leave.
+- Explanation: Land, trade and conflict drove people across the sea; the mother city mostly did not want to conquer.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Exercise kolonien-zuordnen
@@ -110,20 +111,26 @@ Source card for Plato:
 
 ### Exercise kolonie-gehoert
 
-- Task: A Greek colony belonged to its mother city like a village belongs to a town.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Usually the colony was a polis of its own. There were links to the mother city, for example shared festivals.
+- Task: Children say a colony belongs to its mother city the way a village belongs to a town. What is really true?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The colony is usually a polis of its own that stays linked to its mother city. – For example through shared festivals and gods.
+  - ✗ The colony must pay taxes to the mother city and obey its laws. – Usually the colony had laws of its own.
+  - ✗ The colony is only a trading post where no families live. – Settlers moved with their families and founded cities.
+  - ✗ The colony is ruled by a governor from the mother city. – Usually the colony governed itself.
+- Solution: The colony is usually a polis of its own that stays linked to its mother city.
+- Explanation: The colony was usually a polis of its own with links to its mother city.
 - Link: [../?via=tutor#kolonie-gehoert](../?via=tutor#kolonie-gehoert)
 
 ### Exercise platon
 
-- Task: What does the sentence that Plato lets Socrates say tell us about the Greeks?
+- Task: Socrates says in Plato that the Greeks lived "like ants or frogs round a pond". What does this tell us about whether the Greeks were one country?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They lived scattered around a sea, each group on only a small stretch. – That is the picture of ants or frogs round a pond.
-  - ✗ They lived in one single big city. – The opposite: many cities on many coasts.
-  - ✗ They had conquered the whole sea. – Plato says they live on only a small part.
-- Solution: They lived scattered around a sea, each group on only a small stretch.
-- Explanation: The comparison shows: the Greeks lived widely scattered, but all by the water.
+  - ✓ They lived in many small groups by the same sea without being one country. – The sea linked them, but there were many separate cities.
+  - ✗ They had already joined together in one big state around the sea. – The picture names many animals at a pond, not one state.
+  - ✗ They ruled the whole sea and all the countries on its coasts. – The sentence says they take up only a small part.
+  - ✗ They lived poor and unimportant, which is why others despised them. – The sentence says nothing about that.
+- Solution: They lived in many small groups by the same sea without being one country.
+- Explanation: The picture shows many small groups at the same water, not one state. It is a simile, not a report on settlements.
 - Link: [../?via=tutor#platon](../?via=tutor#platon)

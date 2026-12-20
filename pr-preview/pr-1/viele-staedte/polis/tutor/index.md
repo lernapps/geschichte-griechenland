@@ -79,14 +79,15 @@ Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörf
 
 ### Aufgabe warum-viele
 
-- Aufgabe: Warum gab es in Griechenland viele selbstständige Poleis?
+- Aufgabe: Um 700 v. Chr. erzählt ein Reisender, in Griechenland gebe es Hunderte selbstständiger Städte. Wie erklärst du das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Berge und Meer trennten die Täler, darum lebten die Gemeinschaften getrennt. – Genau: Wege waren lang und schwer, jede Gemeinschaft regelte ihre Dinge selbst.
-  - ✗ Ein König teilte das Land in Städte auf. – Es gab keinen König über ganz Griechenland.
-  - ✗ Die Städte wurden von den Persern gegründet. – Die Poleis entstanden aus eigener Kraft, lange vor den Perserkriegen.
-- Lösung: Berge und Meer trennten die Täler, darum lebten die Gemeinschaften getrennt.
-- Erklärung: Die Landschaft machte Reisen schwer. So blieben die Gemeinschaften klein und unabhängig.
+  - ✓ Gebirge und Meer trennten die Täler, daher regelte jede Gemeinschaft ihre Dinge selbst. – Genau: Wege waren lang, jede Gemeinschaft blieb für sich.
+  - ✗ Ein mächtiger König hatte das Land in viele Städte zur Verwaltung aufgeteilt. – Es gab keinen König über ganz Griechenland.
+  - ✗ Die Griechen waren zerstritten und wollten keinen gemeinsamen Glauben haben. – Sie hatten gemeinsame Götter. Der Grund liegt in der Landschaft.
+  - ✗ Fremde Eroberer hatten das Land nach und nach in Stadtgebiete geteilt. – Die Poleis wuchsen von innen, nicht durch Eroberer.
+- Lösung: Gebirge und Meer trennten die Täler, daher regelte jede Gemeinschaft ihre Dinge selbst.
+- Erklärung: Die Landschaft trennte die Täler. So blieben die Gemeinschaften klein und unabhängig.
 - Link: [../?via=tutor#warum-viele](../?via=tutor#warum-viele)
 
 ### Aufgabe teile-polis
@@ -99,10 +100,10 @@ Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörf
 
 ### Aufgabe ein-staat
 
-- Aufgabe: Um 700 v. Chr. gab es ein Land Griechenland mit einer gemeinsamen Regierung.
+- Aufgabe: Ein Athener und ein Spartaner treffen sich um 700 v. Chr. Sie sprechen dieselbe Sprache und beten zu denselben Göttern. Folgerung: Sie leben im selben Staat.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Jede Polis regierte sich selbst. Gemeinsam waren Sprache, Götter und Feste, aber keine Regierung.
+- Erklärung: Sprache und Götter verbanden sie, aber Athen und Sparta waren zwei Poleis mit eigenen Gesetzen und Heeren.
 - Link: [../?via=tutor#ein-staat](../?via=tutor#ein-staat)
 
 ### Aufgabe gehoert-polis
@@ -110,10 +111,11 @@ Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörf
 - Aufgabe: Was gehört zu einer Polis? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Stadt – Das Zentrum der Polis.
-  - ✓ Das Land und die Dörfer ringsum – Auch das Umland gehört zur Polis.
-  - ✓ Eigene Gesetze – Jede Polis machte ihre Gesetze selbst.
-  - ✗ Ein König für alle Griechen – Es gab keinen gemeinsamen König.
-- Lösung: Die Stadt; Das Land und die Dörfer ringsum; Eigene Gesetze
-- Erklärung: Eine Polis ist Stadt und Umland mit eigenen Gesetzen, aber ohne gemeinsamen Herrscher.
+  - ✓ Die Stadt mit Burgberg und Marktplatz – Das Zentrum der Polis.
+  - ✓ Die Dörfer und Felder rund um die Stadt – Auch das Umland gehört zur Polis.
+  - ✓ Eigene Gesetze und ein eigenes Heer – Jede Polis regelte das selbst.
+  - ✗ Ein gemeinsames Heer aller Griechen – Ein solches Heer gab es nicht. Heere gehörten den einzelnen Poleis.
+  - ✗ Nur die Stadtmauer und das, was innerhalb liegt – Die Polis umfasste auch das Land draußen.
+- Lösung: Die Stadt mit Burgberg und Marktplatz; Die Dörfer und Felder rund um die Stadt; Eigene Gesetze und ein eigenes Heer
+- Erklärung: Eine Polis ist Stadt und Umland mit eigenen Gesetzen und eigenem Heer.
 - Link: [../?via=tutor#gehoert-polis](../?via=tutor#gehoert-polis)

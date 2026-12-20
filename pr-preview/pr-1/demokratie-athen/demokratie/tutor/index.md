@@ -103,40 +103,52 @@ Quellenkärtchen zur Rede des Perikles:
 
 ### Aufgabe quelle-demokratie
 
-- Aufgabe: Was sagt Perikles nach der Quelle über die Demokratie?
+- Aufgabe: Perikles sagt in der Rede, Athens Verfassung ruhe „auf der Mehrheit“. Was solltest du bei dieser Quelle bedenken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Staat ruht auf der Mehrheit, nicht auf wenigen. – So steht es im Text.
-  - ✗ Ein König regiert Athen allein. – Das Gegenteil steht dort.
-  - ✗ Nur Adlige dürfen mitreden. – Der Text nennt die Mehrheit.
-- Lösung: Der Staat ruht auf der Mehrheit, nicht auf wenigen.
-- Erklärung: Perikles lobt, dass viele mitbestimmen. Er war aber selbst Politiker und sprach für Athen.
+  - ✓ Perikles war Politiker und lobte Athen; die Rede sagt nicht, wer zur Mehrheit zählte. – Die Quelle zeigt eine Sicht von Athenern, nicht die aller Menschen dort.
+  - ✗ Perikles war ein unbeteiligter Fremder, daher gilt jedes Wort als sicher. – Er war selbst Politiker in Athen.
+  - ✗ Perikles schrieb die Rede selbst auf, deshalb ist sie ein Gesetzestext. – Thukydides schrieb sie auf; sie ist kein Gesetz.
+  - ✗ Die Rede beschreibt die Verfassung Spartas und lobt dort die Könige. – Sie handelt von Athen.
+- Lösung: Perikles war Politiker und lobte Athen; die Rede sagt nicht, wer zur Mehrheit zählte.
+- Erklärung: Eine Quelle zeigt eine Sicht. Perikles wirbt für Athen und nennt nicht, wer ausgeschlossen war.
 - Link: [../?via=tutor#quelle-demokratie](../?via=tutor#quelle-demokratie)
 
 ### Aufgabe strategen-gewaehlt
 
-- Aufgabe: Die Strategen wurden gewählt, die meisten anderen Ämter per Los besetzt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Für Strategen zählte Können. Bei den anderen Ämtern sollte jeder dieselbe Chance haben.
+- Aufgabe: Die meisten Ämter in Athen wurden per Los vergeben, die Strategen aber gewählt. Warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Strategen brauchten Können im Krieg, bei anderen Ämtern sollte jeder dieselbe Chance haben. – Das Los gab allen gleiche Chancen, Wahl suchte die Fähigsten.
+  - ✗ Strategen waren Adlige, die ihr Amt von ihren Vätern erbten. – Sie wurden jedes Jahr gewählt.
+  - ✗ Das Los war bei Kriegsführung verboten, weil es als unheilig galt. – Für das Los gab es dort kein religiöses Verbot.
+  - ✗ Die Strategen ernannte der Rat der 500 für zehn Jahre. – Das Volk wählte sie für ein Jahr.
+- Lösung: Strategen brauchten Können im Krieg, bei anderen Ämtern sollte jeder dieselbe Chance haben.
+- Erklärung: Für Können wählte man, für gleiche Chancen loste man.
 - Link: [../?via=tutor#strategen-gewaehlt](../?via=tutor#strategen-gewaehlt)
 
 ### Aufgabe versammlung-jahr
 
-- Aufgabe: Wie oft im Jahr trat die Volksversammlung ungefähr zusammen?
-- Antwortformat: eine Zahl eintippen (Mal)
-- Lösung: 40 Mal (erlaubte Abweichung: 5 Mal)
-- Erklärung: Ungefähr 40-mal im Jahr, also alle paar Wochen mehrmals.
+- Aufgabe: Die Volksversammlung tagte etwa 40-mal im Jahr, nur Bürger durften hingehen. Was bedeutete das für einen armen Bauern, der weit entfernt wohnte?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er durfte mitbestimmen, konnte aber oft nicht kommen, weil Weg und Arbeit zu viel Zeit kosteten. – Mitbestimmen heißt auch, Zeit dafür zu haben.
+  - ✗ Er wurde für jede Sitzung von der Polis mit einem Esel abgeholt. – So etwas ist nicht überliefert.
+  - ✗ Er durfte nicht kommen, weil nur Städter Bürger waren. – Auch Bauern aus Attika waren Bürger.
+  - ✗ Er musste nicht kommen, weil der Rat alle Beschlüsse allein fasste. – Beschlossen hat die Volksversammlung.
+- Lösung: Er durfte mitbestimmen, konnte aber oft nicht kommen, weil Weg und Arbeit zu viel Zeit kosteten.
+- Erklärung: Die Rechte standen allen Bürgern zu, genutzt haben sie vor allem die, die Zeit hatten.
 - Link: [../?via=tutor#versammlung-jahr](../?via=tutor#versammlung-jahr)
 
 ### Aufgabe scherben
 
-- Aufgabe: Was geschah beim Scherbengericht?
+- Aufgabe: Ein Politiker in Athen wird immer mächtiger. Wozu konnte das Scherbengericht dienen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Mann mit den meisten Scherben musste Athen für zehn Jahre verlassen. – So schützte man die Demokratie vor Menschen, die zu mächtig wurden.
-  - ✗ Der Mann mit den meisten Scherben wurde Stratege. – Es war eine Strafe, keine Ehre.
-  - ✗ Die Scherben zeigten, wie viele Bürger es gab. – Sie dienten der Abstimmung.
-- Lösung: Der Mann mit den meisten Scherben musste Athen für zehn Jahre verlassen.
-- Erklärung: Das Scherbengericht war ein Mittel gegen zu viel Macht.
+  - ✓ Die Bürger konnten ihn für zehn Jahre aus Athen verbannen, bevor er zu mächtig wurde. – Das schützte die Demokratie vor Alleinherrschern.
+  - ✗ Die Bürger konnten ihn zum Strategen auf Lebenszeit wählen, um ihn zu ehren. – Es war eine Strafe, keine Ehre.
+  - ✗ Der Rat konnte ihn nach einem Gerichtsverfahren hinrichten lassen. – Das Scherbengericht verbannte nur und war kein Prozess.
+  - ✗ Die Volksgerichte konnten sein Vermögen einziehen und an alle verteilen. – Es ging um zehn Jahre Verbannung.
+- Lösung: Die Bürger konnten ihn für zehn Jahre aus Athen verbannen, bevor er zu mächtig wurde.
+- Erklärung: Das Scherbengericht war ein Mittel gegen zu viel Macht eines einzelnen Mannes.
 - Link: [../?via=tutor#scherben](../?via=tutor#scherben)

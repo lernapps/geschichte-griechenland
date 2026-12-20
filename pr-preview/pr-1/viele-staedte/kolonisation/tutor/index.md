@@ -89,15 +89,16 @@ Quellenkärtchen zu Platon:
 
 ### Aufgabe gruende
 
-- Aufgabe: Welche Gründe hatten Griechen, eine Kolonie zu gründen? Wähle alles, was stimmt.
+- Aufgabe: Ein Mann aus einer überfüllten Polis erwägt, in eine Kolonie zu ziehen. Welche Gründe passen? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es gab zu wenig Land für alle. – Ja, in den engen Tälern wurde das Land knapp.
-  - ✓ Händler suchten Metalle und Getreide. – Ja, neue Häfen halfen dem Handel.
-  - ✓ Nach einem Streit zogen manche fort. – Ja, Verlierer gründeten anderswo neu.
-  - ✗ Ein Großkönig befahl es. – Es gab keinen König über alle Griechen; die Städte entschieden selbst.
-- Lösung: Es gab zu wenig Land für alle.; Händler suchten Metalle und Getreide.; Nach einem Streit zogen manche fort.
-- Erklärung: Land, Handel und Streit trieben die Griechen übers Meer.
+  - ✓ Das Land reicht für alle Familien nicht mehr. – Das war ein Hauptgrund.
+  - ✓ Händler suchen neue Häfen für Metalle und Getreide. – Handel war ein Hauptgrund.
+  - ✓ Seine Gruppe verlor einen Streit und muss gehen. – Verlierer gründeten anderswo neu.
+  - ✗ Die Mutterstadt will fremdes Land erobern und beherrschen. – Kolonien waren meist eigene Poleis, nicht Eroberungen der Mutterstadt.
+  - ✗ Ein Gesetz aller Griechen verlangt, dass jeder fortzieht. – Es gab kein Gesetz für alle Griechen.
+- Lösung: Das Land reicht für alle Familien nicht mehr.; Händler suchen neue Häfen für Metalle und Getreide.; Seine Gruppe verlor einen Streit und muss gehen.
+- Erklärung: Land, Handel und Streit trieben Menschen übers Meer; erobern wollte die Mutterstadt meist nicht.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Aufgabe kolonien-zuordnen
@@ -110,20 +111,26 @@ Quellenkärtchen zu Platon:
 
 ### Aufgabe kolonie-gehoert
 
-- Aufgabe: Eine griechische Kolonie gehörte der Mutterstadt wie ein Dorf zur Stadt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Meist war die Kolonie eine eigene Polis. Zur Mutterstadt gab es Bindungen, zum Beispiel gemeinsame Feste.
+- Aufgabe: Eine Kolonie, sagen Kinder, gehört der Mutterstadt so wie ein Dorf der Stadt. Was stimmt wirklich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Kolonie ist meist eine eigene Polis, die mit der Mutterstadt verbunden bleibt. – Zum Beispiel durch gemeinsame Feste und Götter.
+  - ✗ Die Kolonie muss der Mutterstadt Steuern zahlen und ihre Gesetze befolgen. – Meist gab es eigene Gesetze in der Kolonie.
+  - ✗ Die Kolonie ist nur ein Handelslager, in dem keine Familien wohnen. – Siedler zogen mit Familien und gründeten Städte.
+  - ✗ Die Kolonie wird von einem Statthalter der Mutterstadt regiert. – Meist regierte sich die Kolonie selbst.
+- Lösung: Die Kolonie ist meist eine eigene Polis, die mit der Mutterstadt verbunden bleibt.
+- Erklärung: Die Kolonie war meist eine eigene Polis mit Bindungen zur Mutterstadt.
 - Link: [../?via=tutor#kolonie-gehoert](../?via=tutor#kolonie-gehoert)
 
 ### Aufgabe platon
 
-- Aufgabe: Was sagt der Satz, den Platon Sokrates sagen lässt, über die Griechen?
+- Aufgabe: Sokrates sagt bei Platon, die Griechen wohnten „wie Ameisen oder Frösche um einen Teich“. Was folgt daraus für die Frage, ob die Griechen ein Land waren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie wohnten verstreut rund um ein Meer, jede Gruppe nur an einem kleinen Stück. – Das ist das Bild von den Ameisen oder Fröschen um einen Teich.
-  - ✗ Sie lebten in einer einzigen großen Stadt. – Das Gegenteil: viele Städte an vielen Küsten.
-  - ✗ Sie hatten das ganze Meer erobert. – Platon sagt, sie wohnen nur an einem kleinen Teil.
-- Lösung: Sie wohnten verstreut rund um ein Meer, jede Gruppe nur an einem kleinen Stück.
-- Erklärung: Der Vergleich zeigt: Die Griechen lebten weit verstreut, aber alle am Wasser.
+  - ✓ Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein. – Das Meer verband, aber es gab viele getrennte Städte.
+  - ✗ Sie hatten sich schon zu einem großen Staat rund um das Meer zusammengeschlossen. – Das Bild nennt viele Tiere an einem Teich, nicht einen Staat.
+  - ✗ Sie beherrschten das ganze Meer und alle Länder an seinen Küsten. – Der Satz sagt, sie nehmen nur einen kleinen Teil ein.
+  - ✗ Sie lebten arm und bedeutungslos, weshalb andere sie verachteten. – Darüber sagt der Satz nichts.
+- Lösung: Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein.
+- Erklärung: Das Bild zeigt: viele kleine Gruppen am selben Wasser, nicht ein Staat. Es ist ein Gleichnis, kein Siedlungsbericht.
 - Link: [../?via=tutor#platon](../?via=tutor#platon)

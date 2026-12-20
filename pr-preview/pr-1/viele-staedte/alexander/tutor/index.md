@@ -87,58 +87,67 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 
 ### Aufgabe athener
 
-- Aufgabe: Alexander der Große kam aus Athen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Er war Makedone. Athen gehörte zu den Poleis, die Makedonien beherrschte.
+- Aufgabe: In Alexandria lesen gebildete Ägypter um 250 v. Chr. Bücher auf Griechisch. Was zeigt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Griechische Sprache und Kultur hatten sich über Griechenland hinaus verbreitet. – Das nennt man Hellenismus.
+  - ✗ Ägypten war nach Alexanders Tod wieder ein Teil der Poleis in Griechenland. – Ägypten wurde ein eigenes Reich der Ptolemäer.
+  - ✗ Die Ägypter hatten ihre eigene Sprache und Götter ganz aufgegeben. – Es mischte sich Altes mit Neuem.
+  - ✗ Athen hatte Ägypten erobert und dort griechische Schulen eingerichtet. – Erobert hatte Alexander von Makedonien, nicht Athen.
+- Lösung: Griechische Sprache und Kultur hatten sich über Griechenland hinaus verbreitet.
+- Erklärung: Nach Alexander wurde Griechisch in vielen Ländern Sprache der Gebildeten: Hellenismus.
 - Link: [../?via=tutor#athener](../?via=tutor#athener)
 
 ### Aufgabe nachfolger
 
-- Aufgabe: Welche Reiche entstanden nach Alexanders Tod? Wähle alles, was stimmt.
+- Aufgabe: Welche Reiche gab es nach Alexanders Tod? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Reich der Ptolemäer in Ägypten – Ja, mit der Hauptstadt Alexandria.
-  - ✓ Das Reich der Seleukiden in Asien – Ja, es reichte über weite Teile des alten Perserreichs.
-  - ✓ Das Reich der Antigoniden in Makedonien und Griechenland – Ja, sie herrschten über Makedonien und große Teile Griechenlands.
-  - ✗ Ein einziges Reich mit einem Nachfolger – Die Feldherren teilten das Reich unter sich auf.
-- Lösung: Das Reich der Ptolemäer in Ägypten; Das Reich der Seleukiden in Asien; Das Reich der Antigoniden in Makedonien und Griechenland
-- Erklärung: Aus dem einen Reich wurden mehrere.
+  - ✓ Das Reich der Seleukiden in Asien – Ja, es lag im Gebiet des alten Perserreichs.
+  - ✓ Das Reich der Antigoniden in Makedonien – Ja, es beherrschte Makedonien und Teile Griechenlands.
+  - ✗ Ein neues Perserreich unter einem Großkönig – Das Perserreich war besiegt und kehrte nicht zurück.
+  - ✗ Ein Reich aller Poleis unter der Führung Athens – Athen führte keinen solchen Bund mehr.
+- Lösung: Das Reich der Ptolemäer in Ägypten; Das Reich der Seleukiden in Asien; Das Reich der Antigoniden in Makedonien
+- Erklärung: Die Feldherren teilten das Reich in mehrere Königreiche.
 - Link: [../?via=tutor#nachfolger](../?via=tutor#nachfolger)
 
 ### Aufgabe hellenismus
 
-- Aufgabe: Was bedeutet Hellenismus?
+- Aufgabe: Ein Kind sagt: „Hellenismus heißt, dass die Griechen Alexanders Reich regierten.“ Was ist daran falsch oder ungenau?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Griechische Sprache und Kultur verbreiten sich weit über Griechenland hinaus. – So ist es: von Ägypten bis nach Asien.
-  - ✗ Die Griechen fliehen vor den Persern. – Es geht um die Ausbreitung der Kultur, nicht um Flucht.
-  - ✗ Die Römer erobern Griechenland. – Das ist ein späteres Ereignis.
-- Lösung: Griechische Sprache und Kultur verbreiten sich weit über Griechenland hinaus.
-- Erklärung: Hellenismus meint die Ausbreitung der griechischen Kultur.
+  - ✓ Der Hellenismus meint die Ausbreitung griechischer Kultur, nicht eine Herrschaft der Griechen. – Regiert haben Makedonen und ihre Nachfolger.
+  - ✗ Alexanders Reich wurde nie von Griechen oder Makedonen regiert. – Makedonen regierten es, später ihre Nachfolger.
+  - ✗ Der Hellenismus begann erst, als die Römer Griechenland eroberten. – Er begann mit Alexanders Zug.
+  - ✗ Der Hellenismus war die Zeit, in der Poleis die wichtigsten Staaten waren. – Jetzt waren große Reiche wichtiger.
+- Lösung: Der Hellenismus meint die Ausbreitung griechischer Kultur, nicht eine Herrschaft der Griechen.
+- Erklärung: Hellenismus bezeichnet die Verbreitung griechischer Sprache und Kultur nach Alexander.
 - Link: [../?via=tutor#hellenismus](../?via=tutor#hellenismus)
 
 ### Aufgabe urteil-belege
 
-- Aufgabe: Welche Belege stützen die Antwort „Die Griechen hatten eine gemeinsame Kultur“? Wähle alles, was stimmt.
+- Aufgabe: „Die Griechen hatten eine gemeinsame Kultur.“ Welche Belege stützen das? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie sprachen dieselbe Sprache. – Das nennt auch Herodot.
-  - ✓ Sie glaubten an dieselben Götter. – Götter und Mythen kannten alle.
-  - ✓ Sie feierten gemeinsam in Olympia. – Die Spiele ruhten alle Kriege.
-  - ✗ Sie hatten dieselbe Regierung. – Jede Polis regierte sich selbst.
-- Lösung: Sie sprachen dieselbe Sprache.; Sie glaubten an dieselben Götter.; Sie feierten gemeinsam in Olympia.
-- Erklärung: Sprache, Götter und Feste waren gemeinsam, die Regierung nicht.
+  - ✓ Sie sprachen dieselbe Sprache, wie Herodot sagt. – Eine Quelle nennt es ausdrücklich.
+  - ✓ Sie kannten dieselben Götter und Mythen. – Götter verbanden Poleis wie Athen und Sparta.
+  - ✓ Sie trafen sich zu den Spielen in Olympia. – Dort ruhten die Kriege.
+  - ✗ Sie hatten dieselbe Regierung und dieselben Gesetze. – Jede Polis regierte sich selbst.
+  - ✗ Sie führten gemeinsam alle Kriege gegen ihre Nachbarn. – Poleis führten oft Krieg gegeneinander.
+- Lösung: Sie sprachen dieselbe Sprache, wie Herodot sagt.; Sie kannten dieselben Götter und Mythen.; Sie trafen sich zu den Spielen in Olympia.
+- Erklärung: Sprache, Götter und Feste waren gemeinsam, Regierung und Gesetze nicht.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-art
 
-- Aufgabe: Welcher Satz fasst das Kapitel am besten zusammen?
+- Aufgabe: Ein Kind urteilt: „Die Griechen waren verbunden, obwohl sie in vielen Städten lebten.“ Welche Begründung macht das Urteil stark?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Griechen waren politisch getrennt, aber kulturell verbunden. – Eigene Poleis, gemeinsame Sprache, Götter und Spiele.
-  - ✗ Die Griechen waren ein einziger Staat. – Es gab viele selbstständige Poleis.
-  - ✗ Die Griechen hatten nichts gemeinsam. – Sprache, Götter und Spiele verbanden sie.
-- Lösung: Die Griechen waren politisch getrennt, aber kulturell verbunden.
-- Erklärung: Eine Antwort braucht einen Satz und Belege.
+  - ✓ Sie nennt Gemeinsames wie Sprache, Götter und Spiele und sagt, dass die Regierung getrennt blieb. – Ein Urteil braucht Belege und nennt auch den Unterschied.
+  - ✗ Sie sagt nur, dass Griechenland sehr schön und gebirgig war. – Das ist kein Beleg für Verbundenheit.
+  - ✗ Sie nennt allein, dass Athen die größte und stärkste Polis war. – Das sagt nichts über das Verbindende.
+  - ✗ Sie behauptet, es habe einen König gegeben, der alle verband. – Einen solchen König gab es nicht.
+- Lösung: Sie nennt Gemeinsames wie Sprache, Götter und Spiele und sagt, dass die Regierung getrennt blieb.
+- Erklärung: Eine begründete Antwort nennt Belege und den Unterschied.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

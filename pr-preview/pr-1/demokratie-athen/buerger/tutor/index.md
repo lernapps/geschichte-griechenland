@@ -111,22 +111,24 @@ Wer durfte was?:
 
 ### Aufgabe zehn
 
-- Aufgabe: Von zehn Menschen in Attika durften nach groben Schätzungen etwa wie viele abstimmen?
-- Antwortformat: eine Zahl eintippen (von zehn)
-- Lösung: 1 von zehn
-- Erklärung: Etwa einer von zehn.
+- Aufgabe: In Attika lebten um 430 v. Chr. nach groben Schätzungen etwa 300 000 Menschen, davon etwa 30 000 Bürger. Wie viele von 100 Menschen durften etwa abstimmen?
+- Antwortformat: eine Zahl eintippen (von 100)
+- Lösung: 10 von 100
+- Erklärung: 30 000 von 300 000 sind 10 von 100. Frauen, Metöken und Sklaven fehlen.
 - Typische Fehler und was die App sagt:
-  - 9: Das wäre fast alle. In Athen durften nur die Bürger abstimmen.
+  - 90: Das sind die, die nicht abstimmen durften. Gefragt ist die kleine Gruppe der Bürger.
+  - 1: Du hast durch 3 000 000 geteilt. Rechne 30 000 : 300 000 mal 100.
 - Link: [../?via=tutor#zehn](../?via=tutor#zehn)
 
 ### Aufgabe urteil-demokratie
 
-- Aufgabe: War Athen eine Demokratie? Wie lautet das Urteil?
+- Aufgabe: Ein Kind sagt: „Athen war eine Demokratie, denn das Volk bestimmte mit.“ Wie lautet ein begründetes Urteil?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, aber nur für einen kleinen Teil der Menschen: die erwachsenen Bürger. – Die Bürger bestimmten selbst mit, die anderen nicht.
-  - ✗ Ja, alle bestimmten mit. – Frauen, Metöken und Sklaven durften nicht.
-  - ✗ Nein, es war eine Monarchie. – Es gab keinen König.
-- Lösung: Ja, aber nur für einen kleinen Teil der Menschen: die erwachsenen Bürger.
+  - ✓ Ja, aber nur für Bürger: Frauen, Metöken und Sklaven bestimmten nicht mit. – Das Urteil nennt, wer mitbestimmte und wer nicht.
+  - ✗ Ja, denn in Athen durfte jeder Erwachsene in der Volksversammlung abstimmen. – Viele Erwachsene durften nicht abstimmen.
+  - ✗ Nein, denn die Ämter wurden durch das Los vergeben und nicht gewählt. – Das Los gab allen Bürgern gleiche Chancen. Es macht Athen nicht undemokratisch.
+  - ✗ Nein, denn die Strategen entschieden alles allein und ohne die Bürger. – Die Volksversammlung entschied.
+- Lösung: Ja, aber nur für Bürger: Frauen, Metöken und Sklaven bestimmten nicht mit.
 - Erklärung: Das Urteil nennt, wer mitbestimmen durfte und wer nicht.
 - Link: [../?via=tutor#urteil-demokratie](../?via=tutor#urteil-demokratie)

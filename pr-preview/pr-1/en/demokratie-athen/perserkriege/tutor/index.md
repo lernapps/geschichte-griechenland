@@ -89,14 +89,15 @@ After that Athens founded the **Delian League** with many poleis. All paid money
 
 ### Exercise ruderer
 
-- Task: Why did the Persian Wars strengthen democracy in Athens?
+- Task: After the victory at Salamis rowers from poor families demand more say in Athens. Why did this carry weight?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Poorer citizens rowed the ships to victory and demanded a say in return. – Exactly: those who helped win wanted a say.
-  - ✗ The Persians introduced democracy in Athens. – The Persians were Athens' enemies.
-  - ✗ A king saved Athens and gave the land to the people. – Athens had no king.
-- Solution: Poorer citizens rowed the ships to victory and demanded a say in return.
-- Explanation: The fleet needed many rowers. Those who provided them gained weight.
+  - ✓ The fleet had saved Athens and needed them, so they wanted a say. – Those who helped win demanded rights.
+  - ✗ Rich citizens had voluntarily given up all offices after the victory. – The sources do not report this.
+  - ✗ Sparta had forced Athens into popular rule after the victory. – Sparta was not a democracy.
+  - ✗ The Persians had promised the rowers land and offices. – The Persians were Athens' enemies.
+- Solution: The fleet had saved Athens and needed them, so they wanted a say.
+- Explanation: Ancient writers read it this way: the rowers of the fleet strengthened democracy.
 - Link: [../?via=tutor#ruderer](../?via=tutor#ruderer)
 
 ### Exercise orte-ereignisse
@@ -109,12 +110,13 @@ After that Athens founded the **Delian League** with many poleis. All paid money
 
 ### Exercise folgen
 
-- Task: What were the results of the Persian Wars? Choose everything that is true.
-- Answer format: choose all right answers
+- Task: Which statement about the results of the Persian Wars can be justified with this page?
+- Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Athens became the leading sea power. – With the League and the fleet.
-  - ✓ Democracy in Athens became stronger. – The rowers wanted a say.
-  - ✗ Greece became part of the Persian empire. – The Persians lost.
-- Solution: Athens became the leading sea power.; Democracy in Athens became stronger.
-- Explanation: The victory made Athens strong.
+  - ✓ Athens became the leading sea power, and many poleis paid into the League. – The League made Athens powerful.
+  - ✗ Athens lost its fleet and had to hand it to the Spartans. – Athens built up a large fleet.
+  - ✗ The poleis joined together into a single state. – They stayed independent; only Athens led a league.
+  - ✗ The Persian empire fell apart and the Persians were driven out of Asia. – The Persian empire remained.
+- Solution: Athens became the leading sea power, and many poleis paid into the League.
+- Explanation: The victory made Athens strong and gave the League its power.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)

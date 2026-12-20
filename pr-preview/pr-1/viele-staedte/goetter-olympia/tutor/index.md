@@ -97,22 +97,26 @@ Olympia damals und heute:
 
 ### Aufgabe verband
 
-- Aufgabe: Was verband die Griechen auf den Olympischen Spielen besonders?
+- Aufgabe: Herodot lässt die Athener sagen, Griechen verbänden gemeinsame Sprache, Heiligtümer und Sitten. Welches Ereignis zeigt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie feierten gemeinsam ihre Götter und hielten Frieden. – Gemeinsame Feste und Götter machten aus vielen Poleis eine Kultur.
-  - ✗ Sie wählten dort ihre gemeinsame Regierung. – Es gab keine gemeinsame Regierung.
-  - ✗ Sie kämpften dort gegeneinander in einem Krieg. – Während der Spiele ruhten die Kriege.
-- Lösung: Sie feierten gemeinsam ihre Götter und hielten Frieden.
-- Erklärung: Götter, Feste und Spiele verbanden die Poleis.
+  - ✓ Poleis, die sonst Krieg führten, schickten Sportler zu den Spielen in Olympia. – Gemeinsame Götter und Feste verbanden auch Feinde.
+  - ✗ Alle Poleis wählten gemeinsam einen Herrscher über ganz Griechenland. – Einen gemeinsamen Herrscher gab es nicht.
+  - ✗ Athen und Sparta schlossen ihre Städte zu einer einzigen Polis zusammen. – Jede Polis blieb selbstständig.
+  - ✗ Die Poleis führten einheitliche Gesetze und ein gemeinsames Heer ein. – Gesetze und Heere blieben getrennt.
+- Lösung: Poleis, die sonst Krieg führten, schickten Sportler zu den Spielen in Olympia.
+- Erklärung: Gemeinsame Götter und Feste verbanden die Poleis, eine gemeinsame Regierung gab es nicht.
 - Link: [../?via=tutor#verband](../?via=tutor#verband)
 
 ### Aufgabe olympia-abstand
 
-- Aufgabe: Alle wie viele Jahre fanden die Olympischen Spiele im alten Griechenland statt?
-- Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 4 Jahre
-- Erklärung: Alle vier Jahre. Das ist heute noch so.
+- Aufgabe: Die ersten Spiele in Olympia fanden nach der Überlieferung 776 v. Chr. statt, danach alle vier Jahre. In welchem Jahr v. Chr. fanden die dritten Spiele statt?
+- Antwortformat: eine Zahl eintippen (v. Chr.)
+- Lösung: 768 v. Chr.
+- Erklärung: Zweite Spiele 772 v. Chr., dritte Spiele 768 v. Chr. Vor Christus zählen die Jahre rückwärts.
+- Typische Fehler und was die App sagt:
+  - 772: Das wären die zweiten Spiele. Du musst noch einmal vier Jahre weiterzählen.
+  - 784: Vor Christus werden die Jahreszahlen kleiner, nicht größer.
 - Link: [../?via=tutor#olympia-abstand](../?via=tutor#olympia-abstand)
 
 ### Aufgabe frauen

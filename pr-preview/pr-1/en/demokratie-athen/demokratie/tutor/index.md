@@ -103,40 +103,52 @@ Source card for the speech of Pericles:
 
 ### Exercise quelle-demokratie
 
-- Task: What does Pericles say about democracy according to the source?
+- Task: In his speech Pericles says Athens' constitution rests "on the majority". What should you bear in mind about this source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The state rests on the majority, not on a few. – That is what the text says.
-  - ✗ A king rules Athens alone. – The opposite is said there.
-  - ✗ Only nobles may speak. – The text names the majority.
-- Solution: The state rests on the majority, not on a few.
-- Explanation: Pericles praises that many have a say. But he was a politician himself and spoke for Athens.
+  - ✓ Pericles was a politician and praised Athens; the speech does not say who belonged to the majority. – The source shows a view of Athenians, not of everyone there.
+  - ✗ Pericles was an uninvolved foreigner, so every word counts as certain. – He was a politician in Athens himself.
+  - ✗ Pericles wrote the speech down himself, so it is a legal text. – Thucydides wrote it down; it is not a law.
+  - ✗ The speech describes the constitution of Sparta and praises its kings. – It is about Athens.
+- Solution: Pericles was a politician and praised Athens; the speech does not say who belonged to the majority.
+- Explanation: A source shows one view. Pericles promotes Athens and does not name who was excluded.
 - Link: [../?via=tutor#quelle-demokratie](../?via=tutor#quelle-demokratie)
 
 ### Exercise strategen-gewaehlt
 
-- Task: The generals were elected, most other offices were filled by lot.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: For generals skill mattered. For the other offices everyone was to have the same chance.
+- Task: Most offices in Athens were filled by lot, but the generals were elected. Why?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Generals needed skill in war, while for other offices everyone should have the same chance. – The lot gave everyone equal chances, election looked for the ablest.
+  - ✗ Generals were nobles who inherited their office from their fathers. – They were elected every year.
+  - ✗ The lot was forbidden for warfare because it counted as unholy. – There was no religious ban on the lot there.
+  - ✗ The Council of 500 appointed the generals for ten years. – The people elected them for one year.
+- Solution: Generals needed skill in war, while for other offices everyone should have the same chance.
+- Explanation: For skill people elected, for equal chances they used the lot.
 - Link: [../?via=tutor#strategen-gewaehlt](../?via=tutor#strategen-gewaehlt)
 
 ### Exercise versammlung-jahr
 
-- Task: About how often a year did the assembly meet?
-- Answer format: type a number (times)
-- Solution: 40 times (allowed difference: 5 times)
-- Explanation: About 40 times a year, so several times every few weeks.
+- Task: The assembly met about 40 times a year and only citizens could attend. What did this mean for a poor farmer who lived far away?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ He could have a say but often could not come because the way and the work cost too much time. – Having a say also means having time for it.
+  - ✗ He was fetched by the polis with a donkey for each meeting. – Nothing like this is recorded.
+  - ✗ He could not come because only townspeople were citizens. – Farmers from Attica were citizens too.
+  - ✗ He did not have to come because the council made all decisions alone. – The assembly decided.
+- Solution: He could have a say but often could not come because the way and the work cost too much time.
+- Explanation: The rights belonged to all citizens; mostly those used them who had time.
 - Link: [../?via=tutor#versammlung-jahr](../?via=tutor#versammlung-jahr)
 
 ### Exercise scherben
 
-- Task: What happened in ostracism?
+- Task: A politician in Athens is becoming ever more powerful. What could ostracism be used for?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The man with the most shards had to leave Athens for ten years. – This protected democracy from people who became too powerful.
-  - ✗ The man with the most shards became a general. – It was a penalty, not an honour.
-  - ✗ The shards showed how many citizens there were. – They were used for voting.
-- Solution: The man with the most shards had to leave Athens for ten years.
-- Explanation: Ostracism was a means against too much power.
+  - ✓ The citizens could banish him from Athens for ten years before he became too powerful. – This protected democracy from sole rulers.
+  - ✗ The citizens could elect him general for life to honour him. – It was a penalty, not an honour.
+  - ✗ The council could have him executed after a trial. – Ostracism only banished and was no trial.
+  - ✗ The people's courts could seize his property and share it out. – It was about ten years of banishment.
+- Solution: The citizens could banish him from Athens for ten years before he became too powerful.
+- Explanation: Ostracism was a means against too much power of one man.
 - Link: [../?via=tutor#scherben](../?via=tutor#scherben)

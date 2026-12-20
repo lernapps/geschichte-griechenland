@@ -97,22 +97,26 @@ Olympia then and now:
 
 ### Exercise verband
 
-- Task: What especially united the Greeks at the Olympic Games?
+- Task: Herodotus has the Athenians say that Greeks are linked by language, sanctuaries and customs. Which event shows this best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They celebrated their gods together and kept the peace. – Shared festivals and gods made one culture out of many poleis.
-  - ✗ They elected their common government there. – There was no common government.
-  - ✗ They fought each other in a war there. – During the games wars stopped.
-- Solution: They celebrated their gods together and kept the peace.
-- Explanation: Gods, festivals and games linked the poleis.
+  - ✓ Poleis that otherwise fought wars sent athletes to the games at Olympia. – Shared gods and festivals linked even enemies.
+  - ✗ All poleis jointly chose one ruler over the whole of Greece. – There was no common ruler.
+  - ✗ Athens and Sparta merged their cities into one single polis. – Each polis stayed independent.
+  - ✗ The poleis introduced uniform laws and a common army. – Laws and armies stayed separate.
+- Solution: Poleis that otherwise fought wars sent athletes to the games at Olympia.
+- Explanation: Shared gods and festivals linked the poleis; there was no common government.
 - Link: [../?via=tutor#verband](../?via=tutor#verband)
 
 ### Exercise olympia-abstand
 
-- Task: How many years passed between two Olympic Games in ancient Greece?
-- Answer format: type a number (years)
-- Solution: 4 years
-- Explanation: Every four years. This is still so today.
+- Task: According to tradition the first games at Olympia took place in 776 BC, then every four years. In which year BC were the third games held?
+- Answer format: type a number (BC)
+- Solution: 768 BC
+- Explanation: Second games 772 BC, third games 768 BC. Before Christ the years count backwards.
+- Typical mistakes and what the app says:
+  - 772: Those would be the second games. You must count on another four years.
+  - 784: Before Christ the year numbers get smaller, not larger.
 - Link: [../?via=tutor#olympia-abstand](../?via=tutor#olympia-abstand)
 
 ### Exercise frauen

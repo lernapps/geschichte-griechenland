@@ -87,58 +87,67 @@ This is how Greek language and culture spread far beyond Greece. This is called 
 
 ### Exercise athener
 
-- Task: Alexander the Great came from Athens.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: He was Macedonian. Athens was one of the poleis Macedon ruled.
+- Task: In Alexandria educated Egyptians read books in Greek about 250 BC. What does this show?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Greek language and culture had spread beyond Greece. – This is called Hellenism.
+  - ✗ After Alexander's death Egypt was again part of the poleis in Greece. – Egypt became a kingdom of its own under the Ptolemies.
+  - ✗ The Egyptians had given up their own language and gods completely. – Old and new things mixed.
+  - ✗ Athens had conquered Egypt and set up Greek schools there. – Alexander of Macedon had conquered it, not Athens.
+- Solution: Greek language and culture had spread beyond Greece.
+- Explanation: After Alexander Greek became the language of the educated in many countries: Hellenism.
 - Link: [../?via=tutor#athener](../?via=tutor#athener)
 
 ### Exercise nachfolger
 
-- Task: Which kingdoms arose after Alexander's death? Choose everything that is true.
+- Task: Which kingdoms existed after Alexander's death? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The kingdom of the Ptolemies in Egypt – Yes, with Alexandria as capital.
-  - ✓ The kingdom of the Seleucids in Asia – Yes, it covered large parts of the old Persian empire.
-  - ✓ The kingdom of the Antigonids in Macedon and Greece – Yes, they ruled Macedon and much of Greece.
-  - ✗ One single kingdom with one successor – The generals divided the empire among themselves.
-- Solution: The kingdom of the Ptolemies in Egypt; The kingdom of the Seleucids in Asia; The kingdom of the Antigonids in Macedon and Greece
-- Explanation: The one empire became several.
+  - ✓ The kingdom of the Seleucids in Asia – Yes, it lay in the area of the old Persian empire.
+  - ✓ The kingdom of the Antigonids in Macedon – Yes, it ruled Macedon and parts of Greece.
+  - ✗ A new Persian empire under a Great King – The Persian empire was defeated and did not return.
+  - ✗ A kingdom of all poleis led by Athens – Athens no longer led such a league.
+- Solution: The kingdom of the Ptolemies in Egypt; The kingdom of the Seleucids in Asia; The kingdom of the Antigonids in Macedon
+- Explanation: The generals divided the empire into several kingdoms.
 - Link: [../?via=tutor#nachfolger](../?via=tutor#nachfolger)
 
 ### Exercise hellenismus
 
-- Task: What does Hellenism mean?
+- Task: A child says: "Hellenism means the Greeks ruled Alexander's empire." What is wrong or imprecise?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Greek language and culture spread far beyond Greece. – Yes: from Egypt to Asia.
-  - ✗ The Greeks flee from the Persians. – It is about the spread of culture, not about flight.
-  - ✗ The Romans conquer Greece. – That is a later event.
-- Solution: Greek language and culture spread far beyond Greece.
-- Explanation: Hellenism means the spread of Greek culture.
+  - ✓ Hellenism means the spread of Greek culture, not rule by Greeks. – Macedonians and their successors ruled.
+  - ✗ Alexander's empire was never ruled by Greeks or Macedonians. – Macedonians ruled it, later their successors.
+  - ✗ Hellenism began only when the Romans conquered Greece. – It began with Alexander's campaign.
+  - ✗ Hellenism was the time in which poleis were the most important states. – Now big kingdoms mattered more.
+- Solution: Hellenism means the spread of Greek culture, not rule by Greeks.
+- Explanation: Hellenism names the spread of Greek language and culture after Alexander.
 - Link: [../?via=tutor#hellenismus](../?via=tutor#hellenismus)
 
 ### Exercise urteil-belege
 
-- Task: Which pieces of evidence support the answer "The Greeks shared one culture"? Choose everything that is true.
+- Task: "The Greeks shared one culture." Which pieces of evidence support this? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They spoke the same language. – Herodotus names this too.
-  - ✓ They believed in the same gods. – Everyone knew the gods and myths.
-  - ✓ They celebrated together at Olympia. – The games stopped all wars.
-  - ✗ They had the same government. – Each polis governed itself.
-- Solution: They spoke the same language.; They believed in the same gods.; They celebrated together at Olympia.
-- Explanation: Language, gods and festivals were shared, the government was not.
+  - ✓ They spoke the same language, as Herodotus says. – A source names it expressly.
+  - ✓ They knew the same gods and myths. – Gods linked poleis such as Athens and Sparta.
+  - ✓ They met for the games at Olympia. – Wars stopped there.
+  - ✗ They had the same government and the same laws. – Each polis governed itself.
+  - ✗ They fought all wars against their neighbours together. – Poleis often fought each other.
+- Solution: They spoke the same language, as Herodotus says.; They knew the same gods and myths.; They met for the games at Olympia.
+- Explanation: Language, gods and festivals were shared; government and laws were not.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-art
 
-- Task: Which sentence sums up the chapter best?
+- Task: A child judges: "The Greeks were linked although they lived in many cities." Which reason makes the judgement strong?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Greeks were politically divided but linked by culture. – Poleis of their own, shared language, gods and games.
-  - ✗ The Greeks were one single state. – There were many independent poleis.
-  - ✗ The Greeks had nothing in common. – Language, gods and games linked them.
-- Solution: The Greeks were politically divided but linked by culture.
-- Explanation: An answer needs a sentence and evidence.
+  - ✓ It names shared things such as language, gods and games and says that government stayed separate. – A judgement needs evidence and also names the difference.
+  - ✗ It only says that Greece was very beautiful and mountainous. – That is no evidence of being linked.
+  - ✗ It only names that Athens was the biggest and strongest polis. – That says nothing about what linked them.
+  - ✗ It claims there was a king who linked everyone. – There was no such king.
+- Solution: It names shared things such as language, gods and games and says that government stayed separate.
+- Explanation: A reasoned answer names evidence and the difference.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

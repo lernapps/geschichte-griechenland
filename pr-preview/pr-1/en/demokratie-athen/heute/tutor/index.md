@@ -88,14 +88,15 @@ Athens then and Germany today:
 
 ### Exercise direkt
 
-- Task: What is different today from Athens?
+- Task: A child says: "In our country everyone votes on every law themselves, as in Athens." What is wrong?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ We elect representatives who decide for us. – This is called representative democracy.
-  - ✗ All citizens vote themselves on every law in one assembly. – That is how it was in Athens.
-  - ✗ Lot decides all offices. – Today people elect or appoint.
-- Solution: We elect representatives who decide for us.
-- Explanation: Athens: direct. Today: through representatives.
+  - ✓ We elect representatives who decide on laws in the Bundestag. – This is called representative democracy.
+  - ✗ With us the lot decides who may vote on laws. – With us elections decide.
+  - ✗ With us a government decides without elections which laws apply. – The Bundestag is elected.
+  - ✗ With us only men may vote on laws, as in Athens. – Today women may vote too.
+- Solution: We elect representatives who decide on laws in the Bundestag.
+- Explanation: Athens: citizens voted themselves (direct). Today: representatives decide (representative).
 - Link: [../?via=tutor#direkt](../?via=tutor#direkt)
 
 ### Exercise gleich
@@ -103,11 +104,13 @@ Athens then and Germany today:
 - Task: What do democracy in Athens and ours have in common? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The people have a say. – That is the core.
-  - ✓ Several institutions check each other. – In Athens assembly, council and courts; today Bundestag, government and court.
-  - ✗ Women may vote. – That is true only today. In Athens women could not vote.
-- Solution: The people have a say.; Several institutions check each other.
-- Explanation: The idea is the same, the rules differ.
+  - ✓ The people elect or decide. – That is the core.
+  - ✓ Several institutions check each other. – Athens: assembly, council, courts. Today: Bundestag, government, court.
+  - ✗ Women may vote and hold offices. – That is true only today. In Athens women could not vote.
+  - ✗ The citizens decide everything themselves without representatives. – That was so only in Athens.
+  - ✗ All people in the country have the same political rights. – Not in Athens, and today foreigners for example may not vote.
+- Solution: The people elect or decide.; Several institutions check each other.
+- Explanation: The idea and the checking of power are the same; the rules differ.
 - Link: [../?via=tutor#gleich](../?via=tutor#gleich)
 
 ### Exercise antwort-kap2
@@ -115,21 +118,24 @@ Athens then and Germany today:
 - Task: Guiding question: Who could have a say in Athens, and what is different today? Which answer is reasoned?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In Athens only adult citizens, today all citizens aged 18 and over, and we elect representatives. – The answer says who had a say and what is different today.
-  - ✗ In Athens everyone, today only men. – That is not true.
-  - ✗ In Athens a king decided, today the people. – There was no king in Athens.
-- Solution: In Athens only adult citizens, today all citizens aged 18 and over, and we elect representatives.
-- Explanation: A reasoned answer is backed by evidence and compares.
+  - ✓ In Athens only adult citizens, today all citizens aged 18 and over, and through representatives. – It says who had a say and what is different today.
+  - ✗ In Athens all people of the city, today only wealthy men, but without representatives. – That is wrong for both times.
+  - ✗ In Athens only nobles, today all people in the country without any age limit. – The citizens had a say, not only nobles.
+  - ✗ In Athens a ruler decided, today the lot decides all offices. – There was no ruler in Athens, and today people vote.
+- Solution: In Athens only adult citizens, today all citizens aged 18 and over, and through representatives.
+- Explanation: A reasoned answer compares and says who could have a say.
 - Link: [../?via=tutor#antwort-kap2](../?via=tutor#antwort-kap2)
 
 ### Exercise belege-kap2
 
-- Task: Which evidence supports the answer "Democracy in Athens was only for part of the people"? Choose everything that is true.
+- Task: "Democracy in Athens was only for part of the people." Which pieces of evidence support this? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Women could not vote. – The sources show this.
-  - ✓ Metics and slaves had no vote. – They too were excluded.
-  - ✗ The assembly met often. – This does not say who could vote.
-- Solution: Women could not vote.; Metics and slaves had no vote.
-- Explanation: Evidence names who was excluded.
+  - ✓ Women could not vote in the assembly. – The sources show this.
+  - ✓ Metics lived permanently in Athens but had no vote. – They too were excluded.
+  - ✓ Only about one in ten people in Attica could vote. – This is a rough estimate.
+  - ✗ The assembly met about 40 times a year. – This says nothing about who could vote.
+  - ✗ Many offices were given to citizens by lot. – This concerns the citizens, not those excluded.
+- Solution: Women could not vote in the assembly.; Metics lived permanently in Athens but had no vote.; Only about one in ten people in Attica could vote.
+- Explanation: Evidence names who was excluded and how big the group of citizens was.
 - Link: [../?via=tutor#belege-kap2](../?via=tutor#belege-kap2)
