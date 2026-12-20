@@ -215,46 +215,70 @@ blocks:
       - id: verband
         type: single-choice
         text:
-          de: Was verband die Griechen auf den Olympischen Spielen besonders?
-          en: What especially united the Greeks at the Olympic Games?
+          de:
+            Herodot lässt die Athener sagen, Griechen verbänden gemeinsame Sprache, Heiligtümer und Sitten. Welches Ereignis
+            zeigt das am besten?
+          en:
+            Herodotus has the Athenians say that Greeks are linked by language, sanctuaries and customs. Which event shows this
+            best?
         options:
           - text:
-              de: Sie feierten gemeinsam ihre Götter und hielten Frieden.
-              en: They celebrated their gods together and kept the peace.
+              de: Poleis, die sonst Krieg führten, schickten Sportler zu den Spielen in Olympia.
+              en: Poleis that otherwise fought wars sent athletes to the games at Olympia.
             correct: true
             info:
-              de: Gemeinsame Feste und Götter machten aus vielen Poleis eine Kultur.
-              en: Shared festivals and gods made one culture out of many poleis.
+              de: Gemeinsame Götter und Feste verbanden auch Feinde.
+              en: Shared gods and festivals linked even enemies.
           - text:
-              de: Sie wählten dort ihre gemeinsame Regierung.
-              en: They elected their common government there.
+              de: Alle Poleis wählten gemeinsam einen Herrscher über ganz Griechenland.
+              en: All poleis jointly chose one ruler over the whole of Greece.
             correct: false
             info:
-              de: Es gab keine gemeinsame Regierung.
-              en: There was no common government.
+              de: Einen gemeinsamen Herrscher gab es nicht.
+              en: There was no common ruler.
           - text:
-              de: Sie kämpften dort gegeneinander in einem Krieg.
-              en: They fought each other in a war there.
+              de: Athen und Sparta schlossen ihre Städte zu einer einzigen Polis zusammen.
+              en: Athens and Sparta merged their cities into one single polis.
             correct: false
             info:
-              de: Während der Spiele ruhten die Kriege.
-              en: During the games wars stopped.
+              de: Jede Polis blieb selbstständig.
+              en: Each polis stayed independent.
+          - text:
+              de: Die Poleis führten einheitliche Gesetze und ein gemeinsames Heer ein.
+              en: The poleis introduced uniform laws and a common army.
+            correct: false
+            info:
+              de: Gesetze und Heere blieben getrennt.
+              en: Laws and armies stayed separate.
         explanation:
-          de: Götter, Feste und Spiele verbanden die Poleis.
-          en: Gods, festivals and games linked the poleis.
+          de: Gemeinsame Götter und Feste verbanden die Poleis, eine gemeinsame Regierung gab es nicht.
+          en: Shared gods and festivals linked the poleis; there was no common government.
       - id: olympia-abstand
         type: number
         text:
-          de: Alle wie viele Jahre fanden die Olympischen Spiele im alten Griechenland statt?
-          en: How many years passed between two Olympic Games in ancient Greece?
-        answer: 4
+          de:
+            Die ersten Spiele in Olympia fanden nach der Überlieferung 776 v. Chr. statt, danach alle vier Jahre. In welchem
+            Jahr v. Chr. fanden die dritten Spiele statt?
+          en:
+            According to tradition the first games at Olympia took place in 776 BC, then every four years. In which year BC
+            were the third games held?
+        answer: 768
         tolerance: 0
         unit:
-          de: Jahre
-          en: years
+          de: v. Chr.
+          en: BC
+        mistakes:
+          - answer: 772
+            message:
+              de: Das wären die zweiten Spiele. Du musst noch einmal vier Jahre weiterzählen.
+              en: Those would be the second games. You must count on another four years.
+          - answer: 784
+            message:
+              de: Vor Christus werden die Jahreszahlen kleiner, nicht größer.
+              en: Before Christ the year numbers get smaller, not larger.
         explanation:
-          de: Alle vier Jahre. Das ist heute noch so.
-          en: Every four years. This is still so today.
+          de: Zweite Spiele 772 v. Chr., dritte Spiele 768 v. Chr. Vor Christus zählen die Jahre rückwärts.
+          en: Second games 772 BC, third games 768 BC. Before Christ the years count backwards.
       - id: frauen
         type: true-false
         text:

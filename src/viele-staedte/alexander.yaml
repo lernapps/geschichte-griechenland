@@ -205,19 +205,47 @@ blocks:
           de: "Reihenfolge: 336 v. Chr. König, 333 v. Chr. Issos, 331 v. Chr. Alexandria, 323 v. Chr. Tod."
           en: "Order: 336 BC king, 333 BC Issus, 331 BC Alexandria, 323 BC death."
       - id: athener
-        type: true-false
+        type: single-choice
         text:
-          de: Alexander der Große kam aus Athen.
-          en: Alexander the Great came from Athens.
-        answer: false
+          de: In Alexandria lesen gebildete Ägypter um 250 v. Chr. Bücher auf Griechisch. Was zeigt das?
+          en: In Alexandria educated Egyptians read books in Greek about 250 BC. What does this show?
+        options:
+          - text:
+              de: Griechische Sprache und Kultur hatten sich über Griechenland hinaus verbreitet.
+              en: Greek language and culture had spread beyond Greece.
+            correct: true
+            info:
+              de: Das nennt man Hellenismus.
+              en: This is called Hellenism.
+          - text:
+              de: Ägypten war nach Alexanders Tod wieder ein Teil der Poleis in Griechenland.
+              en: After Alexander's death Egypt was again part of the poleis in Greece.
+            correct: false
+            info:
+              de: Ägypten wurde ein eigenes Reich der Ptolemäer.
+              en: Egypt became a kingdom of its own under the Ptolemies.
+          - text:
+              de: Die Ägypter hatten ihre eigene Sprache und Götter ganz aufgegeben.
+              en: The Egyptians had given up their own language and gods completely.
+            correct: false
+            info:
+              de: Es mischte sich Altes mit Neuem.
+              en: Old and new things mixed.
+          - text:
+              de: Athen hatte Ägypten erobert und dort griechische Schulen eingerichtet.
+              en: Athens had conquered Egypt and set up Greek schools there.
+            correct: false
+            info:
+              de: Erobert hatte Alexander von Makedonien, nicht Athen.
+              en: Alexander of Macedon had conquered it, not Athens.
         explanation:
-          de: Er war Makedone. Athen gehörte zu den Poleis, die Makedonien beherrschte.
-          en: He was Macedonian. Athens was one of the poleis Macedon ruled.
+          de: "Nach Alexander wurde Griechisch in vielen Ländern Sprache der Gebildeten: Hellenismus."
+          en: "After Alexander Greek became the language of the educated in many countries: Hellenism."
       - id: nachfolger
         type: multiple-choice
         text:
-          de: Welche Reiche entstanden nach Alexanders Tod? Wähle alles, was stimmt.
-          en: Which kingdoms arose after Alexander's death? Choose everything that is true.
+          de: Welche Reiche gab es nach Alexanders Tod? Wähle alles, was stimmt.
+          en: Which kingdoms existed after Alexander's death? Choose everything that is true.
         options:
           - text:
               de: Das Reich der Ptolemäer in Ägypten
@@ -231,55 +259,69 @@ blocks:
               en: The kingdom of the Seleucids in Asia
             correct: true
             info:
-              de: Ja, es reichte über weite Teile des alten Perserreichs.
-              en: Yes, it covered large parts of the old Persian empire.
+              de: Ja, es lag im Gebiet des alten Perserreichs.
+              en: Yes, it lay in the area of the old Persian empire.
           - text:
-              de: Das Reich der Antigoniden in Makedonien und Griechenland
-              en: The kingdom of the Antigonids in Macedon and Greece
+              de: Das Reich der Antigoniden in Makedonien
+              en: The kingdom of the Antigonids in Macedon
             correct: true
             info:
-              de: Ja, sie herrschten über Makedonien und große Teile Griechenlands.
-              en: Yes, they ruled Macedon and much of Greece.
+              de: Ja, es beherrschte Makedonien und Teile Griechenlands.
+              en: Yes, it ruled Macedon and parts of Greece.
           - text:
-              de: Ein einziges Reich mit einem Nachfolger
-              en: One single kingdom with one successor
+              de: Ein neues Perserreich unter einem Großkönig
+              en: A new Persian empire under a Great King
             correct: false
             info:
-              de: Die Feldherren teilten das Reich unter sich auf.
-              en: The generals divided the empire among themselves.
+              de: Das Perserreich war besiegt und kehrte nicht zurück.
+              en: The Persian empire was defeated and did not return.
+          - text:
+              de: Ein Reich aller Poleis unter der Führung Athens
+              en: A kingdom of all poleis led by Athens
+            correct: false
+            info:
+              de: Athen führte keinen solchen Bund mehr.
+              en: Athens no longer led such a league.
         explanation:
-          de: Aus dem einen Reich wurden mehrere.
-          en: The one empire became several.
+          de: Die Feldherren teilten das Reich in mehrere Königreiche.
+          en: The generals divided the empire into several kingdoms.
       - id: hellenismus
         type: single-choice
         text:
-          de: Was bedeutet Hellenismus?
-          en: What does Hellenism mean?
+          de: "Ein Kind sagt: „Hellenismus heißt, dass die Griechen Alexanders Reich regierten.“ Was ist daran falsch oder ungenau?"
+          en: 'A child says: "Hellenism means the Greeks ruled Alexander''s empire." What is wrong or imprecise?'
         options:
           - text:
-              de: Griechische Sprache und Kultur verbreiten sich weit über Griechenland hinaus.
-              en: Greek language and culture spread far beyond Greece.
+              de: Der Hellenismus meint die Ausbreitung griechischer Kultur, nicht eine Herrschaft der Griechen.
+              en: Hellenism means the spread of Greek culture, not rule by Greeks.
             correct: true
             info:
-              de: "So ist es: von Ägypten bis nach Asien."
-              en: "Yes: from Egypt to Asia."
+              de: Regiert haben Makedonen und ihre Nachfolger.
+              en: Macedonians and their successors ruled.
           - text:
-              de: Die Griechen fliehen vor den Persern.
-              en: The Greeks flee from the Persians.
+              de: Alexanders Reich wurde nie von Griechen oder Makedonen regiert.
+              en: Alexander's empire was never ruled by Greeks or Macedonians.
             correct: false
             info:
-              de: Es geht um die Ausbreitung der Kultur, nicht um Flucht.
-              en: It is about the spread of culture, not about flight.
+              de: Makedonen regierten es, später ihre Nachfolger.
+              en: Macedonians ruled it, later their successors.
           - text:
-              de: Die Römer erobern Griechenland.
-              en: The Romans conquer Greece.
+              de: Der Hellenismus begann erst, als die Römer Griechenland eroberten.
+              en: Hellenism began only when the Romans conquered Greece.
             correct: false
             info:
-              de: Das ist ein späteres Ereignis.
-              en: That is a later event.
+              de: Er begann mit Alexanders Zug.
+              en: It began with Alexander's campaign.
+          - text:
+              de: Der Hellenismus war die Zeit, in der Poleis die wichtigsten Staaten waren.
+              en: Hellenism was the time in which poleis were the most important states.
+            correct: false
+            info:
+              de: Jetzt waren große Reiche wichtiger.
+              en: Now big kingdoms mattered more.
         explanation:
-          de: Hellenismus meint die Ausbreitung der griechischen Kultur.
-          en: Hellenism means the spread of Greek culture.
+          de: Hellenismus bezeichnet die Verbreitung griechischer Sprache und Kultur nach Alexander.
+          en: Hellenism names the spread of Greek language and culture after Alexander.
   - type: section
     id: urteil
     title:
@@ -297,67 +339,83 @@ blocks:
       - id: urteil-belege
         type: multiple-choice
         text:
-          de: Welche Belege stützen die Antwort „Die Griechen hatten eine gemeinsame Kultur“? Wähle alles, was stimmt.
-          en: Which pieces of evidence support the answer "The Greeks shared one culture"? Choose everything that is true.
+          de: „Die Griechen hatten eine gemeinsame Kultur.“ Welche Belege stützen das? Wähle alles, was stimmt.
+          en: '"The Greeks shared one culture." Which pieces of evidence support this? Choose everything that is true.'
         options:
           - text:
-              de: Sie sprachen dieselbe Sprache.
-              en: They spoke the same language.
+              de: Sie sprachen dieselbe Sprache, wie Herodot sagt.
+              en: They spoke the same language, as Herodotus says.
             correct: true
             info:
-              de: Das nennt auch Herodot.
-              en: Herodotus names this too.
+              de: Eine Quelle nennt es ausdrücklich.
+              en: A source names it expressly.
           - text:
-              de: Sie glaubten an dieselben Götter.
-              en: They believed in the same gods.
+              de: Sie kannten dieselben Götter und Mythen.
+              en: They knew the same gods and myths.
             correct: true
             info:
-              de: Götter und Mythen kannten alle.
-              en: Everyone knew the gods and myths.
+              de: Götter verbanden Poleis wie Athen und Sparta.
+              en: Gods linked poleis such as Athens and Sparta.
           - text:
-              de: Sie feierten gemeinsam in Olympia.
-              en: They celebrated together at Olympia.
+              de: Sie trafen sich zu den Spielen in Olympia.
+              en: They met for the games at Olympia.
             correct: true
             info:
-              de: Die Spiele ruhten alle Kriege.
-              en: The games stopped all wars.
+              de: Dort ruhten die Kriege.
+              en: Wars stopped there.
           - text:
-              de: Sie hatten dieselbe Regierung.
-              en: They had the same government.
+              de: Sie hatten dieselbe Regierung und dieselben Gesetze.
+              en: They had the same government and the same laws.
             correct: false
             info:
               de: Jede Polis regierte sich selbst.
               en: Each polis governed itself.
+          - text:
+              de: Sie führten gemeinsam alle Kriege gegen ihre Nachbarn.
+              en: They fought all wars against their neighbours together.
+            correct: false
+            info:
+              de: Poleis führten oft Krieg gegeneinander.
+              en: Poleis often fought each other.
         explanation:
-          de: Sprache, Götter und Feste waren gemeinsam, die Regierung nicht.
-          en: Language, gods and festivals were shared, the government was not.
+          de: Sprache, Götter und Feste waren gemeinsam, Regierung und Gesetze nicht.
+          en: Language, gods and festivals were shared; government and laws were not.
       - id: urteil-art
         type: single-choice
         text:
-          de: Welcher Satz fasst das Kapitel am besten zusammen?
-          en: Which sentence sums up the chapter best?
+          de:
+            "Ein Kind urteilt: „Die Griechen waren verbunden, obwohl sie in vielen Städten lebten.“ Welche Begründung macht
+            das Urteil stark?"
+          en: 'A child judges: "The Greeks were linked although they lived in many cities." Which reason makes the judgement strong?'
         options:
           - text:
-              de: Die Griechen waren politisch getrennt, aber kulturell verbunden.
-              en: The Greeks were politically divided but linked by culture.
+              de: Sie nennt Gemeinsames wie Sprache, Götter und Spiele und sagt, dass die Regierung getrennt blieb.
+              en: It names shared things such as language, gods and games and says that government stayed separate.
             correct: true
             info:
-              de: Eigene Poleis, gemeinsame Sprache, Götter und Spiele.
-              en: Poleis of their own, shared language, gods and games.
+              de: Ein Urteil braucht Belege und nennt auch den Unterschied.
+              en: A judgement needs evidence and also names the difference.
           - text:
-              de: Die Griechen waren ein einziger Staat.
-              en: The Greeks were one single state.
+              de: Sie sagt nur, dass Griechenland sehr schön und gebirgig war.
+              en: It only says that Greece was very beautiful and mountainous.
             correct: false
             info:
-              de: Es gab viele selbstständige Poleis.
-              en: There were many independent poleis.
+              de: Das ist kein Beleg für Verbundenheit.
+              en: That is no evidence of being linked.
           - text:
-              de: Die Griechen hatten nichts gemeinsam.
-              en: The Greeks had nothing in common.
+              de: Sie nennt allein, dass Athen die größte und stärkste Polis war.
+              en: It only names that Athens was the biggest and strongest polis.
             correct: false
             info:
-              de: Sprache, Götter und Spiele verbanden sie.
-              en: Language, gods and games linked them.
+              de: Das sagt nichts über das Verbindende.
+              en: That says nothing about what linked them.
+          - text:
+              de: Sie behauptet, es habe einen König gegeben, der alle verband.
+              en: It claims there was a king who linked everyone.
+            correct: false
+            info:
+              de: Einen solchen König gab es nicht.
+              en: There was no such king.
         explanation:
-          de: Eine Antwort braucht einen Satz und Belege.
-          en: An answer needs a sentence and evidence.
+          de: Eine begründete Antwort nennt Belege und den Unterschied.
+          en: A reasoned answer names evidence and the difference.

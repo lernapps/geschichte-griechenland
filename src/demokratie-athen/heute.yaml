@@ -126,7 +126,7 @@ blocks:
             - von: gerichte
               nach: strategen
               verb: kontrolliert
-          verben: &id001
+          verben:
             - id: bildet
               text:
                 de: bildet
@@ -170,28 +170,28 @@ blocks:
                 de: beschließen
                 en: decide
           texte:
-            satz: &id002
+            satz:
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
-            wegSatz: &id003
+            wegSatz:
               de: "{satz} (Nicht mehr seit {datum}.)"
               en: "{satz} (No longer since {datum}.)"
-            weg: &id004
+            weg:
               de: bis
               en: until
-            liste: &id005
+            liste:
               de: "Die Pfeile als Sätze:"
               en: "The arrows as sentences:"
-            volk: &id006
+            volk:
               de: Volk
               en: People
-            amt: &id007
+            amt:
               de: Amt
               en: Office
-            versammlung: &id008
+            versammlung:
               de: Versammlung
               en: Assembly
-            herrscher: &id009
+            herrscher:
               de: Herrscher
               en: Ruler
             titel:
@@ -283,16 +283,74 @@ blocks:
             - von: gericht
               nach: regierung
               verb: kontrolliert
-          verben: *id001
+          verben:
+            - id: bildet
+              text:
+                de: bildet
+                en: forms
+              mehr:
+                de: bilden
+                en: form
+            - id: setzt-ein
+              text:
+                de: setzt ein
+                en: appoints
+              mehr:
+                de: setzen ein
+                en: appoint
+            - id: waehlt
+              text:
+                de: wählt
+                en: elects
+              mehr:
+                de: wählen
+                en: elect
+            - id: beraet
+              text:
+                de: berät
+                en: advises
+              mehr:
+                de: beraten
+                en: advise
+            - id: kontrolliert
+              text:
+                de: kontrolliert
+                en: checks
+              mehr:
+                de: kontrollieren
+                en: check
+            - id: beschliesst
+              text:
+                de: beschließt
+                en: decides
+              mehr:
+                de: beschließen
+                en: decide
           texte:
-            satz: *id002
-            wegSatz: *id003
-            weg: *id004
-            liste: *id005
-            volk: *id006
-            amt: *id007
-            versammlung: *id008
-            herrscher: *id009
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+            weg:
+              de: bis
+              en: until
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk:
+              de: Volk
+              en: People
+            amt:
+              de: Amt
+              en: Office
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            herrscher:
+              de: Herrscher
+              en: Ruler
             titel:
               de: "Schaubild: Deutschland heute (einfach)"
               en: "Diagram: Germany today (simplified)"
@@ -428,33 +486,40 @@ blocks:
       - id: direkt
         type: single-choice
         text:
-          de: Was ist heute anders als in Athen?
-          en: What is different today from Athens?
+          de: "Ein Kind sagt: „Bei uns stimmen alle über jedes Gesetz selbst ab, wie in Athen.“ Was stimmt daran nicht?"
+          en: 'A child says: "In our country everyone votes on every law themselves, as in Athens." What is wrong?'
         options:
           - text:
-              de: Wir wählen Abgeordnete, die für uns entscheiden.
-              en: We elect representatives who decide for us.
+              de: Bei uns wählen wir Abgeordnete, die im Bundestag über Gesetze entscheiden.
+              en: We elect representatives who decide on laws in the Bundestag.
             correct: true
             info:
               de: Das heißt repräsentative Demokratie.
               en: This is called representative democracy.
           - text:
-              de: Alle Bürger stimmen in einer Versammlung selbst über jedes Gesetz ab.
-              en: All citizens vote themselves on every law in one assembly.
+              de: Bei uns entscheidet das Los, wer über Gesetze abstimmen darf.
+              en: With us the lot decides who may vote on laws.
             correct: false
             info:
-              de: So war es in Athen.
-              en: That is how it was in Athens.
+              de: Bei uns entscheiden Wahlen.
+              en: With us elections decide.
           - text:
-              de: Ein Los entscheidet über alle Ämter.
-              en: Lot decides all offices.
+              de: Bei uns bestimmt eine Regierung ohne Wahlen, welche Gesetze gelten.
+              en: With us a government decides without elections which laws apply.
             correct: false
             info:
-              de: Heute wählt man oder ernennt.
-              en: Today people elect or appoint.
+              de: Der Bundestag wird gewählt.
+              en: The Bundestag is elected.
+          - text:
+              de: Bei uns dürfen nur Männer über Gesetze abstimmen, wie in Athen.
+              en: With us only men may vote on laws, as in Athens.
+            correct: false
+            info:
+              de: Heute dürfen auch Frauen wählen.
+              en: Today women may vote too.
         explanation:
-          de: "Athen: direkt. Heute: über Abgeordnete."
-          en: "Athens: direct. Today: through representatives."
+          de: "Athen: Bürger stimmten selbst ab (direkt). Heute: Abgeordnete entscheiden (repräsentativ)."
+          en: "Athens: citizens voted themselves (direct). Today: representatives decide (representative)."
       - id: gleich
         type: multiple-choice
         text:
@@ -462,29 +527,43 @@ blocks:
           en: What do democracy in Athens and ours have in common? Choose everything that is true.
         options:
           - text:
-              de: Das Volk bestimmt mit.
-              en: The people have a say.
+              de: Das Volk wählt oder entscheidet mit.
+              en: The people elect or decide.
             correct: true
             info:
               de: Das ist der Kern.
               en: That is the core.
           - text:
-              de: Mehrere Einrichtungen kontrollieren sich.
+              de: Mehrere Einrichtungen kontrollieren sich gegenseitig.
               en: Several institutions check each other.
             correct: true
             info:
-              de: In Athen Volksversammlung, Rat und Gerichte; heute Bundestag, Regierung und Gericht.
-              en: In Athens assembly, council and courts; today Bundestag, government and court.
+              de: "Athen: Volksversammlung, Rat, Gerichte. Heute: Bundestag, Regierung, Gericht."
+              en: "Athens: assembly, council, courts. Today: Bundestag, government, court."
           - text:
-              de: Frauen dürfen wählen.
-              en: Women may vote.
+              de: Frauen dürfen wählen und Ämter übernehmen.
+              en: Women may vote and hold offices.
             correct: false
             info:
               de: Das gilt nur heute. In Athen durften Frauen nicht abstimmen.
               en: That is true only today. In Athens women could not vote.
+          - text:
+              de: Die Bürger entscheiden alles selbst, ohne Abgeordnete.
+              en: The citizens decide everything themselves without representatives.
+            correct: false
+            info:
+              de: Das war nur in Athen so.
+              en: That was so only in Athens.
+          - text:
+              de: Alle Menschen im Land haben dieselben politischen Rechte.
+              en: All people in the country have the same political rights.
+            correct: false
+            info:
+              de: In Athen nicht, und heute dürfen zum Beispiel Ausländer nicht wählen.
+              en: Not in Athens, and today foreigners for example may not vote.
         explanation:
-          de: Gleich ist die Idee, anders sind die Regeln.
-          en: The idea is the same, the rules differ.
+          de: Gleich ist die Idee und die Kontrolle der Macht, anders sind die Regeln.
+          en: The idea and the checking of power are the same; the rules differ.
       - id: antwort-kap2
         type: single-choice
         text:
@@ -492,58 +571,79 @@ blocks:
           en: "Guiding question: Who could have a say in Athens, and what is different today? Which answer is reasoned?"
         options:
           - text:
-              de: In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und wir wählen Abgeordnete.
-              en: In Athens only adult citizens, today all citizens aged 18 and over, and we elect representatives.
+              de: In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und über Abgeordnete.
+              en: In Athens only adult citizens, today all citizens aged 18 and over, and through representatives.
             correct: true
             info:
-              de: Die Antwort nennt, wer mitbestimmte und was heute anders ist.
-              en: The answer says who had a say and what is different today.
+              de: Sie nennt, wer mitbestimmte, und was heute anders ist.
+              en: It says who had a say and what is different today.
           - text:
-              de: In Athen alle, heute nur Männer.
-              en: In Athens everyone, today only men.
+              de: In Athen alle Menschen der Stadt, heute nur wohlhabende Männer, aber ohne Abgeordnete.
+              en: In Athens all people of the city, today only wealthy men, but without representatives.
             correct: false
             info:
-              de: Das stimmt nicht.
-              en: That is not true.
+              de: Das stimmt für beide Zeiten nicht.
+              en: That is wrong for both times.
           - text:
-              de: In Athen entschied ein König, heute das Volk.
-              en: In Athens a king decided, today the people.
+              de: In Athen nur die Adligen, heute alle Menschen im Land ohne jede Altersgrenze.
+              en: In Athens only nobles, today all people in the country without any age limit.
             correct: false
             info:
-              de: In Athen gab es keinen König.
-              en: There was no king in Athens.
+              de: Die Bürger bestimmten mit, nicht nur Adlige.
+              en: The citizens had a say, not only nobles.
+          - text:
+              de: In Athen entschied ein Herrscher, heute das Los über alle Ämter.
+              en: In Athens a ruler decided, today the lot decides all offices.
+            correct: false
+            info:
+              de: Es gab keinen Herrscher in Athen, und heute wählt man.
+              en: There was no ruler in Athens, and today people vote.
         explanation:
-          de: Eine begründete Antwort ist belegt und vergleicht.
-          en: A reasoned answer is backed by evidence and compares.
+          de: Eine begründete Antwort vergleicht und nennt, wer mitbestimmen durfte.
+          en: A reasoned answer compares and says who could have a say.
       - id: belege-kap2
         type: multiple-choice
         text:
-          de: Welche Belege stützen die Antwort „Athens Demokratie war nur für einen Teil der Menschen“? Wähle alles, was stimmt.
+          de: „Athens Demokratie war nur für einen Teil der Menschen.“ Welche Belege stützen das? Wähle alles, was stimmt.
           en:
-            Which evidence supports the answer "Democracy in Athens was only for part of the people"? Choose everything that
-            is true.
+            '"Democracy in Athens was only for part of the people." Which pieces of evidence support this? Choose everything
+            that is true.'
         options:
           - text:
-              de: Frauen durften nicht abstimmen.
-              en: Women could not vote.
+              de: Frauen durften in der Volksversammlung nicht abstimmen.
+              en: Women could not vote in the assembly.
             correct: true
             info:
               de: Das belegen die Quellen.
               en: The sources show this.
           - text:
-              de: Metöken und Sklaven hatten keine Stimme.
-              en: Metics and slaves had no vote.
+              de: Metöken lebten dauerhaft in Athen, hatten aber keine Stimme.
+              en: Metics lived permanently in Athens but had no vote.
             correct: true
             info:
               de: Auch sie waren ausgeschlossen.
               en: They too were excluded.
           - text:
-              de: Die Volksversammlung traf sich oft.
-              en: The assembly met often.
+              de: Nur etwa jeder Zehnte Mensch in Attika war stimmberechtigt.
+              en: Only about one in ten people in Attica could vote.
+            correct: true
+            info:
+              de: Das ist eine grobe Schätzung.
+              en: This is a rough estimate.
+          - text:
+              de: Die Volksversammlung tagte etwa 40-mal im Jahr.
+              en: The assembly met about 40 times a year.
             correct: false
             info:
               de: Das sagt nichts darüber, wer abstimmen durfte.
-              en: This does not say who could vote.
+              en: This says nothing about who could vote.
+          - text:
+              de: Viele Ämter wurden per Los an Bürger vergeben.
+              en: Many offices were given to citizens by lot.
+            correct: false
+            info:
+              de: Das betrifft die Bürger, nicht die Ausgeschlossenen.
+              en: This concerns the citizens, not those excluded.
         explanation:
-          de: Belege nennen, wer ausgeschlossen war.
-          en: Evidence names who was excluded.
+          de: Belege nennen, wer ausgeschlossen war und wie groß die Gruppe der Bürger war.
+          en: Evidence names who was excluded and how big the group of citizens was.

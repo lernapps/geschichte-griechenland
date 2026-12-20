@@ -437,8 +437,10 @@ blocks:
       - id: quelle-demokratie
         type: single-choice
         text:
-          de: Was sagt Perikles nach der Quelle über die Demokratie?
-          en: What does Pericles say about democracy according to the source?
+          de: Perikles sagt in der Rede, Athens Verfassung ruhe „auf der Mehrheit“. Was solltest du bei dieser Quelle bedenken?
+          en:
+            In his speech Pericles says Athens' constitution rests "on the majority". What should you bear in mind about this
+            source?
         material:
           - type: quote
             text:
@@ -461,78 +463,148 @@ blocks:
             author: Oliver Jägle
         options:
           - text:
-              de: Der Staat ruht auf der Mehrheit, nicht auf wenigen.
-              en: The state rests on the majority, not on a few.
+              de: Perikles war Politiker und lobte Athen; die Rede sagt nicht, wer zur Mehrheit zählte.
+              en: Pericles was a politician and praised Athens; the speech does not say who belonged to the majority.
             correct: true
             info:
-              de: So steht es im Text.
-              en: That is what the text says.
+              de: Die Quelle zeigt eine Sicht von Athenern, nicht die aller Menschen dort.
+              en: The source shows a view of Athenians, not of everyone there.
           - text:
-              de: Ein König regiert Athen allein.
-              en: A king rules Athens alone.
+              de: Perikles war ein unbeteiligter Fremder, daher gilt jedes Wort als sicher.
+              en: Pericles was an uninvolved foreigner, so every word counts as certain.
             correct: false
             info:
-              de: Das Gegenteil steht dort.
-              en: The opposite is said there.
+              de: Er war selbst Politiker in Athen.
+              en: He was a politician in Athens himself.
           - text:
-              de: Nur Adlige dürfen mitreden.
-              en: Only nobles may speak.
+              de: Perikles schrieb die Rede selbst auf, deshalb ist sie ein Gesetzestext.
+              en: Pericles wrote the speech down himself, so it is a legal text.
             correct: false
             info:
-              de: Der Text nennt die Mehrheit.
-              en: The text names the majority.
+              de: Thukydides schrieb sie auf; sie ist kein Gesetz.
+              en: Thucydides wrote it down; it is not a law.
+          - text:
+              de: Die Rede beschreibt die Verfassung Spartas und lobt dort die Könige.
+              en: The speech describes the constitution of Sparta and praises its kings.
+            correct: false
+            info:
+              de: Sie handelt von Athen.
+              en: It is about Athens.
         explanation:
-          de: Perikles lobt, dass viele mitbestimmen. Er war aber selbst Politiker und sprach für Athen.
-          en: Pericles praises that many have a say. But he was a politician himself and spoke for Athens.
+          de: Eine Quelle zeigt eine Sicht. Perikles wirbt für Athen und nennt nicht, wer ausgeschlossen war.
+          en: A source shows one view. Pericles promotes Athens and does not name who was excluded.
       - id: strategen-gewaehlt
-        type: true-false
+        type: single-choice
         text:
-          de: Die Strategen wurden gewählt, die meisten anderen Ämter per Los besetzt.
-          en: The generals were elected, most other offices were filled by lot.
-        answer: true
+          de: Die meisten Ämter in Athen wurden per Los vergeben, die Strategen aber gewählt. Warum?
+          en: Most offices in Athens were filled by lot, but the generals were elected. Why?
+        options:
+          - text:
+              de: Strategen brauchten Können im Krieg, bei anderen Ämtern sollte jeder dieselbe Chance haben.
+              en: Generals needed skill in war, while for other offices everyone should have the same chance.
+            correct: true
+            info:
+              de: Das Los gab allen gleiche Chancen, Wahl suchte die Fähigsten.
+              en: The lot gave everyone equal chances, election looked for the ablest.
+          - text:
+              de: Strategen waren Adlige, die ihr Amt von ihren Vätern erbten.
+              en: Generals were nobles who inherited their office from their fathers.
+            correct: false
+            info:
+              de: Sie wurden jedes Jahr gewählt.
+              en: They were elected every year.
+          - text:
+              de: Das Los war bei Kriegsführung verboten, weil es als unheilig galt.
+              en: The lot was forbidden for warfare because it counted as unholy.
+            correct: false
+            info:
+              de: Für das Los gab es dort kein religiöses Verbot.
+              en: There was no religious ban on the lot there.
+          - text:
+              de: Die Strategen ernannte der Rat der 500 für zehn Jahre.
+              en: The Council of 500 appointed the generals for ten years.
+            correct: false
+            info:
+              de: Das Volk wählte sie für ein Jahr.
+              en: The people elected them for one year.
         explanation:
-          de: Für Strategen zählte Können. Bei den anderen Ämtern sollte jeder dieselbe Chance haben.
-          en: For generals skill mattered. For the other offices everyone was to have the same chance.
+          de: Für Können wählte man, für gleiche Chancen loste man.
+          en: For skill people elected, for equal chances they used the lot.
       - id: versammlung-jahr
-        type: number
+        type: single-choice
         text:
-          de: Wie oft im Jahr trat die Volksversammlung ungefähr zusammen?
-          en: About how often a year did the assembly meet?
-        answer: 40
-        tolerance: 5
-        unit:
-          de: Mal
-          en: times
+          de:
+            Die Volksversammlung tagte etwa 40-mal im Jahr, nur Bürger durften hingehen. Was bedeutete das für einen armen Bauern,
+            der weit entfernt wohnte?
+          en:
+            The assembly met about 40 times a year and only citizens could attend. What did this mean for a poor farmer who
+            lived far away?
+        options:
+          - text:
+              de: Er durfte mitbestimmen, konnte aber oft nicht kommen, weil Weg und Arbeit zu viel Zeit kosteten.
+              en: He could have a say but often could not come because the way and the work cost too much time.
+            correct: true
+            info:
+              de: Mitbestimmen heißt auch, Zeit dafür zu haben.
+              en: Having a say also means having time for it.
+          - text:
+              de: Er wurde für jede Sitzung von der Polis mit einem Esel abgeholt.
+              en: He was fetched by the polis with a donkey for each meeting.
+            correct: false
+            info:
+              de: So etwas ist nicht überliefert.
+              en: Nothing like this is recorded.
+          - text:
+              de: Er durfte nicht kommen, weil nur Städter Bürger waren.
+              en: He could not come because only townspeople were citizens.
+            correct: false
+            info:
+              de: Auch Bauern aus Attika waren Bürger.
+              en: Farmers from Attica were citizens too.
+          - text:
+              de: Er musste nicht kommen, weil der Rat alle Beschlüsse allein fasste.
+              en: He did not have to come because the council made all decisions alone.
+            correct: false
+            info:
+              de: Beschlossen hat die Volksversammlung.
+              en: The assembly decided.
         explanation:
-          de: Ungefähr 40-mal im Jahr, also alle paar Wochen mehrmals.
-          en: About 40 times a year, so several times every few weeks.
+          de: Die Rechte standen allen Bürgern zu, genutzt haben sie vor allem die, die Zeit hatten.
+          en: The rights belonged to all citizens; mostly those used them who had time.
       - id: scherben
         type: single-choice
         text:
-          de: Was geschah beim Scherbengericht?
-          en: What happened in ostracism?
+          de: Ein Politiker in Athen wird immer mächtiger. Wozu konnte das Scherbengericht dienen?
+          en: A politician in Athens is becoming ever more powerful. What could ostracism be used for?
         options:
           - text:
-              de: Der Mann mit den meisten Scherben musste Athen für zehn Jahre verlassen.
-              en: The man with the most shards had to leave Athens for ten years.
+              de: Die Bürger konnten ihn für zehn Jahre aus Athen verbannen, bevor er zu mächtig wurde.
+              en: The citizens could banish him from Athens for ten years before he became too powerful.
             correct: true
             info:
-              de: So schützte man die Demokratie vor Menschen, die zu mächtig wurden.
-              en: This protected democracy from people who became too powerful.
+              de: Das schützte die Demokratie vor Alleinherrschern.
+              en: This protected democracy from sole rulers.
           - text:
-              de: Der Mann mit den meisten Scherben wurde Stratege.
-              en: The man with the most shards became a general.
+              de: Die Bürger konnten ihn zum Strategen auf Lebenszeit wählen, um ihn zu ehren.
+              en: The citizens could elect him general for life to honour him.
             correct: false
             info:
               de: Es war eine Strafe, keine Ehre.
               en: It was a penalty, not an honour.
           - text:
-              de: Die Scherben zeigten, wie viele Bürger es gab.
-              en: The shards showed how many citizens there were.
+              de: Der Rat konnte ihn nach einem Gerichtsverfahren hinrichten lassen.
+              en: The council could have him executed after a trial.
             correct: false
             info:
-              de: Sie dienten der Abstimmung.
-              en: They were used for voting.
+              de: Das Scherbengericht verbannte nur und war kein Prozess.
+              en: Ostracism only banished and was no trial.
+          - text:
+              de: Die Volksgerichte konnten sein Vermögen einziehen und an alle verteilen.
+              en: The people's courts could seize his property and share it out.
+            correct: false
+            info:
+              de: Es ging um zehn Jahre Verbannung.
+              en: It was about ten years of banishment.
         explanation:
-          de: Das Scherbengericht war ein Mittel gegen zu viel Macht.
-          en: Ostracism was a means against too much power.
+          de: Das Scherbengericht war ein Mittel gegen zu viel Macht eines einzelnen Mannes.
+          en: Ostracism was a means against too much power of one man.

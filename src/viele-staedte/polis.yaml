@@ -209,33 +209,42 @@ blocks:
       - id: warum-viele
         type: single-choice
         text:
-          de: Warum gab es in Griechenland viele selbstständige Poleis?
-          en: Why did Greece have many independent poleis?
+          de:
+            Um 700 v. Chr. erzählt ein Reisender, in Griechenland gebe es Hunderte selbstständiger Städte. Wie erklärst du das
+            am besten?
+          en: About 700 BC a traveller says that Greece has hundreds of independent cities. How do you best explain this?
         options:
           - text:
-              de: Berge und Meer trennten die Täler, darum lebten die Gemeinschaften getrennt.
-              en: Mountains and sea separated the valleys, so the communities lived apart.
+              de: Gebirge und Meer trennten die Täler, daher regelte jede Gemeinschaft ihre Dinge selbst.
+              en: Mountains and sea separated the valleys, so each community ran its own affairs.
             correct: true
             info:
-              de: "Genau: Wege waren lang und schwer, jede Gemeinschaft regelte ihre Dinge selbst."
-              en: "Right: routes were long and hard, so each community ran its own affairs."
+              de: "Genau: Wege waren lang, jede Gemeinschaft blieb für sich."
+              en: "Right: routes were long, so each community stayed on its own."
           - text:
-              de: Ein König teilte das Land in Städte auf.
-              en: A king divided the land into cities.
+              de: Ein mächtiger König hatte das Land in viele Städte zur Verwaltung aufgeteilt.
+              en: A powerful king had divided the land into many cities for administration.
             correct: false
             info:
               de: Es gab keinen König über ganz Griechenland.
               en: There was no king over the whole of Greece.
           - text:
-              de: Die Städte wurden von den Persern gegründet.
-              en: The cities were founded by the Persians.
+              de: Die Griechen waren zerstritten und wollten keinen gemeinsamen Glauben haben.
+              en: The Greeks were quarrelsome and did not want any common faith.
             correct: false
             info:
-              de: Die Poleis entstanden aus eigener Kraft, lange vor den Perserkriegen.
-              en: The poleis grew from within, long before the Persian Wars.
+              de: Sie hatten gemeinsame Götter. Der Grund liegt in der Landschaft.
+              en: They had gods in common. The reason lies in the landscape.
+          - text:
+              de: Fremde Eroberer hatten das Land nach und nach in Stadtgebiete geteilt.
+              en: Foreign conquerors had gradually divided the land into city territories.
+            correct: false
+            info:
+              de: Die Poleis wuchsen von innen, nicht durch Eroberer.
+              en: The poleis grew from within, not through conquerors.
         explanation:
-          de: Die Landschaft machte Reisen schwer. So blieben die Gemeinschaften klein und unabhängig.
-          en: The landscape made travel hard. So the communities stayed small and independent.
+          de: Die Landschaft trennte die Täler. So blieben die Gemeinschaften klein und unabhängig.
+          en: The landscape separated the valleys. So the communities stayed small and independent.
       - id: teile-polis
         type: matching
         text:
@@ -299,12 +308,16 @@ blocks:
       - id: ein-staat
         type: true-false
         text:
-          de: Um 700 v. Chr. gab es ein Land Griechenland mit einer gemeinsamen Regierung.
-          en: About 700 BC there was a country called Greece with one common government.
+          de:
+            "Ein Athener und ein Spartaner treffen sich um 700 v. Chr. Sie sprechen dieselbe Sprache und beten zu denselben
+            Göttern. Folgerung: Sie leben im selben Staat."
+          en:
+            "An Athenian and a Spartan meet about 700 BC. They speak the same language and pray to the same gods. Conclusion:
+            they live in the same state."
         answer: false
         explanation:
-          de: Jede Polis regierte sich selbst. Gemeinsam waren Sprache, Götter und Feste, aber keine Regierung.
-          en: Each polis governed itself. Language, gods and festivals were shared, but not a government.
+          de: Sprache und Götter verbanden sie, aber Athen und Sparta waren zwei Poleis mit eigenen Gesetzen und Heeren.
+          en: Language and gods linked them, but Athens and Sparta were two poleis with laws and armies of their own.
       - id: gehoert-polis
         type: multiple-choice
         text:
@@ -312,33 +325,40 @@ blocks:
           en: What belongs to a polis? Choose everything that is true.
         options:
           - text:
-              de: Die Stadt
-              en: The town
+              de: Die Stadt mit Burgberg und Marktplatz
+              en: The town with hill fort and market square
             correct: true
             info:
               de: Das Zentrum der Polis.
               en: The centre of the polis.
           - text:
-              de: Das Land und die Dörfer ringsum
-              en: The land and villages around it
+              de: Die Dörfer und Felder rund um die Stadt
+              en: The villages and fields around the town
             correct: true
             info:
               de: Auch das Umland gehört zur Polis.
               en: The countryside belongs to the polis too.
           - text:
-              de: Eigene Gesetze
-              en: Its own laws
+              de: Eigene Gesetze und ein eigenes Heer
+              en: Its own laws and its own army
             correct: true
             info:
-              de: Jede Polis machte ihre Gesetze selbst.
-              en: Each polis made its own laws.
+              de: Jede Polis regelte das selbst.
+              en: Each polis arranged this itself.
           - text:
-              de: Ein König für alle Griechen
-              en: One king for all Greeks
+              de: Ein gemeinsames Heer aller Griechen
+              en: A common army of all Greeks
             correct: false
             info:
-              de: Es gab keinen gemeinsamen König.
-              en: There was no common king.
+              de: Ein solches Heer gab es nicht. Heere gehörten den einzelnen Poleis.
+              en: There was no such army. Armies belonged to the single poleis.
+          - text:
+              de: Nur die Stadtmauer und das, was innerhalb liegt
+              en: Only the city wall and what lies inside
+            correct: false
+            info:
+              de: Die Polis umfasste auch das Land draußen.
+              en: The polis also included the land outside.
         explanation:
-          de: Eine Polis ist Stadt und Umland mit eigenen Gesetzen, aber ohne gemeinsamen Herrscher.
-          en: A polis is a town and its land with its own laws, but without a common ruler.
+          de: Eine Polis ist Stadt und Umland mit eigenen Gesetzen und eigenem Heer.
+          en: A polis is a town and its land with its own laws and its own army.

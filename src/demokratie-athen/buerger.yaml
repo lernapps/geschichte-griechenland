@@ -278,48 +278,63 @@ blocks:
       - id: zehn
         type: number
         text:
-          de: Von zehn Menschen in Attika durften nach groben Schätzungen etwa wie viele abstimmen?
-          en: According to rough estimates, about how many of ten people in Attica could vote?
-        answer: 1
+          de:
+            In Attika lebten um 430 v. Chr. nach groben Schätzungen etwa 300 000 Menschen, davon etwa 30 000 Bürger. Wie viele
+            von 100 Menschen durften etwa abstimmen?
+          en:
+            In Attica about 300,000 people lived about 430 BC according to rough estimates, of whom about 30,000 were citizens.
+            About how many out of 100 people could vote?
+        answer: 10
         tolerance: 0
         unit:
-          de: von zehn
-          en: out of ten
+          de: von 100
+          en: out of 100
         mistakes:
-          - answer: 9
+          - answer: 90
             message:
-              de: Das wäre fast alle. In Athen durften nur die Bürger abstimmen.
-              en: That would be almost everyone. In Athens only the citizens could vote.
+              de: Das sind die, die nicht abstimmen durften. Gefragt ist die kleine Gruppe der Bürger.
+              en: Those are the ones who could not vote. The question asks for the small group of citizens.
+          - answer: 1
+            message:
+              de: "Du hast durch 3 000 000 geteilt. Rechne 30 000 : 300 000 mal 100."
+              en: "You divided by 3,000,000. Work out 30,000 : 300,000 times 100."
         explanation:
-          de: Etwa einer von zehn.
-          en: About one in ten.
+          de: 30 000 von 300 000 sind 10 von 100. Frauen, Metöken und Sklaven fehlen.
+          en: 30,000 out of 300,000 is 10 out of 100. Women, metics and slaves are missing.
       - id: urteil-demokratie
         type: single-choice
         text:
-          de: War Athen eine Demokratie? Wie lautet das Urteil?
-          en: Was Athens a democracy? What is the judgement?
+          de: "Ein Kind sagt: „Athen war eine Demokratie, denn das Volk bestimmte mit.“ Wie lautet ein begründetes Urteil?"
+          en: 'A child says: "Athens was a democracy because the people had a say." What is a reasoned judgement?'
         options:
           - text:
-              de: "Ja, aber nur für einen kleinen Teil der Menschen: die erwachsenen Bürger."
-              en: "Yes, but only for a small part of the people: the adult citizens."
+              de: "Ja, aber nur für Bürger: Frauen, Metöken und Sklaven bestimmten nicht mit."
+              en: "Yes, but only for citizens: women, metics and slaves had no say."
             correct: true
             info:
-              de: Die Bürger bestimmten selbst mit, die anderen nicht.
-              en: The citizens had a say themselves, the others did not.
+              de: Das Urteil nennt, wer mitbestimmte und wer nicht.
+              en: The judgement names who had a say and who did not.
           - text:
-              de: Ja, alle bestimmten mit.
-              en: Yes, everyone had a say.
+              de: Ja, denn in Athen durfte jeder Erwachsene in der Volksversammlung abstimmen.
+              en: Yes, because in Athens every adult could vote in the assembly.
             correct: false
             info:
-              de: Frauen, Metöken und Sklaven durften nicht.
-              en: Women, metics and slaves could not.
+              de: Viele Erwachsene durften nicht abstimmen.
+              en: Many adults could not vote.
           - text:
-              de: Nein, es war eine Monarchie.
-              en: No, it was a monarchy.
+              de: Nein, denn die Ämter wurden durch das Los vergeben und nicht gewählt.
+              en: No, because offices were filled by lot and not elected.
             correct: false
             info:
-              de: Es gab keinen König.
-              en: There was no king.
+              de: Das Los gab allen Bürgern gleiche Chancen. Es macht Athen nicht undemokratisch.
+              en: The lot gave all citizens equal chances. It does not make Athens undemocratic.
+          - text:
+              de: Nein, denn die Strategen entschieden alles allein und ohne die Bürger.
+              en: No, because the generals decided everything alone without the citizens.
+            correct: false
+            info:
+              de: Die Volksversammlung entschied.
+              en: The assembly decided.
         explanation:
           de: Das Urteil nennt, wer mitbestimmen durfte und wer nicht.
           en: The judgement names who could have a say and who could not.

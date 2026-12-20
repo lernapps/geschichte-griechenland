@@ -43,7 +43,7 @@ blocks:
               satz:
                 de: "Um 750 v. Chr.: Die griechische Welt liegt rund um die Ägäis."
                 en: "About 750 BC: the Greek world lies around the Aegean Sea."
-              ausschnitt: &id001
+              ausschnitt:
                 west: -6
                 ost: 45
                 sued: 28
@@ -65,7 +65,11 @@ blocks:
               satz:
                 de: "Um 550 v. Chr.: dazu Süditalien und Sizilien, Massalia, Kyrene und die Küste des Schwarzen Meeres."
                 en: "About 550 BC: now also southern Italy and Sicily, Massalia, Cyrene and the coast of the Black Sea."
-              ausschnitt: *id001
+              ausschnitt:
+                west: -6
+                ost: 45
+                sued: 28
+                nord: 49
           texte:
             staende:
               de: Stand der Karte
@@ -222,40 +226,47 @@ blocks:
       - id: gruende
         type: multiple-choice
         text:
-          de: Welche Gründe hatten Griechen, eine Kolonie zu gründen? Wähle alles, was stimmt.
-          en: What reasons did Greeks have for founding a colony? Choose everything that is true.
+          de: Ein Mann aus einer überfüllten Polis erwägt, in eine Kolonie zu ziehen. Welche Gründe passen? Wähle alles, was stimmt.
+          en: A man from a crowded polis thinks of moving to a colony. Which reasons fit? Choose everything that is true.
         options:
           - text:
-              de: Es gab zu wenig Land für alle.
-              en: There was too little land for everyone.
+              de: Das Land reicht für alle Familien nicht mehr.
+              en: The land is no longer enough for all families.
             correct: true
             info:
-              de: Ja, in den engen Tälern wurde das Land knapp.
-              en: Yes, land became scarce in the narrow valleys.
+              de: Das war ein Hauptgrund.
+              en: This was a main reason.
           - text:
-              de: Händler suchten Metalle und Getreide.
-              en: Traders looked for metals and grain.
+              de: Händler suchen neue Häfen für Metalle und Getreide.
+              en: Traders look for new harbours for metals and grain.
             correct: true
             info:
-              de: Ja, neue Häfen halfen dem Handel.
-              en: Yes, new harbours helped trade.
+              de: Handel war ein Hauptgrund.
+              en: Trade was a main reason.
           - text:
-              de: Nach einem Streit zogen manche fort.
-              en: After a conflict some left.
+              de: Seine Gruppe verlor einen Streit und muss gehen.
+              en: His group lost a quarrel and has to leave.
             correct: true
             info:
-              de: Ja, Verlierer gründeten anderswo neu.
-              en: Yes, the losers started anew elsewhere.
+              de: Verlierer gründeten anderswo neu.
+              en: Losers started anew elsewhere.
           - text:
-              de: Ein Großkönig befahl es.
-              en: A great king ordered it.
+              de: Die Mutterstadt will fremdes Land erobern und beherrschen.
+              en: The mother city wants to conquer and rule foreign land.
             correct: false
             info:
-              de: Es gab keinen König über alle Griechen; die Städte entschieden selbst.
-              en: There was no king over all Greeks; the cities decided for themselves.
+              de: Kolonien waren meist eigene Poleis, nicht Eroberungen der Mutterstadt.
+              en: Colonies were mostly poleis of their own, not conquests of the mother city.
+          - text:
+              de: Ein Gesetz aller Griechen verlangt, dass jeder fortzieht.
+              en: A law of all Greeks demands that everyone leaves.
+            correct: false
+            info:
+              de: Es gab kein Gesetz für alle Griechen.
+              en: There was no law for all Greeks.
         explanation:
-          de: Land, Handel und Streit trieben die Griechen übers Meer.
-          en: Land, trade and conflict drove the Greeks across the sea.
+          de: Land, Handel und Streit trieben Menschen übers Meer; erobern wollte die Mutterstadt meist nicht.
+          en: Land, trade and conflict drove people across the sea; the mother city mostly did not want to conquer.
       - id: kolonien-zuordnen
         type: matching
         text:
@@ -319,41 +330,80 @@ blocks:
             The map shows A in south-east Europe, B in southern Italy and Sicily, C in southern France, D in Libya and E on
             the Black Sea.
       - id: kolonie-gehoert
-        type: true-false
+        type: single-choice
         text:
-          de: Eine griechische Kolonie gehörte der Mutterstadt wie ein Dorf zur Stadt.
-          en: A Greek colony belonged to its mother city like a village belongs to a town.
-        answer: false
+          de: Eine Kolonie, sagen Kinder, gehört der Mutterstadt so wie ein Dorf der Stadt. Was stimmt wirklich?
+          en: Children say a colony belongs to its mother city the way a village belongs to a town. What is really true?
+        options:
+          - text:
+              de: Die Kolonie ist meist eine eigene Polis, die mit der Mutterstadt verbunden bleibt.
+              en: The colony is usually a polis of its own that stays linked to its mother city.
+            correct: true
+            info:
+              de: Zum Beispiel durch gemeinsame Feste und Götter.
+              en: For example through shared festivals and gods.
+          - text:
+              de: Die Kolonie muss der Mutterstadt Steuern zahlen und ihre Gesetze befolgen.
+              en: The colony must pay taxes to the mother city and obey its laws.
+            correct: false
+            info:
+              de: Meist gab es eigene Gesetze in der Kolonie.
+              en: Usually the colony had laws of its own.
+          - text:
+              de: Die Kolonie ist nur ein Handelslager, in dem keine Familien wohnen.
+              en: The colony is only a trading post where no families live.
+            correct: false
+            info:
+              de: Siedler zogen mit Familien und gründeten Städte.
+              en: Settlers moved with their families and founded cities.
+          - text:
+              de: Die Kolonie wird von einem Statthalter der Mutterstadt regiert.
+              en: The colony is ruled by a governor from the mother city.
+            correct: false
+            info:
+              de: Meist regierte sich die Kolonie selbst.
+              en: Usually the colony governed itself.
         explanation:
-          de: Meist war die Kolonie eine eigene Polis. Zur Mutterstadt gab es Bindungen, zum Beispiel gemeinsame Feste.
-          en: Usually the colony was a polis of its own. There were links to the mother city, for example shared festivals.
+          de: Die Kolonie war meist eine eigene Polis mit Bindungen zur Mutterstadt.
+          en: The colony was usually a polis of its own with links to its mother city.
       - id: platon
         type: single-choice
         text:
-          de: Was sagt der Satz, den Platon Sokrates sagen lässt, über die Griechen?
-          en: What does the sentence that Plato lets Socrates say tell us about the Greeks?
+          de:
+            Sokrates sagt bei Platon, die Griechen wohnten „wie Ameisen oder Frösche um einen Teich“. Was folgt daraus für die
+            Frage, ob die Griechen ein Land waren?
+          en:
+            Socrates says in Plato that the Greeks lived "like ants or frogs round a pond". What does this tell us about whether
+            the Greeks were one country?
         options:
           - text:
-              de: Sie wohnten verstreut rund um ein Meer, jede Gruppe nur an einem kleinen Stück.
-              en: They lived scattered around a sea, each group on only a small stretch.
+              de: Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein.
+              en: They lived in many small groups by the same sea without being one country.
             correct: true
             info:
-              de: Das ist das Bild von den Ameisen oder Fröschen um einen Teich.
-              en: That is the picture of ants or frogs round a pond.
+              de: Das Meer verband, aber es gab viele getrennte Städte.
+              en: The sea linked them, but there were many separate cities.
           - text:
-              de: Sie lebten in einer einzigen großen Stadt.
-              en: They lived in one single big city.
+              de: Sie hatten sich schon zu einem großen Staat rund um das Meer zusammengeschlossen.
+              en: They had already joined together in one big state around the sea.
             correct: false
             info:
-              de: "Das Gegenteil: viele Städte an vielen Küsten."
-              en: "The opposite: many cities on many coasts."
+              de: Das Bild nennt viele Tiere an einem Teich, nicht einen Staat.
+              en: The picture names many animals at a pond, not one state.
           - text:
-              de: Sie hatten das ganze Meer erobert.
-              en: They had conquered the whole sea.
+              de: Sie beherrschten das ganze Meer und alle Länder an seinen Küsten.
+              en: They ruled the whole sea and all the countries on its coasts.
             correct: false
             info:
-              de: Platon sagt, sie wohnen nur an einem kleinen Teil.
-              en: Plato says they live on only a small part.
+              de: Der Satz sagt, sie nehmen nur einen kleinen Teil ein.
+              en: The sentence says they take up only a small part.
+          - text:
+              de: Sie lebten arm und bedeutungslos, weshalb andere sie verachteten.
+              en: They lived poor and unimportant, which is why others despised them.
+            correct: false
+            info:
+              de: Darüber sagt der Satz nichts.
+              en: The sentence says nothing about that.
         explanation:
-          de: "Der Vergleich zeigt: Die Griechen lebten weit verstreut, aber alle am Wasser."
-          en: "The comparison shows: the Greeks lived widely scattered, but all by the water."
+          de: "Das Bild zeigt: viele kleine Gruppen am selben Wasser, nicht ein Staat. Es ist ein Gleichnis, kein Siedlungsbericht."
+          en: The picture shows many small groups at the same water, not one state. It is a simile, not a report on settlements.
