@@ -65,7 +65,7 @@ Anyone who became too powerful could be sent away. In **ostracism** the citizens
 
 - **Ostracism**: In ostracism the citizens voted on pottery shards for who had to leave Athens for ten years.
 
-Picture: A pottery shard with Greek writing. The name reads Themistocles of Phrearrhioi. Caption: Representation (redrawn) of a shard with the name Themistocles. Such shards were found in excavations in Athens.
+Picture: Photo: the base of a black-glazed clay bowl with a crack. Greek letters are scratched into it with a pointed tool. They give the name Themistocles, son of Neocles. Caption: An ostrakon with the name of Themistocles, son of Neocles, from the 480s BC. Original in the Museum of the Ancient Agora in Athens (photo, slightly reduced).
 
 > Our constitution is called democracy because the state rests not on a few but on the majority.
 >

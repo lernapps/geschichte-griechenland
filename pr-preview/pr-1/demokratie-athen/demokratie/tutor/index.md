@@ -65,7 +65,7 @@ Wer zu mächtig wurde, konnte weggeschickt werden. Beim **Scherbengericht** schr
 
 - **Scherbengericht**: Beim Scherbengericht wählten die Bürger auf Tonscherben, wer Athen für zehn Jahre verlassen muss.
 
-Bild: Eine Tonscherbe mit griechischer Schrift. Der Name lautet Themistokles, Sohn des Neokles, aus Phrearrhioi. Bildunterschrift: Darstellung (Nachzeichnung) einer Scherbe mit dem Namen Themistokles. Solche Scherben wurden bei Ausgrabungen in Athen gefunden.
+Bild: Foto: Der Boden einer schwarz glasierten Tonschale mit einem Bruch. Mit einem spitzen Gegenstand sind griechische Buchstaben eingeritzt. Sie nennen den Namen Themistokles, Sohn des Neokles. Bildunterschrift: Ein Ostrakon mit dem Namen des Themistokles, Sohn des Neokles, aus den 480er Jahren v. Chr. Original im Museum der Antiken Agora in Athen (Foto, geringfügig verkleinert).
 
 > Unsere Verfassung heißt Demokratie, weil der Staat nicht auf wenigen, sondern auf der Mehrheit ruht.
 >

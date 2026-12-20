@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-  <rect width="400" height="300" fill="#f1ece0"/>
-  <path d="M60 80Q120 20 230 40Q340 50 350 140Q360 240 260 270Q150 290 80 230Q30 170 60 80Z" fill="#c1713f" stroke="#7a3d17" stroke-width="5"/>
-  <path d="M90 100Q150 60 230 72" stroke="#a45a2c" stroke-width="3" fill="none"/>
-  <g fill="#3a1d0a" font-family="serif" font-weight="700" font-size="34" text-anchor="middle">
-    <text x="205" y="150">ΘΕΜΙΣΤΟΚΛΗΣ</text>
-    <text x="205" y="200" font-size="26">ΦΡΕΑΡΡΙΟΣ</text>
-  </g>
-</svg>
