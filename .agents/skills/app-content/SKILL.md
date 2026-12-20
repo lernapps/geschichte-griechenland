@@ -80,7 +80,7 @@ why the fleet and the poorer citizens mattered, then follows who was excluded)
 - `SchaubildAnzeige` (G-03): boxes on fixed places, arrows with verbs from a list in the block; the arrows are also
   listed as sentences. Verbs and sentence forms (`satzVon`, `satzNach`, `mehrzahl`) are in the block props in both languages.
 - `ZeitstrahlAnzeige` (G-01): copied from lernapps/geschichte-zeit-und-quellen (see file header).
-- Images in `src/images/`: `polis-plan.svg`, `agora.svg`, `ostrakon.svg` (own drawings, called representations, not
+- Images in `src/images/`: `ostrakon-themistokles.jpg` (photo by Marsyas, CC BY 4.0, from Wikimedia Commons; original find, shown as source) and own drawings `polis-plan.svg`, `agora.svg` (representations, not
   sources), `karte-kolonien.svg` (generated from the map data). Licence CC-BY-4.0, author Oliver Jägle.
 - Every figure has `alt` that describes the whole and names every marker, and a caption that says what to look at.
 

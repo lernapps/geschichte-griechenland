@@ -322,20 +322,24 @@ blocks:
           de: Beim Scherbengericht wählten die Bürger auf Tonscherben, wer Athen für zehn Jahre verlassen muss.
           en: In ostracism the citizens voted on pottery shards for who had to leave Athens for ten years.
       - type: figure
-        image: images/ostrakon.svg
+        image: images/ostrakon-themistokles.jpg
         alt:
-          de: Eine Tonscherbe mit griechischer Schrift. Der Name lautet Themistokles, Sohn des Neokles, aus Phrearrhioi.
-          en: A pottery shard with Greek writing. The name reads Themistocles of Phrearrhioi.
+          de:
+            "Foto: Der Boden einer schwarz glasierten Tonschale mit einem Bruch. Mit einem spitzen Gegenstand sind griechische
+            Buchstaben eingeritzt. Sie nennen den Namen Themistokles, Sohn des Neokles."
+          en:
+            "Photo: the base of a black-glazed clay bowl with a crack. Greek letters are scratched into it with a pointed tool.
+            They give the name Themistocles, son of Neocles."
         caption:
           de:
-            Darstellung (Nachzeichnung) einer Scherbe mit dem Namen Themistokles. Solche Scherben wurden bei Ausgrabungen in
-            Athen gefunden.
-          en: Representation (redrawn) of a shard with the name Themistocles. Such shards were found in excavations in Athens.
-        source:
-          de: eigene freie Zeichnung im Stil der Themistokles-Scherben aus Athen, nicht nach einer bestimmten Abbildung
-          en: own free drawing in the style of the Themistocles shards from Athens, not after a particular picture
+            Ein Ostrakon mit dem Namen des Themistokles, Sohn des Neokles, aus den 480er Jahren v. Chr. Original im Museum der
+            Antiken Agora in Athen (Foto, geringfügig verkleinert).
+          en:
+            An ostrakon with the name of Themistocles, son of Neocles, from the 480s BC. Original in the Museum of the Ancient
+            Agora in Athens (photo, slightly reduced).
+        source: https://commons.wikimedia.org/wiki/File:Ostracon_with_the_name_of_Themistocles.jpg
         licence: CC-BY-4.0
-        author: Oliver Jägle
+        author: Marsyas
       - type: quote
         text:
           de: Unsere Verfassung heißt Demokratie, weil der Staat nicht auf wenigen, sondern auf der Mehrheit ruht.
