@@ -90,6 +90,21 @@ why the fleet and the poorer citizens mattered, then follows who was excluded)
   sources), `karte-kolonien.svg` (generated from the map data). Licence CC-BY-4.0, author Oliver Jägle.
 - Every figure has `alt` that describes the whole and names every marker, and a caption that says what to look at.
 
+## Components: introduced once, then only the task
+
+The first page with a component carries a short scene (what you see, what you can operate); later pages only name the
+task. Keep terms, texts (`texte`) and colours equal on all pages. Show no place, area or mark the page does not mention.
+
+| Component | Introduced on | Operation | Terms (de / en) | Labels |
+|---|---|---|---|---|
+| `ZeitstrahlAnzeige` | `viele-staedte/start.yaml` | none, look only | Zeitstrahl, Epoche / timeline, period | `massstab` "Alle vier Epochen. Das Zeichen ≈ …"; "Zum Vergleich:" only where the page compares |
+| `KarteAnzeige`, one stage | `viele-staedte/polis.yaml` | none, look only | Karte, Gebiet / map, area | `schmal` says "Buchstaben" (no numbers without places) |
+| `KarteAnzeige`, stages | `viele-staedte/kolonisation.yaml` | buttons with years, arrow keys; thick border = new | Stand / stage | `texte` as in `alexander.yaml` (`hinweis`, `neu`) |
+| `KarteAnzeige`, places | `viele-staedte/alexander.yaml` | none; dots, numbers on small screens | Ort / place | `schmal` "Die Kürzel und Nummern …" |
+| `SchaubildAnzeige` | `demokratie-athen/demokratie.yaml` | none, read only; no arrows under 600 px, so the sentences carry them | Schaubild, Kasten, Pfeil / diagram, box, arrow | legend Volk, Amt, Versammlung; "Das Schaubild in Sätzen:" |
+
+No curve in this app.
+
 ## Sources
 
 - Learning map and research file (see Curriculum). Source texts (Platon, Phaidon 109 a–b; Herodot 8,144 and 7,141;

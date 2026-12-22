@@ -29,14 +29,22 @@ blocks:
             lived in many poleis between mountains and sea."
       - type: text
         text:
-          de:
-            "Wo lebten die Griechen zuerst, und wo kamen sie später dazu? Das zeigt die Karte mit zwei Ständen. Um 750 v. Chr.
-            lebten sie in Griechenland und in Ionien an der Küste gegenüber. Schalte um und achte auf die dicken Ränder:
-            Sie zeigen, was neu dazukam."
-          en:
-            "Where did the Greeks live first, and where did they settle later? The map shows this in two stages. About 750 BC
-            they lived in Greece and in Ionia on the coast opposite. Switch between the stages and look for the thick
-            borders: they show what is new."
+          de: >-
+            Wo lebten die Griechen zuerst, und wo kamen sie später dazu? Das zeigt die Karte.
+
+
+            Diese Karte zeigt zwei Zeiten, sie heißen Stände. Über der Karte steht für jeden Stand ein Knopf mit der Jahreszahl. Tippe oder klicke darauf, dann wechselt die Karte. Mit der Tastatur geht das mit den Pfeiltasten. Ein dicker Rand zeigt, was seit dem Stand davor neu dazukam.
+
+
+            Um 750 v. Chr. lebten die Griechen in Griechenland und in Ionien an der Küste gegenüber. Schalte um und suche die neuen Gebiete.
+          en: >-
+            Where did the Greeks live first, and where did they settle later? The map shows this.
+
+
+            This map shows two points in time, called stages. Above the map there is one button with the year for each stage. Tap or click it and the map changes. With a keyboard you use the arrow keys. A thick border shows what is new since the stage before.
+
+
+            About 750 BC the Greeks lived in Greece and in Ionia on the coast opposite. Switch the stage and find the new areas.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -74,9 +82,6 @@ blocks:
                 - massalia
                 - kyrene
                 - schwarzmeer
-              orte:
-                - syrakus
-                - byzantion
               satz:
                 de: "Um 550 v. Chr.: dazu Süditalien und Sizilien, Massalia, Kyrene und die Küste des Schwarzen Meeres."
                 en: "About 550 BC: now also southern Italy and Sicily, Massalia, Cyrene and the coast of the Black Sea."
@@ -102,8 +107,8 @@ blocks:
               de: "Neu:"
               en: "New:"
             schmal:
-              de: Die Kürzel und Nummern stehen in der Karte, die Namen in der Liste.
-              en: The letters and numbers are in the map, the names in the list.
+              de: Die Buchstaben stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
             karte:
               de: Karte des Mittelmeerraums.
               en: Map of the Mediterranean world.

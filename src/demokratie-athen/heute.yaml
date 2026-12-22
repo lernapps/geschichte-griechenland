@@ -246,8 +246,8 @@ blocks:
                 de: Wahlberechtigte
                 en: Voters
               zeile:
-                de: alle ab 18 Jahren
-                en: everyone aged 18 and over
+                de: Staatsbürger ab 18
+                en: citizens 18 and over
               satzVon:
                 de: Die Wahlberechtigten
                 en: The voters

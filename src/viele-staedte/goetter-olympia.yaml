@@ -9,9 +9,9 @@ competencies:
   - goetter-und-olympia
 scope:
   de: >-
-    Die Poleis regierten sich selbst und führten oft Krieg gegeneinander, trotzdem fühlten sich die Menschen als Griechen. Nach Herodot verbanden sie Abstammung, Sprache, Heiligtümer, Opfer und Sitten. Die Athener sagten das, als Sparta fürchtete, sie könnten sich mit den Persern verbünden. Die Griechen verehrten viele Götter: Zeus (Himmel), Hera (seine Frau), Athene (Weisheit, Schutzgöttin Athens), Poseidon (Meer), Apollon (Licht und Musik), Artemis (Jagd), Demeter (Ernte). Mythen sind alte Geschichten, die die Welt erklären; Homer erzählte von Helden und Göttern. In Delphi fragte man das Orakel um Rat. Die Olympischen Spiele fanden alle vier Jahre zu Ehren des Zeus statt, nach der Überlieferung seit 776 v. Chr. Während der Spiele galt ein heiliger Friede. Nur freie, griechisch sprechende Männer traten an, Sieger bekamen einen Olivenkranz. Heute machen Frauen und Männer aus aller Welt mit.
+    Die Poleis regierten sich selbst und führten oft Krieg gegeneinander, trotzdem fühlten sich die Menschen als Griechen. Nach Herodot verbanden sie Abstammung, Sprache, Heiligtümer, Opfer und Sitten. Die Athener sagten das, als Sparta fürchtete, sie könnten sich mit den Persern verbünden. Die Griechen verehrten viele Götter: Zeus (Himmel), Hera (seine Frau), Athene (Weisheit, Schutzgöttin Athens), Poseidon (Meer), Apollon (Licht und Musik), Artemis (Jagd), Demeter (Ernte). Mythen sind alte Geschichten, die die Welt erklären; Homer erzählte von Helden und Göttern. In Delphi fragte man das Orakel um Rat. Die Olympischen Spiele fanden alle vier Jahre zu Ehren des Zeus statt, nach der Überlieferung seit 776 v. Chr. Jahre vor Christus zählen rückwärts. Während der Spiele galt ein heiliger Friede. Nur freie, griechisch sprechende Männer traten an, Sieger bekamen einen Olivenkranz. Heute machen Frauen und Männer aus aller Welt mit.
   en: >-
-    The poleis governed themselves and often fought each other, yet the people felt that they were Greeks. According to Herodotus they were linked by descent, language, sanctuaries, sacrifices and customs. The Athenians said this when Sparta feared that they might join the Persians. The Greeks worshipped many gods: Zeus (sky), Hera (his wife), Athena (wisdom, protecting goddess of Athens), Poseidon (sea), Apollo (light and music), Artemis (hunting), Demeter (harvest). Myths are old stories that explain the world; Homer told of heroes and gods. At Delphi people asked the oracle for advice. The Olympic Games were held every four years in honour of Zeus, according to tradition since 776 BC. During the games a holy peace applied. Only free men who spoke Greek competed, and winners received an olive wreath. Today women and men from all over the world take part.
+    The poleis governed themselves and often fought each other, yet the people felt that they were Greeks. According to Herodotus they were linked by descent, language, sanctuaries, sacrifices and customs. The Athenians said this when Sparta feared that they might join the Persians. The Greeks worshipped many gods: Zeus (sky), Hera (his wife), Athena (wisdom, protecting goddess of Athens), Poseidon (sea), Apollo (light and music), Artemis (hunting), Demeter (harvest). Myths are old stories that explain the world; Homer told of heroes and gods. At Delphi people asked the oracle for advice. The Olympic Games were held every four years in honour of Zeus, according to tradition since 776 BC. Years before Christ count backwards. During the games a holy peace applied. Only free men who spoke Greek competed, and winners received an olive wreath. Today women and men from all over the world take part.
 blocks:
   - type: section
     id: einstieg
@@ -184,7 +184,8 @@ blocks:
         text:
           de: >-
             Alle vier Jahre trafen sich Griechen in **Olympia** zu den Olympischen Spielen. Mit den Spielen ehrten sie
-            Zeus. Nach der Überlieferung fanden sie 776 v. Chr. zum ersten Mal statt.
+            Zeus. Nach der Überlieferung fanden sie 776 v. Chr. zum ersten Mal statt. Die Jahre vor
+            Christus zählen rückwärts: Auf das Jahr 776 v. Chr. folgt das Jahr 775 v. Chr.
 
 
             Während der Spiele galt ein heiliger Friede: Die Kriege ruhten, damit Sportler und Zuschauer sicher reisen
@@ -192,7 +193,8 @@ blocks:
             Olivenzweigen. Der Sieg brachte dem Sportler und seiner Polis großen Ruhm.
           en: >-
             Every four years Greeks met at **Olympia** for the Olympic Games. With the games they honoured Zeus.
-            According to tradition they were first held in 776 BC.
+            According to tradition they were first held in 776 BC. Years before Christ count
+            backwards: the year 776 BC is followed by 775 BC.
 
 
             During the games a holy peace applied: wars stopped so that athletes and spectators could travel safely.

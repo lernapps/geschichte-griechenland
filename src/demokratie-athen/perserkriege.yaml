@@ -26,16 +26,17 @@ blocks:
             entschieden die Bürger selbst.
 
 
-            Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Sie hat drei
-            Stände. Achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen Griechenland und der
-            heutigen Türkei."
+            Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Schalte die
+            drei Stände durch und achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen
+            Griechenland und der heutigen Türkei."
           en:
             "On this page you learn: How are the Persian Wars and democracy linked? You already know: in Athens the citizens
             made the decisions themselves.
 
 
-            The map answers this question: who ruled which area before, during and after the wars? It has three stages.
-            Look at who rules the Aegean in the end. That is the name of the sea between Greece and what is now Turkey."
+            The map answers this question: who ruled which area before, during and after the wars? Switch through the
+            three stages and look at who rules the Aegean in the end. That is the name of the sea between Greece and
+            what is now Turkey."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -56,8 +57,6 @@ blocks:
                 - mutterland
                 - ionien
               orte:
-                - susa
-                - sardes
                 - athen
               satz:
                 de: "Um 500 v. Chr.: Das Perserreich ist riesig. Griechenland ist frei, aber Ionien gehört zu Persien."
@@ -86,7 +85,7 @@ blocks:
                   Plataiai."
                 en: "490 to 479 BC: the Persians attack Greece. There is fighting at Marathon, Thermopylae, Salamis and Plataea."
               ausschnitt:
-                west: 20.0
+                west: 18.5
                 ost: 29.5
                 sued: 35.0
                 nord: 41.2

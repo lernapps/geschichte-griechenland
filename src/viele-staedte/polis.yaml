@@ -38,8 +38,16 @@ blocks:
             explains a lot.
       - type: text
         text:
-          de: Welche Städte regierten sich um 700 v. Chr. selbst? Das zeigt die Karte.
-          en: Which cities governed themselves about 700 BC? The map shows this.
+          de: >-
+            Welche Städte regierten sich um 700 v. Chr. selbst? Das zeigt die Karte.
+
+
+            Auf der Karte ist das Meer blau, das Land ist hell. Jede Fläche mit Farbe und Muster ist ein Gebiet. Die Namen stehen in der Karte und in der Liste darunter. Auf kleinen Bildschirmen stehen in der Karte nur Buchstaben, die Liste erklärt sie. Du musst nichts anklicken, nur schauen.
+          en: >-
+            Which cities governed themselves about 700 BC? The map shows this.
+
+
+            On the map the sea is blue and the land is light. Each patch with a colour and pattern is an area. The names are in the map and in the list below it. On small screens the map only shows letters, and the list explains them. You do not have to click anything, just look.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -61,7 +69,6 @@ blocks:
                 - korinthia
                 - boeotien
                 - argolis
-                - elis
               satz:
                 de: "Um 700 v. Chr.: Athen, Sparta, Korinth, Theben und Argos regieren sich selbst."
                 en: "About 700 BC: Athens, Sparta, Corinth, Thebes and Argos each govern themselves."
@@ -87,8 +94,8 @@ blocks:
               de: "Neu:"
               en: "New:"
             schmal:
-              de: Die Kürzel und Nummern stehen in der Karte, die Namen in der Liste.
-              en: The letters and numbers are in the map, the names in the list.
+              de: Die Buchstaben stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
             karte:
               de: Karte des Mittelmeerraums.
               en: Map of the Mediterranean world.
@@ -97,11 +104,11 @@ blocks:
               en: Use the arrow keys to change the stage.
         nojs:
           de:
-            "Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos
-            (Argolis) und Elis mit Olympia sind eigene Gebiete, getrennt durch Berge und Meer."
+            "Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien) und Argos
+            (Argolis) sind eigene Gebiete, getrennt durch Berge und Meer."
           en:
-            "Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia), Argos (Argolis) and Elis
-            with Olympia are areas of their own, separated by mountains and sea."
+            "Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia) and Argos (Argolis)
+            are areas of their own, separated by mountains and sea."
       - type: text
         text:
           de:
@@ -252,12 +259,12 @@ blocks:
               de: Es gab keinen König über ganz Griechenland.
               en: There was no king over the whole of Greece.
           - text:
-              de: Die Griechen waren zerstritten und wollten keinen gemeinsamen Glauben haben.
-              en: The Greeks were quarrelsome and did not want any common faith.
+              de: Die Griechen waren zerstritten und wollten nicht zusammenleben.
+              en: The Greeks were quarrelsome and did not want to live together.
             correct: false
             info:
-              de: Sie hatten gemeinsame Götter. Der Grund liegt in der Landschaft.
-              en: They had gods in common. The reason lies in the landscape.
+              de: Nicht Streit, sondern die Landschaft trennte die Gemeinschaften.
+              en: It was not quarrels but the landscape that separated the communities.
           - text:
               de: Gebirge und Meer trennten die Täler, deshalb regelte jede Gemeinschaft ihre Dinge selbst.
               en: Mountains and sea separated the valleys, so each community ran its own affairs.

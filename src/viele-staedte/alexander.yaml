@@ -29,12 +29,16 @@ blocks:
             empire. You already know that each polis governed itself."
       - type: text
         text:
-          de:
-            Wer herrschte wann über welches Land? Das zeigt die Karte mit drei Ständen. Schalte sie durch und achte auf die
-            dicken Ränder.
-          en:
-            Who ruled which land, and when? The map shows this in three stages. Switch through them and look at the thick
-            borders.
+          de: >-
+            Wer herrschte wann über welches Land? Das zeigt die Karte. Schalte die drei Stände durch und achte auf die dicken Ränder.
+
+
+            Neu sind Punkte: Ab dem Stand 323 v. Chr. zeigen sie Orte. Auf kleinen Bildschirmen tragen sie Nummern, die Namen stehen unter der Karte.
+          en: >-
+            Who ruled which land, and when? The map shows this. Switch through the three stages and look at the thick borders.
+
+
+            Dots are new: from the stage 323 BC on, they show places. On small screens they carry numbers, and the names are below the map.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -53,8 +57,6 @@ blocks:
               gebiete:
                 - makedonien
                 - mutterland
-              orte:
-                - pella
               satz:
                 de: "336 v. Chr.: Alexander wird König von Makedonien. Die griechischen Poleis stehen unter makedonischer Führung."
                 en: "336 BC: Alexander becomes king of Macedon. The Greek poleis are under Macedonian leadership."
@@ -70,11 +72,9 @@ blocks:
               gebiete:
                 - alexanderreich
               orte:
-                - pella
                 - issos
                 - gaugamela
                 - babylon
-                - persepolis
                 - alexandria
               satz:
                 de: "323 v. Chr.: Das Reich Alexanders reicht von Griechenland bis an den Indus."
@@ -94,13 +94,10 @@ blocks:
                 - seleukiden
               orte:
                 - alexandria
-                - pergamon-ort
               satz:
-                de:
-                  "Um 270 v. Chr.: Das Reich zerfällt in drei große Reiche. Ein Teil im Osten gehört jetzt zum Maurya-Reich, einem
+                de: "Um 270 v. Chr.: Das Reich zerfällt in drei große Reiche. Ein Teil im Osten gehört jetzt zu einem
                   Reich in Indien."
-                en:
-                  "About 270 BC: the empire splits into three big kingdoms. Some land in the east now belongs to the Maurya empire, a
+                en: "About 270 BC: the empire splits into three big kingdoms. Some land in the east now belongs to a
                   kingdom in India."
               ausschnitt:
                 west: 12
@@ -373,10 +370,10 @@ blocks:
         text:
           de:
             "**Leitfrage: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?** Gib jetzt eine begründete
-            Antwort."
+            Antwort. Sie nennt Belege für das Gemeinsame und sagt auch, was getrennt blieb."
           en:
             "**Guiding question: What held the Greeks together although they lived in many cities of their own?** Now give a
-            reasoned answer."
+            reasoned answer. It gives evidence for what was shared and also says what stayed separate."
       - id: urteil-belege
         type: multiple-choice
         text:

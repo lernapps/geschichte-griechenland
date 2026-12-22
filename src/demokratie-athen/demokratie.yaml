@@ -48,8 +48,8 @@ blocks:
               en: Athenian democracy
           texte:
             massstab:
-              de: "Die ganze Zeitleiste. Bei ≈ ist sie stark gekürzt."
-              en: "The whole timeline. At ≈ it is cut very short."
+              de: "Alle vier Epochen. Das Zeichen ≈ bedeutet: Hier ist die lange Urgeschichte gekürzt."
+              en: "All four periods. The sign ≈ means: the long prehistory is shortened here."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -89,28 +89,27 @@ blocks:
             ausschnitt:
               de: Ausschnitt
               en: Close-up
-          frueher:
-            - name:
-                de: Ägypten
-                en: Egypt
-              jahr: -3000
         nojs:
           de: "Zeitstrahl: Die Demokratie in Athen bestand etwa von 508 bis 322 v. Chr., mitten in der Antike."
           en: "Timeline: democracy in Athens lasted from about 508 to 322 BC, in the middle of ancient times."
       - type: text
         text:
-          de:
-            "Das Schaubild beantwortet die Frage: Wer hatte um 430 v. Chr. in Athen welche Aufgabe? Unter dem Schaubild steht
-            alles noch einmal in Sätzen.
+          de: >-
+            Das Schaubild beantwortet die Frage: Wer hatte um 430 v. Chr. in Athen welche Aufgabe?
 
 
-            Achte darauf, wer wen kontrolliert: Die Volksversammlung und die Volksgerichte kontrollieren die Strategen."
-          en:
-            "The diagram answers this question: who had which task in Athens about 430 BC? Below the diagram you find it all
-            again in sentences.
+            In einem Schaubild steht jeder Kasten für die Bürger oder für eine Einrichtung. Die Farbe des Kastens zeigt, ob er das Volk, eine Versammlung oder ein Amt ist. Unter dem Schaubild steht in Sätzen, wer was mit wem tut. Auf großen Bildschirmen zeigen das auch Pfeile mit einem Wort. Du musst nichts anklicken, nur lesen.
 
 
-            Look at who checks whom: the assembly and the people's courts check the generals."
+            Achte darauf, wer wen kontrolliert: Die Volksversammlung und die Volksgerichte kontrollieren die Strategen.
+          en: >-
+            The diagram answers this question: who had which task in Athens about 430 BC?
+
+
+            In a diagram each box stands for the citizens or for an institution. The colour of a box shows whether it is the people, an assembly or an office. Below the diagram, sentences say who does what with whom. On large screens arrows with a word show this too. You do not have to click anything, just read.
+
+
+            Look at who checks whom: the assembly and the people's courts check the generals.
       - type: vue-component
         component: SchaubildAnzeige
         props:
