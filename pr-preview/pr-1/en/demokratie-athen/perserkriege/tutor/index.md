@@ -47,7 +47,7 @@ Why the Persian Wars made Athens the leading sea power and strengthened democrac
 
 On this page you learn: How are the Persian Wars and democracy linked? You already know: in Athens the citizens made the decisions themselves.
 
-The map answers this question: who ruled which area before, during and after the wars? It has three stages. Look at who rules the Aegean in the end. That is the name of the sea between Greece and what is now Turkey.
+The map answers this question: who ruled which area before, during and after the wars? Switch through the three stages and look at who rules the Aegean in the end. That is the name of the sea between Greece and what is now Turkey.
 
 Interactive: Map of the Persian empire and Greece in three stages: about 500 BC the huge Persian empire, 490 to 479 BC the places of the battles in Greece, about 450 BC the Delian League in the Aegean.
 

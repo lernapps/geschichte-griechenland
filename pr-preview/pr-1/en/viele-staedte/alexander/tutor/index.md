@@ -47,7 +47,9 @@ How Alexander conquered a world empire and how Greek culture spread.
 
 On this page you learn: How did Greek culture reach Egypt and India? For this you meet a king who conquered a huge empire. You already know that each polis governed itself.
 
-Who ruled which land, and when? The map shows this in three stages. Switch through them and look at the thick borders.
+Who ruled which land, and when? The map shows this. Switch through the three stages and look at the thick borders.
+
+Dots are new: from the stage 323 BC on, they show places. On small screens they carry numbers, and the names are below the map.
 
 Interactive: Map from Greece to India in three stages: 336 BC Macedon, 323 BC Alexander's empire from Greece through Egypt and Persia to the Indus, about 270 BC the three kingdoms of the Antigonids, Ptolemies and Seleucids.
 
@@ -79,7 +81,7 @@ Interactive: Map from Greece to India in three stages: 336 BC Macedon, 323 BC Al
 
 ### Judgement for the chapter
 
-**Guiding question: What held the Greeks together although they lived in many cities of their own?** Now give a reasoned answer.
+**Guiding question: What held the Greeks together although they lived in many cities of their own?** Now give a reasoned answer. It gives evidence for what was shared and also says what stayed separate.
 
 - Exercise `urteil-belege` (below)
 

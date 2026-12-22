@@ -53,7 +53,9 @@ Der Zeitstrahl beantwortet zuerst die Frage: Wann gab es diese Demokratie?
 
 Interaktiv: Zeitstrahl: Die Demokratie in Athen bestand etwa von 508 bis 322 v. Chr., mitten in der Antike.
 
-Das Schaubild beantwortet die Frage: Wer hatte um 430 v. Chr. in Athen welche Aufgabe? Unter dem Schaubild steht alles noch einmal in Sätzen.
+Das Schaubild beantwortet die Frage: Wer hatte um 430 v. Chr. in Athen welche Aufgabe?
+
+In einem Schaubild steht jeder Kasten für die Bürger oder für eine Einrichtung. Die Farbe des Kastens zeigt, ob er das Volk, eine Versammlung oder ein Amt ist. Unter dem Schaubild steht in Sätzen, wer was mit wem tut. Auf großen Bildschirmen zeigen das auch Pfeile mit einem Wort. Du musst nichts anklicken, nur lesen.
 
 Achte darauf, wer wen kontrolliert: Die Volksversammlung und die Volksgerichte kontrollieren die Strategen.
 

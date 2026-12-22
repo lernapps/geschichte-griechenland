@@ -51,7 +51,9 @@ On this page you learn: Why were there so many small city-states in Greece? And 
 
 Which cities governed themselves about 700 BC? The map shows this.
 
-Interactive: Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia), Argos (Argolis) and Elis with Olympia are areas of their own, separated by mountains and sea.
+On the map the sea is blue and the land is light. Each patch with a colour and pattern is an area. The names are in the map and in the list below it. On small screens the map only shows letters, and the list explains them. You do not have to click anything, just look.
+
+Interactive: Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia) and Argos (Argolis) are areas of their own, separated by mountains and sea.
 
 The map shows: Greece is made of peninsulas, mountains and many islands. High mountains separated the valleys. Anyone who wanted to go from one valley to the next had to walk a long way or go by ship. There was no big road through the whole country.
 
@@ -91,7 +93,7 @@ A polis was **more than the town**: the fields and villages around it belonged t
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ A powerful king had divided the land into many cities for administration. – There was no king over the whole of Greece.
-  - ✗ The Greeks were quarrelsome and did not want any common faith. – They had gods in common. The reason lies in the landscape.
+  - ✗ The Greeks were quarrelsome and did not want to live together. – It was not quarrels but the landscape that separated the communities.
   - ✓ Mountains and sea separated the valleys, so each community ran its own affairs. – Right: routes were long, so each community stayed on its own.
   - ✗ Foreign conquerors had gradually divided the land into city territories. – The poleis grew from within, not through conquerors.
 - Solution: Mountains and sea separated the valleys, so each community ran its own affairs.

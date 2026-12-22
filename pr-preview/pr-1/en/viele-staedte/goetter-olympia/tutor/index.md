@@ -83,7 +83,7 @@ Many poleis had a protecting goddess or god: Athens, for example, had Athena. Bu
 
 - **Oracle**: An oracle is a holy place where people ask the gods for advice, and the answer they get.
 
-Every four years Greeks met at **Olympia** for the Olympic Games. With the games they honoured Zeus. According to tradition they were first held in 776 BC.
+Every four years Greeks met at **Olympia** for the Olympic Games. With the games they honoured Zeus. According to tradition they were first held in 776 BC. Years before Christ count backwards: the year 776 BC is followed by 775 BC.
 
 During the games a holy peace applied: wars stopped so that athletes and spectators could travel safely. Only free men who spoke Greek could take part. Winners received a wreath of olive branches. A victory brought the athlete and his polis great fame.
 

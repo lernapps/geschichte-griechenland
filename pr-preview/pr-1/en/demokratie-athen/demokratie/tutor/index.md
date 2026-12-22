@@ -53,7 +53,9 @@ The timeline first answers this question: when did this democracy exist?
 
 Interactive: Timeline: democracy in Athens lasted from about 508 to 322 BC, in the middle of ancient times.
 
-The diagram answers this question: who had which task in Athens about 430 BC? Below the diagram you find it all again in sentences.
+The diagram answers this question: who had which task in Athens about 430 BC?
+
+In a diagram each box stands for the citizens or for an institution. The colour of a box shows whether it is the people, an assembly or an office. Below the diagram, sentences say who does what with whom. On large screens arrows with a word show this too. You do not have to click anything, just read.
 
 Look at who checks whom: the assembly and the people's courts check the generals.
 

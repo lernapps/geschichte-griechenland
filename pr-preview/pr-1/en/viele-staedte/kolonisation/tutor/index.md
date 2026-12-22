@@ -47,7 +47,11 @@ Why Greeks founded colonies around the Mediterranean.
 
 On this page you learn: Why did Greeks sail across the sea and found new cities? You already know that the Greeks lived in many poleis between mountains and sea.
 
-Where did the Greeks live first, and where did they settle later? The map shows this in two stages. About 750 BC they lived in Greece and in Ionia on the coast opposite. Switch between the stages and look for the thick borders: they show what is new.
+Where did the Greeks live first, and where did they settle later? The map shows this.
+
+This map shows two points in time, called stages. Above the map there is one button with the year for each stage. Tap or click it and the map changes. With a keyboard you use the arrow keys. A thick border shows what is new since the stage before.
+
+About 750 BC the Greeks lived in Greece and in Ionia on the coast opposite. Switch the stage and find the new areas.
 
 Interactive: Map of the Mediterranean. About 750 BC Greeks live in Greece and in Ionia. About 550 BC southern Italy and Sicily, Massalia in southern France, Cyrene in Libya and the coast of the Black Sea are added.
 

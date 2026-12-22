@@ -83,7 +83,7 @@ Viele Poleis hatten eine Schutzgöttin oder einen Schutzgott, Athen zum Beispiel
 
 - **Orakel**: Ein Orakel ist ein heiliger Ort, an dem Menschen die Götter um Rat fragen, und die Antwort, die sie bekommen.
 
-Alle vier Jahre trafen sich Griechen in **Olympia** zu den Olympischen Spielen. Mit den Spielen ehrten sie Zeus. Nach der Überlieferung fanden sie 776 v. Chr. zum ersten Mal statt.
+Alle vier Jahre trafen sich Griechen in **Olympia** zu den Olympischen Spielen. Mit den Spielen ehrten sie Zeus. Nach der Überlieferung fanden sie 776 v. Chr. zum ersten Mal statt. Die Jahre vor Christus zählen rückwärts: Auf das Jahr 776 v. Chr. folgt das Jahr 775 v. Chr.
 
 Während der Spiele galt ein heiliger Friede: Die Kriege ruhten, damit Sportler und Zuschauer sicher reisen konnten. Mitmachen durften nur freie Männer, die Griechisch sprachen. Wer siegte, bekam einen Kranz aus Olivenzweigen. Der Sieg brachte dem Sportler und seiner Polis großen Ruhm.
 

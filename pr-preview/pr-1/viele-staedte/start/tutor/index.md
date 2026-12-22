@@ -51,6 +51,8 @@ Die Griechen, um die es hier geht, lebten in der Antike. Die Antike beginnt mit 
 
 Wann lebten die alten Griechen, verglichen mit den anderen Epochen? Das zeigt der Zeitstrahl.
 
+Auf dem Zeitstrahl läuft die Zeit von links (früher) nach rechts (heute). Jedes Feld mit eigener Farbe und eigenem Muster ist eine Epoche. Der dicke Strich darunter zeigt, wann die Griechen lebten, um die es hier geht. Weiter unten stehen Jahreszahlen. Du musst nichts anklicken, nur schauen.
+
 Interaktiv: Zeitstrahl mit vier Epochen: Urgeschichte, Antike, Mittelalter, Neuzeit. Hervorgehoben ist Griechenland von etwa 800 v. Chr. bis 30 v. Chr. in der Antike. Zum Vergleich: Beginn der Hochkultur in Ägypten um 3000 v. Chr.
 
 Kurztest: Welche Epoche beginnt nach der Antike?

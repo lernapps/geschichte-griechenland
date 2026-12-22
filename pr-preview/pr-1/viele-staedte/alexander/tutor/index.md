@@ -47,7 +47,9 @@ Wie Alexander ein Weltreich eroberte und wie sich die griechische Kultur ausbrei
 
 Auf dieser Seite lernst du: Wie kam die griechische Kultur bis nach Ägypten und Indien? Dafür lernst du einen König kennen, der ein riesiges Reich eroberte. Du weißt schon, dass jede Polis sich selbst regierte.
 
-Wer herrschte wann über welches Land? Das zeigt die Karte mit drei Ständen. Schalte sie durch und achte auf die dicken Ränder.
+Wer herrschte wann über welches Land? Das zeigt die Karte. Schalte die drei Stände durch und achte auf die dicken Ränder.
+
+Neu sind Punkte: Ab dem Stand 323 v. Chr. zeigen sie Orte. Auf kleinen Bildschirmen tragen sie Nummern, die Namen stehen unter der Karte.
 
 Interaktiv: Karte von Griechenland bis Indien in drei Ständen: 336 v. Chr. Makedonien, 323 v. Chr. das Reich Alexanders von Griechenland über Ägypten und Persien bis zum Indus, um 270 v. Chr. die drei Reiche der Antigoniden, Ptolemäer und Seleukiden.
 
@@ -79,7 +81,7 @@ Interaktiv: Karte von Griechenland bis Indien in drei Ständen: 336 v. Chr. Make
 
 ### Urteil zum Kapitel
 
-**Leitfrage: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?** Gib jetzt eine begründete Antwort.
+**Leitfrage: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?** Gib jetzt eine begründete Antwort. Sie nennt Belege für das Gemeinsame und sagt auch, was getrennt blieb.
 
 - Aufgabe `urteil-belege` (unten)
 

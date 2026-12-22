@@ -51,6 +51,8 @@ The Greeks in this chapter lived in ancient times. Ancient times begin with the 
 
 When did the ancient Greeks live, compared with the other periods? The timeline shows this.
 
+On the timeline, time runs from left (earlier) to right (today). Each field with its own colour and pattern is a period. The thick line below shows when the Greeks of this chapter lived. Further down you find years. You do not have to click anything, just look.
+
 Interactive: Timeline with four periods: prehistory, ancient times, the Middle Ages, modern times. Greece is highlighted from about 800 BC to 30 BC within ancient times. For comparison: start of civilisation in Egypt about 3000 BC.
 
 Short test: Which period begins after ancient times?

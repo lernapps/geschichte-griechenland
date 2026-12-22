@@ -47,7 +47,11 @@ Warum Griechen Kolonien rund um das Mittelmeer gründeten.
 
 Auf dieser Seite lernst du: Warum fuhren Griechen übers Meer und gründeten neue Städte? Du weißt schon, dass die Griechen in vielen Poleis zwischen Bergen und Meer lebten.
 
-Wo lebten die Griechen zuerst, und wo kamen sie später dazu? Das zeigt die Karte mit zwei Ständen. Um 750 v. Chr. lebten sie in Griechenland und in Ionien an der Küste gegenüber. Schalte um und achte auf die dicken Ränder: Sie zeigen, was neu dazukam.
+Wo lebten die Griechen zuerst, und wo kamen sie später dazu? Das zeigt die Karte.
+
+Diese Karte zeigt zwei Zeiten, sie heißen Stände. Über der Karte steht für jeden Stand ein Knopf mit der Jahreszahl. Tippe oder klicke darauf, dann wechselt die Karte. Mit der Tastatur geht das mit den Pfeiltasten. Ein dicker Rand zeigt, was seit dem Stand davor neu dazukam.
+
+Um 750 v. Chr. lebten die Griechen in Griechenland und in Ionien an der Küste gegenüber. Schalte um und suche die neuen Gebiete.
 
 Interaktiv: Karte des Mittelmeers. Um 750 v. Chr. leben Griechen in Griechenland und in Ionien. Um 550 v. Chr. kommen Süditalien und Sizilien, Massalia in Südfrankreich, Kyrene in Libyen und die Küste des Schwarzen Meeres dazu.
 

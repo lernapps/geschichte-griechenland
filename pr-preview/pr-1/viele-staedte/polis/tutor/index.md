@@ -51,7 +51,9 @@ Auf dieser Seite lernst du: Warum gab es in Griechenland so viele kleine Stadtst
 
 Welche Städte regierten sich um 700 v. Chr. selbst? Das zeigt die Karte.
 
-Interaktiv: Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos (Argolis) und Elis mit Olympia sind eigene Gebiete, getrennt durch Berge und Meer.
+Auf der Karte ist das Meer blau, das Land ist hell. Jede Fläche mit Farbe und Muster ist ein Gebiet. Die Namen stehen in der Karte und in der Liste darunter. Auf kleinen Bildschirmen stehen in der Karte nur Buchstaben, die Liste erklärt sie. Du musst nichts anklicken, nur schauen.
+
+Interaktiv: Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien) und Argos (Argolis) sind eigene Gebiete, getrennt durch Berge und Meer.
 
 Die Karte zeigt: Griechenland besteht aus Halbinseln, Bergen und vielen Inseln. Hohe Berge trennten die Täler voneinander. Wer von einem Tal ins nächste wollte, musste lange zu Fuß gehen oder mit dem Schiff fahren. Eine große Straße durch das ganze Land gab es nicht.
 
@@ -91,7 +93,7 @@ Eine Polis war **mehr als die Stadt**: Auch die Felder und Dörfer ringsum gehö
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein mächtiger König hatte das Land in viele Städte zur Verwaltung aufgeteilt. – Es gab keinen König über ganz Griechenland.
-  - ✗ Die Griechen waren zerstritten und wollten keinen gemeinsamen Glauben haben. – Sie hatten gemeinsame Götter. Der Grund liegt in der Landschaft.
+  - ✗ Die Griechen waren zerstritten und wollten nicht zusammenleben. – Nicht Streit, sondern die Landschaft trennte die Gemeinschaften.
   - ✓ Gebirge und Meer trennten die Täler, deshalb regelte jede Gemeinschaft ihre Dinge selbst. – Genau: Die Wege waren lang, deshalb blieb jede Gemeinschaft für sich.
   - ✗ Fremde Eroberer hatten das Land nach und nach in Stadtgebiete geteilt. – Die Poleis wuchsen von innen, nicht durch Eroberer.
 - Lösung: Gebirge und Meer trennten die Täler, deshalb regelte jede Gemeinschaft ihre Dinge selbst.

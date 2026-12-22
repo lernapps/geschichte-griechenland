@@ -47,7 +47,7 @@ Warum die Perserkriege Athen zur führenden Seemacht machten und die Demokratie 
 
 Auf dieser Seite lernst du: Wie hängen die Perserkriege und die Demokratie zusammen? Du weißt schon: In Athen entschieden die Bürger selbst.
 
-Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Sie hat drei Stände. Achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen Griechenland und der heutigen Türkei.
+Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Schalte die drei Stände durch und achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen Griechenland und der heutigen Türkei.
 
 Interaktiv: Karte des Perserreichs und Griechenlands in drei Ständen: um 500 v. Chr. das große Perserreich, 490 bis 479 v. Chr. die Orte der Schlachten in Griechenland, um 450 v. Chr. der Attische Seebund in der Ägäis.
 
