@@ -1,0 +1,461 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Kolonien: Griechen am ganzen Mittelmeer"
+  en: "Colonies: Greeks around the whole Mediterranean"
+description:
+  de: Warum Griechen Kolonien rund um das Mittelmeer gründeten.
+  en: Why Greeks founded colonies around the Mediterranean.
+competencies:
+  - griechische-kolonisation
+scope:
+  de: >-
+    Griechen gründeten Kolonien weit weg von zu Hause. Gründe waren zu wenig Land, Handel mit Metallen und Getreide und Streit in der Heimatstadt. Die Stadt, aus der die Siedler kamen, heißt Mutterstadt. Eine Kolonie war meist eine eigene Polis, blieb aber mit der Mutterstadt verbunden. Um 750 v. Chr. lebten Griechen in Griechenland und Ionien, um 550 v. Chr. auch in Süditalien und Sizilien, in Massalia, in Kyrene und am Schwarzen Meer. Platon vergleicht die Griechen rund ums Meer mit Ameisen oder Fröschen um einen Teich: viele getrennte Gruppen, nicht ein Staat.
+  en: >-
+    Greeks founded colonies far from home. The reasons were too little land, trade in metals and grain, and conflict in the home city. The city the settlers came from is called the mother city. A colony was usually a polis of its own but stayed linked to its mother city. About 750 BC Greeks lived in Greece and Ionia, about 550 BC also in southern Italy and Sicily, in Massalia, in Cyrene and on the Black Sea. Plato compares the Greeks around the sea with ants or frogs round a pond: many separate groups, not one state.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Einstieg
+      en: Start
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Warum fuhren Griechen übers Meer und gründeten neue Städte? Du weißt schon, dass die
+            Griechen in vielen Poleis zwischen Bergen und Meer lebten."
+          en:
+            "On this page you learn: Why did Greeks sail across the sea and found new cities? You already know that the Greeks
+            lived in many poleis between mountains and sea."
+      - type: text
+        text:
+          de: >-
+            Wo lebten die Griechen zuerst, und wo kamen sie später dazu? Das zeigt die Karte.
+
+
+            Diese Karte zeigt zwei Zeiten, sie heißen Stände. Über der Karte steht für jeden Stand ein Knopf mit der Jahreszahl. Tippe oder klicke darauf, dann wechselt die Karte. Mit der Tastatur geht das mit den Pfeiltasten. Ein dicker Rand zeigt, was seit dem Stand davor neu dazukam.
+
+
+            Um 750 v. Chr. lebten die Griechen in Griechenland und in Ionien an der Küste gegenüber. Schalte um und suche die neuen Gebiete.
+          en: >-
+            Where did the Greeks live first, and where did they settle later? The map shows this.
+
+
+            This map shows two points in time, called stages. Above the map there is one button with the year for each stage. Tap or click it and the map changes. With a keyboard you use the arrow keys. A thick border shows what is new since the stage before.
+
+
+            About 750 BC the Greeks lived in Greece and in Ionia on the coast opposite. Switch the stage and find the new areas.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelmeer-gebiete
+          orte:
+            data: mittelmeer-orte
+          start: kolonien-700
+          staende:
+            - id: kolonien-700
+              name:
+                de: Um 750 v. Chr.
+                en: About 750 BC
+              gebiete:
+                - mutterland
+                - ionien
+              satz:
+                de: "Um 750 v. Chr.: Die griechische Welt liegt rund um die Ägäis."
+                en: "About 750 BC: the Greek world lies around the Aegean Sea."
+              ausschnitt:
+                west: -6
+                ost: 45
+                sued: 28
+                nord: 49
+            - id: kolonien-550
+              name:
+                de: Um 550 v. Chr.
+                en: About 550 BC
+              gebiete:
+                - mutterland
+                - ionien
+                - grossgriechenland
+                - massalia
+                - kyrene
+                - schwarzmeer
+              satz:
+                de: "Um 550 v. Chr.: dazu Süditalien und Sizilien, Massalia, Kyrene und die Küste des Schwarzen Meeres."
+                en: "About 550 BC: now also southern Italy and Sicily, Massalia, Cyrene and the coast of the Black Sea."
+              ausschnitt:
+                west: -6
+                ost: 45
+                sued: 28
+                nord: 49
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: Die Buchstaben stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte des Mittelmeerraums.
+              en: Map of the Mediterranean world.
+            hinweis:
+              de: Mit den Pfeiltasten wechselst du den Stand.
+              en: Use the arrow keys to change the stage.
+        nojs:
+          de:
+            Karte des Mittelmeers. Um 750 v. Chr. leben Griechen in Griechenland und in Ionien. Um 550 v. Chr. kommen Süditalien
+            und Sizilien, Massalia in Südfrankreich, Kyrene in Libyen und die Küste des Schwarzen Meeres dazu.
+          en:
+            Map of the Mediterranean. About 750 BC Greeks live in Greece and in Ionia. About 550 BC southern Italy and Sicily,
+            Massalia in southern France, Cyrene in Libya and the coast of the Black Sea are added.
+  - type: section
+    id: lernen
+    title:
+      de: Warum Kolonien?
+      en: Why colonies?
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Die Griechen gründeten viele neue Städte weit weg von zu Hause. Eine solche Stadt heißt **Kolonie**. Die
+            Stadt, aus der die Siedler kamen, heißt **Mutterstadt**.
+
+
+            Eine Kolonie war meist eine eigene Polis. Sie gehörte der Mutterstadt also nicht. Trotzdem blieben beide
+            verbunden.
+
+
+            Warum verließen Menschen ihre Heimat? Es gab drei große Gründe:
+
+
+            - **Zu wenig Land:** In den engen Tälern lebten immer mehr Menschen, aber die Felder reichten nicht für
+            alle. Deshalb suchten manche anderswo Land.
+
+            - **Handel:** Händler wollten Metalle und Getreide holen. Dafür brauchten sie gute Häfen.
+
+            - **Streit:** Wer zu Hause einen Streit verlor, ging manchmal fort und fing anderswo neu an.
+          en: >-
+            The Greeks founded many new cities far from home. Such a city is called a **colony**. The city that the
+            settlers came from is called the **mother city**.
+
+
+            A colony was usually a polis of its own. So it did not belong to its mother city. Still, the two stayed
+            linked.
+
+
+            Why did people leave their homes? There were three main reasons:
+
+
+            - **Too little land:** More and more people lived in the narrow valleys, but there were not enough fields
+            for everyone. So some looked for land elsewhere.
+
+            - **Trade:** Traders wanted to get metals and grain. For this they needed good harbours.
+
+            - **Conflict:** People who lost a quarrel at home sometimes left and started anew somewhere else.
+      - type: definition
+        term:
+          de: Kolonie
+          en: Colony
+        explanation:
+          de: Eine Kolonie ist eine neue Stadt, die Siedler weit weg von ihrer Heimat gründen.
+          en: A colony is a new city that settlers found far from their home.
+      - type: definition
+        term:
+          de: Mutterstadt
+          en: Mother city
+        explanation:
+          de: Die Mutterstadt ist die Stadt, aus der die Siedler einer Kolonie kommen.
+          en: The mother city is the city that the settlers of a colony come from.
+      - type: note
+        title:
+          de: Damals und heute
+          en: Then and now
+        blocks:
+          - type: text
+            text:
+              de:
+                "Auch heute verlassen Menschen ihre Heimat, weil Arbeit oder Land fehlen oder weil sie Streit haben. Ein
+                Unterschied: Die griechischen Siedler zogen nicht in fremde Städte, um dort zu arbeiten: Sie gründeten
+                eigene."
+              en:
+                "People still leave their homes today because work or land is missing or because of conflict. One difference: the
+                Greek settlers did not move to foreign cities to work there: they founded their own."
+      - type: text
+        text:
+          de:
+            "Die Griechen lebten nun weit verstreut an vielen Küsten. Trotzdem nennt der Philosoph Platon ihr Gebiet nur einen
+            kleinen Teil des Meeres, denn die Erde war für ihn noch viel größer. Er beschreibt das mit einem Bild. Er
+            nennt dabei zwei Enden: den Phasis, einen Fluss am Schwarzen Meer, und die Säulen des Herakles, die Meerenge
+            von Gibraltar."
+          en:
+            "The Greeks now lived widely scattered on many coasts. Still, the philosopher Plato calls their land only a small
+            part of the sea, because for him the earth was much bigger. He describes this with a picture. He names two
+            ends: the Phasis, a river on the Black Sea, and the Pillars of Heracles, the Strait of Gibraltar."
+      - type: quote
+        text:
+          de:
+            Wir Griechen, die wir vom Phasis bis zu den Säulen des Herakles wohnen, wohnen nur an einem kleinen Teil des Meeres,
+            wie Ameisen oder Frösche um einen Teich.
+          en:
+            We Greeks, who live from the Phasis to the Pillars of Heracles, live on only a small part of the sea, like ants or
+            frogs round a pond.
+        origin:
+          author:
+            de: Platon
+            en: Plato
+          work:
+            de: Phaidon (109 a–b), freie Übersetzung
+            en: Phaedo (109a–b), free translation
+          year:
+            de: um 360 v. Chr
+            en: about 360 BC
+        source:
+          de: Platon, Phaidon 109 a–b, eigene freie Übersetzung
+          en: Plato, Phaedo 109a–b, own free translation
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+      - type: text
+        text:
+          de: Wer schrieb diesen Satz, wann und wozu? Das beantwortet das Quellenkärtchen.
+          en: Who wrote this sentence, when and why? The source card answers this.
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Platon
+          en: Source card for Plato
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einem Gespräch, das Platon aufschrieb. Er ist ein Bild, kein Bericht über Siedlungen.
+              en: A sentence from a conversation that Plato wrote down. It is a picture, not a report on settlements.
+          - - de: Wer?
+              en: Who?
+            - de: Platon, ein Philosoph aus Athen. Er lässt den Philosophen Sokrates sprechen.
+              en: Plato, a philosopher from Athens. He lets the philosopher Socrates speak.
+          - - de: Wann?
+              en: When?
+            - de: um 360 v. Chr.
+              en: about 360 BC
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Leserinnen und Leser, die Platon kannten
+              en: For readers who knew Plato
+          - - de: Warum?
+              en: Why?
+            - de: Er will zeigen, dass die Erde viel größer ist als das Gebiet der Griechen
+              en: He wants to show that the earth is much bigger than the land of the Greeks
+          - - de: Überrest oder Tradition?
+              en: Remains or tradition?
+            - de: "Tradition: ein Text, den Menschen später immer wieder abgeschrieben haben"
+              en: "Tradition: a text that people copied again and again later"
+        rowHeaders: true
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: gruende
+        type: multiple-choice
+        text:
+          de:
+            Ein Mann aus einer überfüllten Polis überlegt, in eine Kolonie zu ziehen. Welche Gründe passen? Wähle alles, was
+            stimmt.
+          en: A man from a crowded polis thinks of moving to a colony. Which reasons fit? Choose everything that is true.
+        options:
+          - text:
+              de: Das Land reicht nicht mehr für alle Familien.
+              en: The land is no longer enough for all families.
+            correct: true
+            info:
+              de: Das war ein Hauptgrund.
+              en: This was a main reason.
+          - text:
+              de: Die Mutterstadt will fremdes Land erobern und beherrschen.
+              en: The mother city wants to conquer and rule foreign land.
+            correct: false
+            info:
+              de: Kolonien waren meist eigene Poleis, nicht Eroberungen der Mutterstadt.
+              en: Colonies were mostly poleis of their own, not conquests of the mother city.
+          - text:
+              de: Händler suchen neue Häfen für Metalle und Getreide.
+              en: Traders look for new harbours for metals and grain.
+            correct: true
+            info:
+              de: Handel war ein Hauptgrund.
+              en: Trade was a main reason.
+          - text:
+              de: Seine Gruppe hat einen Streit verloren und muss gehen.
+              en: His group has lost a quarrel and has to leave.
+            correct: true
+            info:
+              de: Wer verloren hatte, fing manchmal anderswo neu an.
+              en: Those who had lost sometimes started anew elsewhere.
+          - text:
+              de: Ein Gesetz aller Griechen verlangt, dass jeder fortzieht.
+              en: A law of all Greeks demands that everyone leaves.
+            correct: false
+            info:
+              de: Es gab kein Gesetz für alle Griechen.
+              en: There was no law for all Greeks.
+        explanation:
+          de: Zu wenig Land, Handel und Streit trieben Menschen übers Meer. Die Mutterstadt wollte dabei meist nichts erobern.
+          en:
+            Too little land, trade and conflict drove people across the sea. The mother city mostly did not want to conquer
+            anything.
+      - id: kolonien-zuordnen
+        type: matching
+        text:
+          de:
+            "Ordne zu: Wo lagen diese griechischen Kolonien? Die Karte zeigt das Mittelmeer mit fünf Gebieten, die mit A bis E
+            markiert sind."
+          en: "Match: where were these Greek colonies? The map shows the Mediterranean with five areas marked A to E."
+        material:
+          - type: labelled-figure
+            image: images/karte-kolonien.svg
+            alt:
+              de:
+                "Karte des Mittelmeers. Griechenland ist gelb (A). Blau markiert sind vier Kolonie-Gebiete: Süditalien und Sizilien
+                (B), Südfrankreich (C), die Küste Libyens (D) und das Schwarze Meer (E)."
+              en:
+                "Map of the Mediterranean. Greece is yellow (A). Four colony areas are marked blue: southern Italy and Sicily (B),
+                southern France (C), the coast of Libya (D) and the Black Sea (E)."
+            legend: false
+            labels:
+              - marker: A
+                x: 55
+                y: 46
+                text:
+                  de: Griechenland
+                  en: Greece
+              - marker: B
+                x: 41
+                y: 52
+                text:
+                  de: Süditalien und Sizilien
+                  en: Southern Italy and Sicily
+              - marker: C
+                x: 22
+                y: 24
+                text:
+                  de: Südfrankreich (Massalia)
+                  en: Southern France (Massalia)
+              - marker: D
+                x: 54
+                y: 79
+                text:
+                  de: Kyrene (Libyen)
+                  en: Cyrene (Libya)
+              - marker: E
+                x: 78
+                y: 31
+                text:
+                  de: Schwarzes Meer
+                  en: Black Sea
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC-BY-4.0
+            author: Oliver Jägle
+        pairsFrom: material
+        explanation:
+          de:
+            A ist Griechenland im Südosten Europas. B liegt in Süditalien und Sizilien, C in Südfrankreich, D in Libyen und E am
+            Schwarzen Meer.
+          en:
+            A is Greece in south-east Europe. B is in southern Italy and Sicily, C in southern France, D in Libya and E on the
+            Black Sea.
+      - id: kolonie-gehoert
+        type: single-choice
+        text:
+          de: "Kinder sagen: Eine Kolonie gehörte der Mutterstadt so, wie ein Dorf zu einer Stadt gehört. Was stimmt wirklich?"
+          en: "Children say: a colony belonged to its mother city the way a village belongs to a town. What is really true?"
+        options:
+          - text:
+              de: Die Kolonie war meist eine eigene Polis, die mit der Mutterstadt verbunden blieb.
+              en: The colony was usually a polis of its own that stayed linked to its mother city.
+            correct: true
+            info:
+              de: Zum Beispiel durch gemeinsame Feste und Götter.
+              en: For example through shared festivals and gods.
+          - text:
+              de: Die Kolonie musste der Mutterstadt Steuern zahlen und ihre Gesetze befolgen.
+              en: The colony had to pay taxes to the mother city and obey its laws.
+            correct: false
+            info:
+              de: Meist gab es eigene Gesetze in der Kolonie.
+              en: Usually the colony had laws of its own.
+          - text:
+              de: Die Kolonie war nur ein Handelslager, in dem keine Familien wohnten.
+              en: The colony was only a trading post where no families lived.
+            correct: false
+            info:
+              de: Siedler zogen mit Familien und gründeten Städte.
+              en: Settlers moved with their families and founded cities.
+          - text:
+              de: Die Kolonie wurde von einem Statthalter der Mutterstadt regiert.
+              en: The colony was ruled by a governor from the mother city.
+            correct: false
+            info:
+              de: Meist regierte sich die Kolonie selbst.
+              en: Usually the colony governed itself.
+        explanation:
+          de: Die Kolonie war meist eine eigene Polis mit Bindungen zur Mutterstadt.
+          en: The colony was usually a polis of its own with links to its mother city.
+      - id: platon
+        type: single-choice
+        text:
+          de:
+            Bei Platon sagt Sokrates, die Griechen wohnten „wie Ameisen oder Frösche um einen Teich“. Was sagt dieses Bild
+            darüber, ob die Griechen ein einziges Land waren?
+          en:
+            In Plato, Socrates says that the Greeks lived "like ants or frogs round a pond". What does this picture tell us
+            about whether the Greeks were one single country?
+        options:
+          - text:
+              de: Sie hatten sich schon zu einem großen Staat rund um das Meer zusammengeschlossen.
+              en: They had already joined together in one big state around the sea.
+            correct: false
+            info:
+              de: Das Bild nennt viele Tiere an einem Teich, nicht einen Staat.
+              en: The picture names many animals at a pond, not one state.
+          - text:
+              de: Sie beherrschten das ganze Meer und alle Länder an seinen Küsten.
+              en: They ruled the whole sea and all the countries on its coasts.
+            correct: false
+            info:
+              de: Der Satz sagt, sie nehmen nur einen kleinen Teil ein.
+              en: The sentence says they take up only a small part.
+          - text:
+              de: Sie lebten arm und bedeutungslos, weshalb andere sie verachteten.
+              en: They lived poor and unimportant, which is why others despised them.
+            correct: false
+            info:
+              de: Darüber sagt der Satz nichts.
+              en: The sentence says nothing about that.
+          - text:
+              de: Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein.
+              en: They lived in many small groups by the same sea without being one country.
+            correct: true
+            info:
+              de: Das Meer verband, aber es gab viele getrennte Städte.
+              en: The sea linked them, but there were many separate cities.
+        explanation:
+          de:
+            Das Bild zeigt viele kleine Gruppen am selben Wasser, nicht einen Staat. Es ist ein Vergleich, kein Bericht über
+            Siedlungen.
+          en: The picture shows many small groups by the same water, not one state. It is a comparison, not a report on
+            settlements.

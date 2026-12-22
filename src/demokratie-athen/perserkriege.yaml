@@ -1,0 +1,448 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Perserkriege
+  en: The Persian Wars
+description:
+  de: Warum die Perserkriege Athen zur führenden Seemacht machten und die Demokratie stärkten.
+  en: Why the Persian Wars made Athens the leading sea power and strengthened democracy.
+competencies:
+  - perserkriege
+scope:
+  de: >-
+    Die griechischen Städte in Ionien lehnten sich gegen die persische Herrschaft auf, und Athen half ihnen. Der Großkönig wollte Athen dafür bestrafen. 490 v. Chr. siegten die Athener bei Marathon. Zehn Jahre später griff Xerxes an; bei den Thermopylen verloren die Griechen. Das Orakel in Delphi sprach von einer hölzernen Mauer, Themistokles deutete sie als Schiffe. 480 v. Chr. siegte die athenische Flotte bei Salamis, 479 v. Chr. die Griechen bei Plataiai. Aus Furcht vor den Persern gründete Athen den Attischen Seebund; wer austreten wollte, wie Naxos, wurde mit Gewalt gehalten. Athen wurde die führende Seemacht. Tausende ärmere Bürger ruderten die Schiffe und hatten Athen mit gerettet. Deshalb forderten sie Mitsprache, und das einfache Volk bekam mehr Gewicht. Um 450 v. Chr. gab es Geld für Ämter, damit auch Ärmere mitmachen konnten.
+  en: >-
+    The Greek cities in Ionia rebelled against Persian rule, and Athens helped them. The Great King wanted to punish Athens for this. In 490 BC the Athenians won at Marathon. Ten years later Xerxes attacked; at Thermopylae the Greeks lost. The oracle at Delphi spoke of a wooden wall, and Themistocles took it to mean ships. In 480 BC the Athenian fleet won at Salamis, in 479 BC the Greeks won at Plataea. For fear of the Persians Athens founded the Delian League; members that wanted to leave, such as Naxos, were kept in by force. Athens became the leading sea power. Thousands of poorer citizens rowed the ships and had helped to save Athens. So they demanded a say, and the ordinary people gained more weight. About 450 BC there was pay for offices so that poorer citizens could take part too.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Einstieg
+      en: Start
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Wie hängen die Perserkriege und die Demokratie zusammen? Du weißt schon: In Athen
+            entschieden die Bürger selbst.
+
+
+            Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Schalte die
+            drei Stände durch und achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen
+            Griechenland und der heutigen Türkei."
+          en:
+            "On this page you learn: How are the Persian Wars and democracy linked? You already know: in Athens the citizens
+            made the decisions themselves.
+
+
+            The map answers this question: who ruled which area before, during and after the wars? Switch through the
+            three stages and look at who rules the Aegean in the end. That is the name of the sea between Greece and
+            what is now Turkey."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelmeer-gebiete
+          orte:
+            data: mittelmeer-orte
+          start: p500
+          staende:
+            - id: p500
+              name:
+                de: Um 500 v. Chr.
+                en: About 500 BC
+              gebiete:
+                - perserreich
+                - mutterland
+                - ionien
+              orte:
+                - athen
+              satz:
+                de: "Um 500 v. Chr.: Das Perserreich ist riesig. Griechenland ist frei, aber Ionien gehört zu Persien."
+                en: "About 500 BC: the Persian empire is huge. Greece is free, but Ionia belongs to Persia."
+              ausschnitt:
+                west: 16
+                ost: 52
+                sued: 28
+                nord: 43
+            - id: p480
+              name:
+                de: 490 bis 479 v. Chr.
+                en: 490 to 479 BC
+              gebiete:
+                - perserreich
+                - mutterland
+              orte:
+                - athen
+                - marathon
+                - thermopylen
+                - salamis
+                - plataiai
+              satz:
+                de:
+                  "490 bis 479 v. Chr.: Die Perser greifen Griechenland an. Gekämpft wird bei Marathon, Thermopylen, Salamis und
+                  Plataiai."
+                en: "490 to 479 BC: the Persians attack Greece. There is fighting at Marathon, Thermopylae, Salamis and Plataea."
+              ausschnitt:
+                west: 18.5
+                ost: 29.5
+                sued: 35.0
+                nord: 41.2
+            - id: p450
+              name:
+                de: Um 450 v. Chr.
+                en: About 450 BC
+              gebiete:
+                - perserreich
+                - seebund
+                - mutterland-sparta
+              orte:
+                - athen
+              satz:
+                de:
+                  "Um 450 v. Chr.: Athen führt den Attischen Seebund, ein Bündnis von Städten am Meer. Sparta führt ein eigenes
+                  Bündnis auf dem Peloponnes, der Halbinsel im Süden."
+                en:
+                  "About 450 BC: Athens leads the Delian League, an alliance of cities by the sea. Sparta leads its own alliance in
+                  the Peloponnese, the peninsula in the south."
+              ausschnitt:
+                west: 20.5
+                ost: 28
+                sued: 35.5
+                nord: 40.5
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: Die Kürzel und Nummern stehen in der Karte, die Namen in der Liste.
+              en: The letters and numbers are in the map, the names in the list.
+            karte:
+              de: Karte des Mittelmeerraums.
+              en: Map of the Mediterranean world.
+            hinweis:
+              de: Mit den Pfeiltasten wechselst du den Stand.
+              en: Use the arrow keys to change the stage.
+        nojs:
+          de:
+            "Karte des Perserreichs und Griechenlands in drei Ständen: um 500 v. Chr. das große Perserreich, 490 bis 479 v. Chr.
+            die Orte der Schlachten in Griechenland, um 450 v. Chr. der Attische Seebund in der Ägäis."
+          en:
+            "Map of the Persian empire and Greece in three stages: about 500 BC the huge Persian empire, 490 to 479 BC the
+            places of the battles in Greece, about 450 BC the Delian League in the Aegean."
+  - type: section
+    id: lernen
+    title:
+      de: Vom Krieg zur Seemacht
+      en: From war to sea power
+    blocks:
+      - type: text
+        text:
+          de: >-
+            **Aufstand in Ionien.** Das **Perserreich** war das größte Reich der Welt. In Ionien, an der Küste der
+            heutigen Türkei, lagen griechische Städte. Sie wollten nicht länger unter persischer Herrschaft leben.
+            Deshalb lehnten sie sich auf. Die Athener halfen ihnen, denn die Ionier waren auch Griechen.
+
+
+            **Die Perser schlagen zurück.** Dafür wollte der Großkönig, so hieß der Herrscher der Perser, Athen
+            bestrafen. Sein Heer zog gegen Griechenland. Doch bei **Marathon** siegten 490 v. Chr. die Athener.
+
+
+            **Der zweite Angriff.** Zehn Jahre später kam der Großkönig Xerxes mit einem riesigen Heer. Er wollte die
+            Niederlage rächen und Griechenland unterwerfen. Die Griechen wollten frei bleiben. Bei den Thermopylen
+            hielten sie kurz stand und verloren.
+          en: >-
+            **Revolt in Ionia.** The **Persian empire** was the biggest empire in the world. In Ionia, on the coast of
+            what is now Turkey, there were Greek cities. They no longer wanted to live under Persian rule. That is why
+            they rebelled. The Athenians helped them, because the Ionians were Greeks too.
+
+
+            **The Persians strike back.** The Great King, as the Persian ruler was called, wanted to punish Athens for
+            this. His army marched against Greece. But at **Marathon** the Athenians won in 490 BC.
+
+
+            **The second attack.** Ten years later the Great King Xerxes came with a huge army. He wanted to avenge the
+            defeat and conquer Greece. The Greeks wanted to stay free. At Thermopylae they held out briefly and lost.
+      - type: text
+        text:
+          de: >-
+            **Vor der Schlacht: Rat aus Delphi.** Vor der Schlacht bei Salamis hatten die Athener Angst vor den Persern.
+            Deshalb fragten sie das Orakel in Delphi um Rat. Die Antwort nannte eine „hölzerne Mauer“. Themistokles, ein
+            Politiker aus Athen, sagte: Damit sind unsere Schiffe gemeint.
+
+
+            Das Quellenkärtchen unter dem Spruch beantwortet: Wer hat ihn überliefert, wann und wozu?
+          en: >-
+            **Before the battle: advice from Delphi.** Before the battle of Salamis the Athenians were afraid of the
+            Persians. That is why they asked the oracle at Delphi for advice. The answer spoke of a "wooden wall".
+            Themistocles, a politician from Athens, said: this means our ships.
+
+
+            The source card below the saying answers: who passed it on, when and why?
+      - type: quote
+        text:
+          de: Allein die hölzerne Mauer wird unzerstört bleiben und dir und deinen Kindern helfen.
+          en: Only the wooden wall will stay unharmed and help you and your children.
+        origin:
+          author:
+            de: Herodot, Orakelspruch von Delphi
+            en: Herodotus, oracle of Delphi
+          work:
+            de: Historien 7,141, freie Übersetzung
+            en: Histories 7.141, free translation
+          year:
+            de: um 430 v. Chr
+            en: about 430 BC
+        source:
+          de: Herodot 7,141, eigene freie Übersetzung
+          en: Herodotus 7.141, own free translation
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Orakelspruch
+          en: Source card for the oracle
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Orakelspruch für die Athener
+              en: An oracle for the Athenians
+          - - de: Wer?
+              en: Who?
+            - de: Herodot gibt ihn wieder
+              en: Herodotus reports it
+          - - de: Wann?
+              en: When?
+            - de: Spruch 480 v. Chr., aufgeschrieben um 430 v. Chr.
+              en: Oracle in 480 BC, written down about 430 BC
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Athener und griechische Leser
+              en: For Athenians and Greek readers
+          - - de: Warum?
+              en: Why?
+            - de:
+                Herodot will erzählen, warum die Athener auf die Flotte setzten. Themistokles deutete die „Mauer“ als Schiffe.
+                Andere meinten, es sei eine Mauer aus Holz auf der Akropolis.
+              en:
+                Herodotus wants to tell why the Athenians put their trust in the fleet. Themistocles read the "wall" as ships.
+                Others thought it was a wooden wall on the acropolis.
+          - - de: Überrest oder Tradition?
+              en: Remains or tradition?
+            - de: "Tradition: abgeschriebene Handschriften"
+              en: "Tradition: copied manuscripts"
+        rowHeaders: true
+      - type: text
+        text:
+          de:
+            "**Sieg auf dem Meer.** Deshalb setzten die Athener auf ihre Schiffe. Bei **Salamis** besiegte die athenische Flotte
+            480 v. Chr. die Perser. Ein Jahr später siegten die Griechen auch an Land, bei Plataiai."
+          en:
+            "**Victory at sea.** So the Athenians put their trust in their ships. At **Salamis** the Athenian fleet defeated the
+            Persians in 480 BC. A year later the Greeks also won on land, at Plataea."
+      - type: definition
+        term:
+          de: Perserkriege
+          en: Persian Wars
+        explanation:
+          de: Die Perserkriege sind die Kriege zwischen dem Perserreich und den Griechen von 490 bis 479 v. Chr.
+          en: The Persian Wars are the wars between the Persian empire and the Greeks from 490 to 479 BC.
+      - type: definition
+        term:
+          de: Seemacht
+          en: Sea power
+        explanation:
+          de: Eine Seemacht ist ein Staat, der mit seiner Flotte das Meer und andere Länder beherrscht.
+          en: A sea power is a state that controls the sea and other countries with its fleet.
+      - type: text
+        text:
+          de:
+            "**Ein Bündnis gegen die Perser.** Die Griechen fürchteten, dass die Perser zurückkommen. Deshalb gründete Athen mit
+            vielen Poleis den **Attischen Seebund**. Die Mitglieder zahlten Geld und suchten dafür Schutz. Athen baute
+            mit dem Geld eine große Flotte.
+
+
+            **Athen zwingt die Partner.** Manche Poleis wollten später austreten, zum Beispiel Naxos. Athen wollte Geld
+            und Macht nicht verlieren. Deshalb hielt es sie mit Gewalt im Seebund.
+
+
+            **Athen wird Seemacht.** An Land hatte Sparta die Griechen zum Sieg geführt. Auf dem Meer aber war Athen am
+            stärksten. So wurde Athen die führende **Seemacht**.
+
+
+            **Die Ruderer fordern Mitsprache.** Auf den Schiffen ruderten Tausende ärmere Bürger. Ohne sie fuhr kein
+            Schiff, und sie hatten geholfen, Athen zu retten. Deshalb wollten sie auch mitbestimmen. So bekam das
+            einfache Volk mehr Gewicht. Antike Schriftsteller sagen: Das stärkte die Demokratie.
+
+
+            **Geld für Ämter.** Wer ein Amt übernahm, hatte weniger Zeit zum Arbeiten. Um 450 v. Chr. bekamen Bürger
+            deshalb sogar Geld dafür. Das half ärmeren Bürgern mitzumachen."
+          en:
+            "**An alliance against the Persians.** The Greeks feared that the Persians would return. That is why Athens founded
+            the **Delian League** with many poleis. The members paid money and wanted protection in return. With the
+            money Athens built a large fleet.
+
+
+            **Athens forces its partners.** Later some poleis wanted to leave, for example Naxos. Athens did not want to
+            lose money and power. That is why it kept them in the League by force.
+
+
+            **Athens becomes a sea power.** On land Sparta had led the Greeks to victory. But at sea Athens was the
+            strongest. So Athens became the leading **sea power**.
+
+
+            **The rowers demand a say.** Thousands of poorer citizens rowed on the ships. Without them no ship could
+            sail, and they had helped to save Athens. That is why they wanted a say too. So the ordinary people gained
+            more weight. Ancient writers tell us: this strengthened democracy.
+
+
+            **Pay for offices.** Whoever held an office had less time to work. So about 450 BC citizens even received
+            money for it. This helped poorer citizens to take part."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: perser-reihe
+        type: ordering
+        text:
+          de: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put these events in the right order, the earliest first.
+        items:
+          - de: Sieg der Athener bei Marathon
+            en: Athenian victory at Marathon
+          - de: Kampf bei den Thermopylen
+            en: Battle at Thermopylae
+          - de: Seeschlacht bei Salamis
+            en: Sea battle at Salamis
+          - de: Gründung des Attischen Seebundes
+            en: Founding of the Delian League
+        explanation:
+          de:
+            "Erst kam 490 v. Chr. Marathon. 480 folgten die Thermopylen und danach Salamis. Weil die Perser besiegt waren, aber
+            wiederkommen konnten, entstand 478 der Seebund."
+          en:
+            "First came Marathon in 490 BC. In 480 Thermopylae followed and then Salamis. The Persians were beaten but could
+            return, so the League was founded in 478."
+      - id: ruderer
+        type: single-choice
+        text:
+          de:
+            Nach dem Sieg bei Salamis fordern ärmere Bürger, die gerudert hatten, mehr Mitsprache in Athen. Warum konnten die
+            Ruderer das fordern?
+          en:
+            After the victory at Salamis, poorer citizens who had rowed demand more say in Athens. Why could the rowers demand
+            this?
+        options:
+          - text:
+              de: Reiche Bürger hatten nach dem Sieg freiwillig alle Ämter abgegeben.
+              en: Rich citizens had voluntarily given up all offices after the victory.
+            correct: false
+            info:
+              de: Davon berichten die Quellen nicht.
+              en: The sources do not report this.
+          - text:
+              de: Sparta hatte Athen nach dem Sieg zu einer Volksherrschaft gezwungen.
+              en: Sparta had forced Athens into popular rule after the victory.
+            correct: false
+            info:
+              de: Sparta war keine Demokratie.
+              en: Sparta was not a democracy.
+          - text:
+              de: Die Flotte hatte Athen gerettet, und ohne Ruderer fuhr kein Schiff.
+              en: The fleet had saved Athens, and without rowers no ship could sail.
+            correct: true
+            info:
+              de: Wer zum Sieg beitrug, forderte Rechte.
+              en: Those who helped win demanded rights.
+          - text:
+              de: Die Perser hatten den Ruderern Land und Ämter versprochen.
+              en: The Persians had promised the rowers land and offices.
+            correct: false
+            info:
+              de: Die Perser waren Gegner Athens.
+              en: The Persians were Athens' enemies.
+        explanation:
+          de: "Ohne Ruderer fuhr kein Schiff. Deshalb konnten sie Mitsprache verlangen."
+          en: "Without rowers no ship could sail. That is why they could demand a say."
+      - id: orte-ereignisse
+        type: matching
+        text:
+          de: "Ordne zu: Was geschah an diesem Ort?"
+          en: "Match: what happened at this place?"
+        pairs:
+          - left:
+              de: Marathon
+              en: Marathon
+            right:
+              de: Die Athener besiegen ein persisches Heer.
+              en: The Athenians defeat a Persian army.
+          - left:
+              de: Salamis
+              en: Salamis
+            right:
+              de: Die griechische Flotte besiegt die Perser auf dem Meer.
+              en: The Greek fleet defeats the Persians at sea.
+          - left:
+              de: Delphi
+              en: Delphi
+            right:
+              de: Das Orakel gibt den Spruch von der hölzernen Mauer.
+              en: The oracle gives the saying about the wooden wall.
+        distractors:
+          - de: Athen und Sparta gründen gemeinsam den Seebund.
+            en: Athens and Sparta found the Delian League together.
+        explanation:
+          de: Bei Marathon kämpfte Athen an Land, bei Salamis auf dem Meer. Aus Delphi kam der Rat.
+          en: At Marathon Athens fought on land, at Salamis at sea. The advice came from Delphi.
+      - id: folgen
+        type: single-choice
+        text:
+          de: Welche Aussage über die Folgen der Perserkriege kannst du mit dieser Seite begründen?
+          en: Which statement about the results of the Persian Wars can you justify with this page?
+        options:
+          - text:
+              de: Athen verlor seine Flotte und musste sie den Spartanern ausliefern.
+              en: Athens lost its fleet and had to hand it to the Spartans.
+            correct: false
+            info:
+              de: Athen baute eine große Flotte auf.
+              en: Athens built up a large fleet.
+          - text:
+              de: Die Poleis schlossen sich zu einem einzigen Staat zusammen.
+              en: The poleis joined together into a single state.
+            correct: false
+            info:
+              de: Sie blieben selbstständig, nur Athen führte einen Bund.
+              en: They stayed independent; only Athens led a league.
+          - text:
+              de: Das Perserreich zerfiel und die Perser wurden aus Asien vertrieben.
+              en: The Persian empire fell apart and the Persians were driven out of Asia.
+            correct: false
+            info:
+              de: Das Perserreich blieb bestehen.
+              en: The Persian empire remained.
+          - text:
+              de: Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund.
+              en: Athens became the leading sea power, and many poleis paid into the League.
+            correct: true
+            info:
+              de: Der Seebund machte Athen mächtig.
+              en: The League made Athens powerful.
+        explanation:
+          de: Athen war nach dem Sieg stark zur See. Deshalb konnte es den Seebund führen und wurde noch mächtiger.
+          en: After the victory Athens was strong at sea. So it could lead the League and grew even more powerful.

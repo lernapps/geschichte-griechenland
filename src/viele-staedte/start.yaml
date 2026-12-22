@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Das brauchst du hier: Epochen"
+  en: "What you need here: periods"
+description:
+  de: "Wiederholung: Wo liegt die Antike auf dem Zeitstrahl?"
+  en: "Recap: where do ancient times lie on the timeline?"
+recap:
+  - geschichte/epochen
+recapTitles:
+  geschichte/epochen:
+    de: Epochen der Geschichte
+    en: Periods of history
+scope:
+  de: >-
+    Wiederholung der Epochen. Die Reihenfolge ist Urgeschichte, Antike, Mittelalter, Neuzeit. Die alten Griechen lebten in der Antike. Die Antike beginnt mit den ersten Hochkulturen, zum Beispiel in Ägypten um 3000 v. Chr. Der Zeitstrahl hebt Griechenland von etwa 800 bis 30 v. Chr. hervor.
+  en: >-
+    Recap of the periods of history. The order is prehistory, ancient times, the Middle Ages, modern times. The ancient Greeks lived in ancient times. Ancient times begin with the first great civilisations, for example in Egypt about 3000 BC. The timeline highlights Greece from about 800 to 30 BC.
+blocks:
+  - type: text
+    text:
+      de: >-
+        **Leitfrage dieses Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
+
+
+        Kannst du das schon? Für dieses Kapitel solltest du die vier Epochen der Geschichte kennen: Urgeschichte,
+        Antike, Mittelalter und Neuzeit. Bring sie in die richtige Reihenfolge. Du solltest auch ungefähr wissen, wann
+        sie waren.
+
+
+        Die Griechen, um die es hier geht, lebten in der Antike. Die Antike beginnt mit den ersten Hochkulturen, zum
+        Beispiel in Ägypten.
+      en: >-
+        **Guiding question of this chapter: What held the Greeks together although they lived in many cities of their
+        own?**
+
+
+        Do you know this already? For this chapter you should know the four periods of history: prehistory, ancient
+        times, the Middle Ages and modern times. Put them in the right order. You should also know roughly when they
+        were.
+
+
+        The Greeks in this chapter lived in ancient times. Ancient times begin with the first great civilisations, for
+        example in Egypt.
+  - type: text
+    text:
+      de: >-
+        Wann lebten die alten Griechen, verglichen mit den anderen Epochen? Das zeigt der Zeitstrahl.
+
+
+        Auf dem Zeitstrahl läuft die Zeit von links (früher) nach rechts (heute). Jedes Feld mit eigener Farbe und eigenem Muster ist eine Epoche. Der dicke Strich darunter zeigt, wann die Griechen lebten, um die es hier geht. Weiter unten stehen Jahreszahlen. Du musst nichts anklicken, nur schauen.
+      en: >-
+        When did the ancient Greeks live, compared with the other periods? The timeline shows this.
+
+
+        On the timeline, time runs from left (earlier) to right (today). Each field with its own colour and pattern is a period. The thick line below shows when the Greeks of this chapter lived. Further down you find years. You do not have to click anything, just look.
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: gross
+      abschnitt:
+        von: -800
+        bis: -30
+        name:
+          de: Griechenland
+          en: Greece
+      texte:
+        massstab:
+          de: "Alle vier Epochen. Das Zeichen ≈ bedeutet: Hier ist die lange Urgeschichte gekürzt."
+          en: "All four periods. The sign ≈ means: the long prehistory is shortened here."
+        ur:
+          de: Ur­ge­schich­te
+          en: Pre­his­tory
+        antike:
+          de: Antike
+          en: Ancient times
+        mittelalter:
+          de: Mittel­alter
+          en: Middle Ages
+        neuzeit:
+          de: Neuzeit
+          en: Modern times
+        schrift:
+          de: ca. 3000 v. Chr.
+          en: about 3000 BC
+        christi:
+          de: Christi Geburt
+          en: Birth of Christ
+        heute:
+          de: heute
+          en: today
+        vChr:
+          de: v. Chr.
+          en: BC
+        ereignisse:
+          de: "Eingetragen:"
+          en: "Marked:"
+        davor:
+          de: "Zum Vergleich:"
+          en: "For comparison:"
+        kaestchen:
+          de: Ein Kästchen ist ein Jahr.
+          en: One box is one year.
+        satz:
+          de: "Zeitstrahl: Griechenland von etwa 800 v. Chr. bis 30 v. Chr., mitten in der Antike. Davor liegt Ägypten."
+          en: "Timeline: Greece from about 800 BC to 30 BC, in the middle of ancient times. Egypt comes before."
+        ausschnitt:
+          de: Ausschnitt
+          en: Close-up
+      frueher:
+        - name:
+            de: Beginn der Hochkultur in Ägypten
+
+            en: start of civilisation in Egypt
+
+          jahr: -3000
+    nojs:
+      de:
+        "Zeitstrahl mit vier Epochen: Urgeschichte, Antike, Mittelalter, Neuzeit. Hervorgehoben ist Griechenland von etwa
+        800 v. Chr. bis 30 v. Chr. in der Antike. Zum Vergleich: Beginn der Hochkultur in Ägypten um 3000 v. Chr."
+      en:
+        "Timeline with four periods: prehistory, ancient times, the Middle Ages, modern times. Greece is highlighted from
+        about 800 BC to 30 BC within ancient times. For comparison: start of civilisation in Egypt about 3000 BC."
+  - type: self-test
+    question:
+      de: Welche Epoche beginnt nach der Antike?
+      en: Which period begins after ancient times?
+    options:
+      - text:
+          de: Die Urgeschichte
+          en: Prehistory
+        correct: false
+        info:
+          de: Die Urgeschichte liegt vor der Antike.
+          en: Prehistory comes before ancient times.
+      - text:
+          de: Die Neuzeit
+          en: Modern times
+        correct: false
+        info:
+          de: Die Neuzeit kommt erst nach dem Mittelalter.
+          en: Modern times only come after the Middle Ages.
+      - text:
+          de: Das Mittelalter
+          en: The Middle Ages
+        correct: true
+        info:
+          de: Die Reihenfolge ist Urgeschichte, Antike, Mittelalter, Neuzeit.
+          en: The order is prehistory, ancient times, the Middle Ages, modern times.
