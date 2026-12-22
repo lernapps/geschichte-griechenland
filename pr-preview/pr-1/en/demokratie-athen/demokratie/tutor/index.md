@@ -45,41 +45,67 @@ How democracy worked in Athens about 430 BC: assembly, council, generals, people
 
 **Guiding question of the chapter: Who could have a say in Athens, and what is different today?**
 
-On this page you learn: How did democracy work in Athens? You already know Athens as a polis. The diagram shows the order about 430 BC. Read the arrows: who appoints whom, who checks whom?
+On this page you learn: How did democracy work in Athens? You already know Athens as a polis.
 
-Interactive: Timeline: democracy in Athens lasts from about 508 to 322 BC, in the middle of ancient times.
+The timeline first answers this question: when did this democracy exist?
 
-Interactive: Diagram of democracy in Athens: the citizens form the assembly, appoint the Council of 500 and the people's courts by lot, and elect the 10 generals. The council advises the assembly. Assembly and courts check the generals.
+Interactive: Timeline: democracy in Athens lasted from about 508 to 322 BC, in the middle of ancient times.
+
+The diagram answers this question: who had which task in Athens about 430 BC? Below the diagram you find it all again in sentences.
+
+Look at who checks whom: the assembly and the people's courts check the generals.
+
+Interactive: Diagram of democracy in Athens: the citizens form the assembly and elect the 10 generals. They draw lots for the Council of 500 and the people's courts. The council advises the assembly. Assembly and courts check the generals.
 
 ### How it worked
 
-**Democracy** means "rule of the people". In Athens the **citizens** took part in decisions themselves. They met on a hill, the Pnyx, for the **assembly**. There they decided laws, war and peace, and money.
+**The people rule.** **Democracy** means "rule of the people". In Athens the **citizens** made the decisions themselves.
 
-A **Council of 500** prepared the decisions. Its members were chosen by **lot**, for one year. Many other offices were filled by lot too: so everyone got a turn. Only the ten **generals** (army leaders) were elected, because they needed skills. **People's courts** gave judgement. Many jurors, citizens serving as judges, decided there.
+**The assembly decided.** The citizens from Athens and from Attica, the land around the city, met on a hill, the Pnyx. There they passed laws. They also decided on war, peace and money.
+
+**The council prepared.** So that the assembly could decide, a **Council of 500** prepared the decisions.
+
+**The lot shared out offices.** The members of the council were chosen by **lot** for one year. Many other offices were filled by lot too. So every citizen had a chance to get a turn.
+
+**Generals were elected.** The ten **generals** (army leaders) were not chosen by lot. Whoever leads an army needs skill. That is why the citizens elected the ablest.
+
+**Citizens gave judgement.** In the **people's courts** many jurors decided. These were citizens who served as judges.
 
 - **Democracy**: Democracy means rule of the people: the citizens have a say.
 
-- **Lot**: With a lot, chance decides who gets an office. So everyone has the same chance.
+- **Drawing lots**: Drawing lots: chance decides who gets an office. So everyone has the same chance.
 
-Anyone who became too powerful could be sent away. In **ostracism** the citizens wrote a name on a pottery shard. The person with the most shards had to leave Athens for ten years.
+**Protection against too much power.** The Athenians feared that one man might become too powerful and rule alone. That is why they could send him away.
+
+In **ostracism** each citizen scratched a name into a pottery shard. The person with the most shards had to leave Athens for ten years.
+
+What did such a shard look like? The photo shows a real one.
 
 - **Ostracism**: In ostracism the citizens voted on pottery shards for who had to leave Athens for ten years.
 
 Picture: Photo: the base of a black-glazed clay bowl with a crack. Greek letters are scratched into it with a pointed tool. They give the name Themistocles, son of Neocles. Caption: An ostrakon with the name of Themistocles, son of Neocles, from the 480s BC. Original in the Museum of the Ancient Agora in Athens (photo, slightly reduced).
 
+**Praise for democracy.** How did the Athenians themselves see their democracy? The politician Pericles praised it in a speech for fallen soldiers. He wanted to honour the dead and give courage to the living. He speaks of the "constitution". These are the rules by which a state is governed.
+
+The pottery shard in the photo is **remains**: it comes from that time itself. We know the speech only as **tradition**: someone wrote it down to report it, and others copied the text.
+
+The source card below the quotation answers: who passed on the speech, when and why?
+
 > Our constitution is called democracy because the state rests not on a few but on the majority.
 >
-> – Thucydides, speech of Pericles, History of the Peloponnesian War 2.37, free translation, um 400 BC
+> – Thucydides, speech of Pericles, History of the Peloponnesian War 2.37, free translation, about 400 BC
 
 Source card for the speech of Pericles:
 - What? | A speech for fallen soldiers
 - Who? | Thucydides wrote it down. He reports Pericles.
 - When? | Speech in 431 BC, written down later
 - For whom? | For the Athenians, later for readers
-- Why? | Pericles praises Athens. Thucydides probably shaped the words himself.
+- Why? | Pericles wants to praise Athens. Thucydides probably shaped the words himself.
 - Remains or tradition? | Tradition: copied manuscripts
 
-**On the agora:** A citizen, **Demetrios** (an invented potter), says: "Tomorrow I am going to the assembly. I vote there when it is about the ships." You will ask him whether everyone could have a say like that on the page "Who could have a say?".
+**On the agora.** **Demetrios** is a potter whom we have invented. He says: "Tomorrow I am going to the assembly. It is about the ships, so I want to vote."
+
+Could everyone have a say like him? You will find out on the page "Who could have a say?".
 
 ### Practice
 
@@ -97,8 +123,8 @@ Source card for the speech of Pericles:
 
 - Task: Match: what was the task of this institution in Athens?
 - Answer format: match each item on the left with one on the right
-- Solution: Assembly – All citizens decide laws and war; Council of 500 – Prepares the decisions; Generals – Lead the army, are elected; People's courts – Jurors give judgement
-- Explanation: Each institution had its own task; together they spread the power.
+- Solution: Assembly – All citizens decide on laws and war; Council of 500 – Prepares the decisions; Generals – Lead the army, are elected; People's courts – Jurors give judgement
+- Explanation: Each institution had its own task. So the power did not lie with one person alone.
 - Link: [../?via=tutor#aufgaben](../?via=tutor#aufgaben)
 
 ### Exercise quelle-demokratie
@@ -106,25 +132,25 @@ Source card for the speech of Pericles:
 - Task: In his speech Pericles says Athens' constitution rests "on the majority". What should you bear in mind about this source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Pericles was a politician and praised Athens; the speech does not say who belonged to the majority. – The source shows a view of Athenians, not of everyone there.
   - ✗ Pericles was an uninvolved foreigner, so every word counts as certain. – He was a politician in Athens himself.
   - ✗ Pericles wrote the speech down himself, so it is a legal text. – Thucydides wrote it down; it is not a law.
+  - ✓ Pericles was a politician and praised Athens; the speech does not say who belonged to the majority. – The source shows a view of Athenians, not of everyone there.
   - ✗ The speech describes the constitution of Sparta and praises its kings. – It is about Athens.
 - Solution: Pericles was a politician and praised Athens; the speech does not say who belonged to the majority.
-- Explanation: A source shows one view. Pericles promotes Athens and does not name who was excluded.
+- Explanation: A source shows one view. Pericles wants to praise Athens, so he does not say who was excluded.
 - Link: [../?via=tutor#quelle-demokratie](../?via=tutor#quelle-demokratie)
 
 ### Exercise strategen-gewaehlt
 
-- Task: Most offices in Athens were filled by lot, but the generals were elected. Why?
+- Task: Many offices in Athens were filled by lot, but the generals were elected. Why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Generals needed skill in war, while for other offices everyone should have the same chance. – The lot gave everyone equal chances, election looked for the ablest.
   - ✗ Generals were nobles who inherited their office from their fathers. – They were elected every year.
+  - ✓ Generals needed skill in war, while for other offices everyone should have the same chance. – The lot gave everyone equal chances, election looked for the ablest.
   - ✗ The lot was forbidden for warfare because it counted as unholy. – There was no religious ban on the lot there.
   - ✗ The Council of 500 appointed the generals for ten years. – The people elected them for one year.
 - Solution: Generals needed skill in war, while for other offices everyone should have the same chance.
-- Explanation: For skill people elected, for equal chances they used the lot.
+- Explanation: Where skill mattered, people elected. Where everyone should have the same chance, they used the lot.
 - Link: [../?via=tutor#strategen-gewaehlt](../?via=tutor#strategen-gewaehlt)
 
 ### Exercise versammlung-jahr
@@ -132,12 +158,12 @@ Source card for the speech of Pericles:
 - Task: The assembly met about 40 times a year and only citizens could attend. What did this mean for a poor farmer who lived far away?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He could have a say but often could not come because the way and the work cost too much time. – Having a say also means having time for it.
   - ✗ He was fetched by the polis with a donkey for each meeting. – Nothing like this is recorded.
   - ✗ He could not come because only townspeople were citizens. – Farmers from Attica were citizens too.
   - ✗ He did not have to come because the council made all decisions alone. – The assembly decided.
+  - ✓ He could have a say but often could not come because the way and the work cost too much time. – Having a say also means having time for it.
 - Solution: He could have a say but often could not come because the way and the work cost too much time.
-- Explanation: The rights belonged to all citizens; mostly those used them who had time.
+- Explanation: All citizens could attend. But mostly those who had time used this right.
 - Link: [../?via=tutor#versammlung-jahr](../?via=tutor#versammlung-jahr)
 
 ### Exercise scherben
@@ -150,5 +176,5 @@ Source card for the speech of Pericles:
   - ✗ The council could have him executed after a trial. – Ostracism only banished and was no trial.
   - ✗ The people's courts could seize his property and share it out. – It was about ten years of banishment.
 - Solution: The citizens could banish him from Athens for ten years before he became too powerful.
-- Explanation: Ostracism was a means against too much power of one man.
+- Explanation: Ostracism was meant to stop one man from getting too much power.
 - Link: [../?via=tutor#scherben](../?via=tutor#scherben)

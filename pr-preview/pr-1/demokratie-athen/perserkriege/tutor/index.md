@@ -39,35 +39,55 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Perserkriege“
 
-Wie die Perserkriege Athen zur führenden Seemacht machten und die Demokratie stärkten.
+Warum die Perserkriege Athen zur führenden Seemacht machten und die Demokratie stärkten.
 
 ### Einstieg
 
-Auf dieser Seite lernst du: Wie hängen die Perserkriege und die Demokratie zusammen? Die Karte hat drei Stände. Achte auf die dicken Ränder und darauf, wer am Ende die Ägäis beherrscht.
+Auf dieser Seite lernst du: Wie hängen die Perserkriege und die Demokratie zusammen? Du weißt schon: In Athen entschieden die Bürger selbst.
+
+Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Sie hat drei Stände. Achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen Griechenland und der heutigen Türkei.
 
 Interaktiv: Karte des Perserreichs und Griechenlands in drei Ständen: um 500 v. Chr. das große Perserreich, 490 bis 479 v. Chr. die Orte der Schlachten in Griechenland, um 450 v. Chr. der Attische Seebund in der Ägäis.
 
 ### Vom Krieg zur Seemacht
 
-Das **Perserreich** war das größte Reich der Welt. Als griechische Städte in Ionien sich gegen die Perser auflehnten, halfen ihnen die Athener. Darauf zogen die Perser gegen Griechenland. Bei **Marathon** siegten die Athener 490 v. Chr. Zehn Jahre später kam der Großkönig Xerxes mit einem riesigen Heer. Die Griechen hielten bei den Thermopylen kurz stand und verloren. Aber bei **Salamis** besiegte die athenische Flotte 480 v. Chr. die Perser auf dem Meer. Ein Jahr später siegten die Griechen auch zu Lande bei Plataiai.
+**Aufstand in Ionien.** Das **Perserreich** war das größte Reich der Welt. In Ionien, an der Küste der heutigen Türkei, lagen griechische Städte. Sie wollten nicht länger unter persischer Herrschaft leben. Deshalb lehnten sie sich auf. Die Athener halfen ihnen, denn die Ionier waren auch Griechen.
+
+**Die Perser schlagen zurück.** Dafür wollte der Großkönig, so hieß der Herrscher der Perser, Athen bestrafen. Sein Heer zog gegen Griechenland. Doch bei **Marathon** siegten 490 v. Chr. die Athener.
+
+**Der zweite Angriff.** Zehn Jahre später kam der Großkönig Xerxes mit einem riesigen Heer. Er wollte die Niederlage rächen und Griechenland unterwerfen. Die Griechen wollten frei bleiben. Bei den Thermopylen hielten sie kurz stand und verloren.
+
+**Vor der Schlacht: Rat aus Delphi.** Vor der Schlacht bei Salamis hatten die Athener Angst vor den Persern. Deshalb fragten sie das Orakel in Delphi um Rat. Die Antwort nannte eine „hölzerne Mauer“. Themistokles, ein Politiker aus Athen, sagte: Damit sind unsere Schiffe gemeint.
+
+Das Quellenkärtchen unter dem Spruch beantwortet: Wer hat ihn überliefert, wann und wozu?
+
+> Allein die hölzerne Mauer wird unzerstört bleiben und dir und deinen Kindern helfen.
+>
+> – Herodot, Orakelspruch von Delphi, Historien 7,141, freie Übersetzung, um 430 v. Chr
+
+Quellenkärtchen zum Orakelspruch:
+- Was? | Ein Orakelspruch für die Athener
+- Wer? | Herodot gibt ihn wieder
+- Wann? | Spruch 480 v. Chr., aufgeschrieben um 430 v. Chr.
+- Für wen? | Für Athener und griechische Leser
+- Warum? | Herodot will erzählen, warum die Athener auf die Flotte setzten. Themistokles deutete die „Mauer“ als Schiffe. Andere meinten, es sei eine Mauer aus Holz auf der Akropolis.
+- Überrest oder Tradition? | Tradition: abgeschriebene Handschriften
+
+**Sieg auf dem Meer.** Deshalb setzten die Athener auf ihre Schiffe. Bei **Salamis** besiegte die athenische Flotte 480 v. Chr. die Perser. Ein Jahr später siegten die Griechen auch an Land, bei Plataiai.
 
 - **Perserkriege**: Die Perserkriege sind die Kriege zwischen dem Perserreich und den Griechen von 490 bis 479 v. Chr.
 
 - **Seemacht**: Eine Seemacht ist ein Staat, der mit seiner Flotte das Meer und andere Länder beherrscht.
 
-> Allein die hölzerne Mauer wird unzerstört bleiben und dir und deinen Kindern helfen.
->
-> – Herodot, Orakelspruch von Delphi, Historien 7,141, freie Übersetzung, um 430 v. Chr.
+**Ein Bündnis gegen die Perser.** Die Griechen fürchteten, dass die Perser zurückkommen. Deshalb gründete Athen mit vielen Poleis den **Attischen Seebund**. Die Mitglieder zahlten Geld und suchten dafür Schutz. Athen baute mit dem Geld eine große Flotte.
 
-Quellenkärtchen zum Orakelspruch:
-- Was? | Ein Orakelspruch, den die Athener erhielten
-- Wer? | Herodot gibt ihn wieder
-- Wann? | Spruch 480 v. Chr., aufgeschrieben um 430 v. Chr.
-- Für wen? | Für Athener und griechische Leser
-- Warum? | Herodot zeigt, wie die Athener auf die Flotte setzten. Themistokles deutete die „Mauer“ als Schiffe, andere meinten eine Mauer aus Holz auf der Akropolis.
-- Überrest oder Tradition? | Tradition: abgeschriebene Handschriften
+**Athen zwingt die Partner.** Manche Poleis wollten später austreten, zum Beispiel Naxos. Athen wollte Geld und Macht nicht verlieren. Deshalb hielt es sie mit Gewalt im Seebund.
 
-Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten Geld, Athen baute dafür eine große Flotte. Wer austreten wollte, wurde mit Gewalt gehalten, zum Beispiel Naxos. Den Sieg zu Lande bei Plataiai führte Sparta an: Athen wurde die führende **Seemacht**. Auf den Schiffen ruderten Tausende ärmere Bürger. Sie sagten: „Wir haben Athen gerettet, also wollen wir mitbestimmen.“ Antike Schriftsteller deuten es so: Das stärkte die Demokratie. Um 450 v. Chr. bekamen Bürger sogar Geld für Ämter, sodass auch Arme sie übernehmen konnten.
+**Athen wird Seemacht.** An Land hatte Sparta die Griechen zum Sieg geführt. Auf dem Meer aber war Athen am stärksten. So wurde Athen die führende **Seemacht**.
+
+**Die Ruderer fordern Mitsprache.** Auf den Schiffen ruderten Tausende ärmere Bürger. Ohne sie fuhr kein Schiff, und sie hatten geholfen, Athen zu retten. Deshalb wollten sie auch mitbestimmen. So bekam das einfache Volk mehr Gewicht. Antike Schriftsteller sagen: Das stärkte die Demokratie.
+
+**Geld für Ämter.** Wer ein Amt übernahm, hatte weniger Zeit zum Arbeiten. Um 450 v. Chr. bekamen Bürger deshalb sogar Geld dafür. Das half ärmeren Bürgern mitzumachen.
 
 ### Übung
 
@@ -84,20 +104,20 @@ Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten
 - Aufgabe: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Sieg der Athener bei Marathon, 2. Kampf bei den Thermopylen, 3. Seeschlacht bei Salamis, 4. Gründung des Attischen Seebundes
-- Erklärung: Reihenfolge: 490 v. Chr. Marathon, 480 Thermopylen und Salamis, 478 Seebund. Thermopylen kommt vor Salamis.
+- Erklärung: Erst kam 490 v. Chr. Marathon. 480 folgten die Thermopylen und danach Salamis. Weil die Perser besiegt waren, aber wiederkommen konnten, entstand 478 der Seebund.
 - Link: [../?via=tutor#perser-reihe](../?via=tutor#perser-reihe)
 
 ### Aufgabe ruderer
 
-- Aufgabe: Nach dem Sieg bei Salamis fordern Ruderer aus armen Familien mehr Mitsprache in Athen. Warum hatte das Gewicht?
+- Aufgabe: Nach dem Sieg bei Salamis fordern ärmere Bürger, die gerudert hatten, mehr Mitsprache in Athen. Warum konnten die Ruderer das fordern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Flotte hatte Athen gerettet und brauchte sie, deshalb wollten sie mitentscheiden. – Wer zum Sieg beitrug, forderte Rechte.
   - ✗ Reiche Bürger hatten nach dem Sieg freiwillig alle Ämter abgegeben. – Davon berichten die Quellen nicht.
   - ✗ Sparta hatte Athen nach dem Sieg zu einer Volksherrschaft gezwungen. – Sparta war keine Demokratie.
+  - ✓ Die Flotte hatte Athen gerettet, und ohne Ruderer fuhr kein Schiff. – Wer zum Sieg beitrug, forderte Rechte.
   - ✗ Die Perser hatten den Ruderern Land und Ämter versprochen. – Die Perser waren Gegner Athens.
-- Lösung: Die Flotte hatte Athen gerettet und brauchte sie, deshalb wollten sie mitentscheiden.
-- Erklärung: Antike Schriftsteller deuten es so: Die Ruderer der Flotte stärkten die Demokratie.
+- Lösung: Die Flotte hatte Athen gerettet, und ohne Ruderer fuhr kein Schiff.
+- Erklärung: Ohne Ruderer fuhr kein Schiff. Deshalb konnten sie Mitsprache verlangen.
 - Link: [../?via=tutor#ruderer](../?via=tutor#ruderer)
 
 ### Aufgabe orte-ereignisse
@@ -105,18 +125,18 @@ Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten
 - Aufgabe: Ordne zu: Was geschah an diesem Ort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Marathon – Die Athener besiegen ein persisches Heer.; Salamis – Die griechische Flotte besiegt die Perser auf dem Meer.; Delphi – Das Orakel gibt den Spruch von der hölzernen Mauer.
-- Erklärung: Orte und Ereignisse gehören zusammen.
+- Erklärung: Bei Marathon kämpfte Athen an Land, bei Salamis auf dem Meer. Aus Delphi kam der Rat.
 - Link: [../?via=tutor#orte-ereignisse](../?via=tutor#orte-ereignisse)
 
 ### Aufgabe folgen
 
-- Aufgabe: Welche Aussage über die Folgen der Perserkriege lässt sich mit der Seite begründen?
+- Aufgabe: Welche Aussage über die Folgen der Perserkriege kannst du mit dieser Seite begründen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund. – Der Seebund machte Athen mächtig.
   - ✗ Athen verlor seine Flotte und musste sie den Spartanern ausliefern. – Athen baute eine große Flotte auf.
   - ✗ Die Poleis schlossen sich zu einem einzigen Staat zusammen. – Sie blieben selbstständig, nur Athen führte einen Bund.
   - ✗ Das Perserreich zerfiel und die Perser wurden aus Asien vertrieben. – Das Perserreich blieb bestehen.
+  - ✓ Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund. – Der Seebund machte Athen mächtig.
 - Lösung: Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund.
-- Erklärung: Der Sieg machte Athen stark und gab dem Seebund seine Macht.
+- Erklärung: Athen war nach dem Sieg stark zur See. Deshalb konnte es den Seebund führen und wurde noch mächtiger.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)

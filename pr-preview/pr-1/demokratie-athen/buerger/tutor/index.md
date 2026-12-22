@@ -43,33 +43,33 @@ Wer in Athen mitbestimmen durfte und wer nicht: Bürger, Frauen, Fremde und Skla
 
 ### Einstieg
 
-Auf dieser Seite lernst du: Wer durfte in Athen mitbestimmen, und wer nicht? Du bist wieder auf der Agora. Dort stehen vier Menschen. Alle vier sind **erfunden**, gestützt auf das, was wir aus Quellen wissen. Frag dich bei jedem: Darf er oder sie in der Volksversammlung abstimmen?
+Auf dieser Seite lernst du: Wer durfte in Athen mitbestimmen, und wer nicht? Du kennst schon die Volksversammlung.
 
-Bild: Zeichnung der Agora von Athen mit einer langen Säulenhalle im Hintergrund und vier Menschen davor, von links nach rechts: ein Mann im weißen Mantel (1), eine Frau im roten Kleid mit einem Wasserkrug (2), ein Mann mit Reisehut und grünem Gewand (3) und ein Mann in grauer, einfacher Kleidung mit einer Last (4). Bildunterschrift: Die Agora von Athen. Darstellung, keine Quelle. Beschriftungen: 1 Demetrios, Bürger (erfunden), 2 Melitta, Frau eines Bürgers (erfunden), 3 Xenon, Metöke (erfunden), 4 Manes, Sklave (erfunden)
+Du stehst wieder auf der Agora. Vor dir stehen vier Menschen. Alle vier sind **erfunden**, aber sie passen zu dem, was wir aus Quellen wissen.
 
-**Demetrios** (Bürger, erfunden): „Ich bin Töpfer. Mein Vater war Athener, meine Mutter auch. Ich gehe zur Volksversammlung.“
+Die Zeichnung hilft bei der Frage: Wer von ihnen darf in der Volksversammlung abstimmen?
+
+Bild: Zeichnung der Agora von Athen mit einer langen Säulenhalle im Hintergrund und vier Menschen davor, von links nach rechts: ein Mann im weißen Mantel (1), eine Frau im roten Kleid mit einem Wasserkrug (2), ein Mann mit Reisehut und grünem Gewand (3) und ein Mann in grauer, einfacher Kleidung mit einer Last (4). Bildunterschrift: Die Agora von Athen, von uns gezeichnet. Sie ist keine Quelle. Beschriftungen: 1 Demetrios, Bürger (erfunden), 2 Melitta, Frau eines Bürgers (erfunden), 3 Xenon, Metöke (erfunden), 4 Manes, Sklave (erfunden)
+
+**Demetrios** (Bürger, erfunden): „Ich bin Töpfer. Mein Vater war Athener, meine Mutter auch. Deshalb gehe ich zur Volksversammlung.“
 
 **Melitta** (Frau eines Bürgers, erfunden): „Ich leite den Haushalt und gehe zu den Festen der Göttin. In die Volksversammlung darf ich nicht.“
 
-**Xenon** (Metöke, erfunden): „Ich bin aus Milet und lebe seit Jahren hier. Ich zahle eine Steuer und kämpfe im Heer. Abstimmen darf ich nicht.“
+**Xenon** (Metöke, erfunden): „Ich bin aus Milet und lebe seit Jahren hier. Ich zahle eine Steuer und kämpfe im Heer. Trotzdem darf ich nicht abstimmen.“
 
-**Manes** (Sklave, erfunden): „Ich gehöre meinem Herrn. Ich arbeite in seiner Werkstatt. Fragen musst du ihn.“
+**Manes** (Sklave, erfunden): „Ich gehöre meinem Herrn und arbeite in seiner Werkstatt. Über mich musst du ihn fragen.“
 
 ### Wer gehörte dazu?
 
-**Bürger** waren erwachsene Männer, deren Eltern beide Athener waren. Nur sie stimmten ab. Das war nur etwa jeder Zehnte der Menschen in Attika, nach groben Schätzungen.
+**Bürger** waren erwachsene Männer, deren Vater und Mutter Athener waren. Nur sie stimmten ab. Nach groben Schätzungen war das nur etwa jeder zehnte Mensch in Attika, dem Land rund um Athen.
 
-**Frauen** aus Bürgerfamilien galten als Bürgerinnen, aber sie hatten keine politischen Rechte. Sie leiteten den Haushalt und hatten Aufgaben bei Festen.
+**Frauen** aus Bürgerfamilien galten als Bürgerinnen. Trotzdem hatten sie keine politischen Rechte, denn Politik galt als Sache der Männer. Die Frauen leiteten den Haushalt und hatten Aufgaben bei Festen.
 
-**Metöken** waren Fremde, die in Athen frei lebten. Sie zahlten eine Steuer und dienten im Heer, durften aber nicht abstimmen und kein Land kaufen.
+**Metöken** waren freie Fremde, die in Athen lebten, oft um dort zu arbeiten oder zu handeln. Sie zahlten eine Steuer und dienten im Heer. Weil sie keine Athener waren, durften sie weder abstimmen noch Land kaufen.
 
-**Sklaven** gehörten einem Besitzer wie eine Sache. Sie arbeiteten in Häusern, Werkstätten und Bergwerken. Sie hatten fast keine Rechte.
+**Sklaven** gehörten einem Besitzer wie eine Sache. Sie mussten in Häusern, Werkstätten und Bergwerken arbeiten. Sie hatten fast keine Rechte.
 
-- **Bürger**: In Athen ist ein Bürger ein erwachsener Mann, dessen Eltern beide Athener sind. Nur Bürger durften abstimmen.
-
-- **Metöke**: Ein Metöke ist ein freier Fremder, der in Athen lebt. Er zahlt Steuern, darf aber nicht abstimmen.
-
-- **Nichtbürger**: Nichtbürger sind alle ohne politische Rechte: Frauen, Metöken und Sklaven. Frauen aus Bürgerfamilien galten aber als Bürgerinnen.
+Die Tabelle beantwortet zwei Fragen: Wer durfte abstimmen, und wer diente im Heer? Vergleiche die Metöken mit den Bürgern.
 
 Wer durfte was?:
 - Gruppe | Abstimmen | Im Heer
@@ -77,6 +77,10 @@ Wer durfte was?:
 - Frauen | nein | nein
 - Metöken | nein | ja
 - Sklaven | nein | nein
+
+- **Bürger**: In Athen war ein Bürger ein erwachsener Mann, dessen Vater und Mutter Athener waren. Nur Bürger durften abstimmen.
+
+- **Metöke**: Ein Metöke war ein freier Fremder, der in Athen lebte. Er zahlte Steuern, durfte aber nicht abstimmen.
 
 ### Übung
 
@@ -93,7 +97,7 @@ Wer durfte was?:
 - Aufgabe: Ordne zu: Zu welcher Gruppe gehört die Person?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Mann aus Milet, der seit Jahren in Athen lebt und Steuern zahlt – Metöke; Ein Töpfer, dessen Eltern beide Athener sind – Bürger; Eine Frau aus einer Athener Familie, die den Haushalt leitet – Frau aus einer Bürgerfamilie; Ein Mensch, der seinem Herrn gehört und im Bergwerk arbeitet – Sklave
-- Erklärung: Die Gruppe entscheidet über die Rechte.
+- Erklärung: Zu welcher Gruppe jemand gehörte, entschied über seine Rechte.
 - Link: [../?via=tutor#gruppen](../?via=tutor#gruppen)
 
 ### Aufgabe nicht-abstimmen
@@ -102,11 +106,11 @@ Wer durfte was?:
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Frauen – Frauen hatten keine politischen Rechte.
+  - ✗ Bürger – Bürger durften abstimmen.
   - ✓ Metöken – Fremde durften nicht abstimmen, auch wenn sie lange da lebten.
   - ✓ Sklaven – Sie hatten fast keine Rechte.
-  - ✗ Bürger – Bürger durften abstimmen.
 - Lösung: Frauen; Metöken; Sklaven
-- Erklärung: Nur erwachsene Bürger stimmten ab.
+- Erklärung: Abstimmen durften nur erwachsene Bürger.
 - Link: [../?via=tutor#nicht-abstimmen](../?via=tutor#nicht-abstimmen)
 
 ### Aufgabe zehn
@@ -114,7 +118,7 @@ Wer durfte was?:
 - Aufgabe: In Attika lebten um 430 v. Chr. nach groben Schätzungen etwa 300 000 Menschen, davon etwa 30 000 Bürger. Wie viele von 100 Menschen durften etwa abstimmen?
 - Antwortformat: eine Zahl eintippen (von 100)
 - Lösung: 10 von 100
-- Erklärung: 30 000 von 300 000 sind 10 von 100. Frauen, Metöken und Sklaven fehlen.
+- Erklärung: 30 000 von 300 000 sind 10 von 100. Frauen, Metöken und Sklaven zählen nicht zu diesen Bürgern.
 - Typische Fehler und was die App sagt:
   - 90: Das sind die, die nicht abstimmen durften. Gefragt ist die kleine Gruppe der Bürger.
   - 1: Du hast durch 3 000 000 geteilt. Rechne 30 000 : 300 000 mal 100.
@@ -125,10 +129,10 @@ Wer durfte was?:
 - Aufgabe: Ein Kind sagt: „Athen war eine Demokratie, denn das Volk bestimmte mit.“ Wie lautet ein begründetes Urteil?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, aber nur für Bürger: Frauen, Metöken und Sklaven bestimmten nicht mit. – Das Urteil nennt, wer mitbestimmte und wer nicht.
   - ✗ Ja, denn in Athen durfte jeder Erwachsene in der Volksversammlung abstimmen. – Viele Erwachsene durften nicht abstimmen.
+  - ✓ Ja, aber nur für Bürger: Frauen, Metöken und Sklaven bestimmten nicht mit. – Das Urteil nennt, wer mitbestimmte und wer nicht.
   - ✗ Nein, denn die Ämter wurden durch das Los vergeben und nicht gewählt. – Das Los gab allen Bürgern gleiche Chancen. Es macht Athen nicht undemokratisch.
   - ✗ Nein, denn die Strategen entschieden alles allein und ohne die Bürger. – Die Volksversammlung entschied.
 - Lösung: Ja, aber nur für Bürger: Frauen, Metöken und Sklaven bestimmten nicht mit.
-- Erklärung: Das Urteil nennt, wer mitbestimmen durfte und wer nicht.
+- Erklärung: Ein begründetes Urteil sagt, wer mitbestimmen durfte und wer nicht.
 - Link: [../?via=tutor#urteil-demokratie](../?via=tutor#urteil-demokratie)

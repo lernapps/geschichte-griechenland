@@ -39,32 +39,44 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Demokratie damals und heute“
 
-Die Demokratie in Athen mit unserer Demokratie vergleichen und begründet urteilen.
+Du vergleichst die Demokratie in Athen mit unserer und begründest dein Urteil.
 
 ### Einstieg
 
-Auf dieser Seite lernst du: Was ist in Athen und bei uns gleich, was ist anders? Du kennst das Schaubild Athens. Daneben steht ein einfaches Schaubild von Deutschland heute. Vergleiche, wer wen wählt.
+Auf dieser Seite lernst du: Was ist in Athen und bei uns gleich, und was ist anders? Du kennst schon die Demokratie in Athen.
 
-Interaktiv: Schaubild der Demokratie in Athen: Die Bürger bilden die Volksversammlung, setzen per Los den Rat der 500 und die Volksgerichte ein und wählen die 10 Strategen. Der Rat berät die Volksversammlung. Volksversammlung und Volksgerichte kontrollieren die Strategen.
+Das erste Schaubild beantwortet noch einmal die Frage: Wer hatte in Athen welche Aufgabe?
+
+Interaktiv: Schaubild der Demokratie in Athen: Die Bürger bilden die Volksversammlung und wählen die 10 Strategen. Den Rat der 500 und die Volksgerichte bestimmen sie per Los. Der Rat berät die Volksversammlung. Volksversammlung und Volksgerichte kontrollieren die Strategen.
+
+Das zweite Schaubild beantwortet die Frage: Wer wählt und kontrolliert wen in Deutschland heute? Es ist stark vereinfacht. Vergleiche die Sätze unter den beiden Schaubildern.
+
+Der **Bundestag** ist das gewählte Parlament. Zur **Bundesregierung** gehören der Kanzler, also der Chef der Regierung, und die Minister. Das **Grundgesetz** ist die Verfassung Deutschlands: die wichtigsten Regeln des Staates.
 
 Interaktiv: Schaubild der Demokratie in Deutschland heute, vereinfacht: Die Wahlberechtigten wählen den Bundestag. Der Bundestag wählt die Bundesregierung. Das Verfassungsgericht kontrolliert Bundestag und Bundesregierung.
 
 ### Der Vergleich
 
-Der größte Unterschied: In Athen stimmten die Bürger **selbst** ab. Das nennt man **direkte Demokratie**. Heute wählen wir **Abgeordnete** (gewählte Vertreter), die für uns entscheiden: eine **repräsentative Demokratie**. Und heute dürfen alle Staatsbürgerinnen und Staatsbürger ab 18 wählen, auch Frauen. Das gilt in Deutschland erst seit 1918. Auch heute dürfen Ausländerinnen und Ausländer bei Bundestagswahlen nicht wählen: Das erinnert an die Metöken. Dazu schützen **Grundrechte** (Rechte, die jeder Mensch hat, zum Beispiel Meinungsfreiheit) jeden Menschen, auch Minderheiten, und ein Verfassungsgericht achtet darauf.
+**Wer entscheidet?** Der größte Unterschied: In Athen stimmten die Bürger **selbst** ab. Das nennt man **direkte Demokratie**. Deutschland ist viel größer als Athen. Nicht alle können über jedes Gesetz beraten. Deshalb wählen wir **Abgeordnete** (gewählte Vertreter), die für uns entscheiden. Das ist eine **repräsentative Demokratie**.
+
+**Wer darf wählen?** Heute dürfen alle Staatsbürgerinnen und Staatsbürger ab 18 Jahren wählen. Frauen dürfen das in Deutschland erst seit 1918. Bei Bundestagswahlen dürfen Ausländerinnen und Ausländer aber bis heute nicht wählen. Das erinnert an die Metöken.
+
+**Wer ist geschützt?** **Grundrechte** sind Rechte, die jeder Mensch hat, zum Beispiel die Meinungsfreiheit. Sie schützen auch Minderheiten, also kleine Gruppen, die sich von der Mehrheit unterscheiden, weil selbst die Mehrheit sie nicht einfach abschaffen soll. Darauf achtet ein Verfassungsgericht.
 
 - **Direkte Demokratie**: In einer direkten Demokratie stimmen die Bürger selbst über die Entscheidungen ab.
 
 - **Repräsentative Demokratie**: In einer repräsentativen Demokratie wählen die Bürger Abgeordnete, die für sie entscheiden.
 
-Athen damals und Deutschland heute:
-- Frage | Athen um 430 v. Chr. | Deutschland heute
-- Wer darf wählen? | Erwachsene Bürger (Männer) | Alle Staatsbürgerinnen und Staatsbürger ab 18 Jahren
-- Wer entscheidet? | Die Bürger selbst in der Volksversammlung | Gewählte Abgeordnete im Bundestag
-- Wie werden Ämter besetzt? | Oft per Los, Strategen gewählt | Durch Wahl und durch Berufung
-- Rechte für alle? | Nein: Frauen, Metöken, Sklaven ohne Stimme | Grundrechte für jeden Menschen
+Die Tabelle beantwortet die Frage: Worin unterscheiden sich Athen damals und Deutschland heute?
 
-**Gegenwart:** Wenn du im Klassenrat abstimmst oder später zur Wahl gehst, nutzt du eine Idee, die in Athen begann. Wie wir sie heute verstehen, ist aber anders: Bei uns zählt jede Stimme, auch die von Frauen. Mehr zu Herrschaftsformen findest du in der Lern-App zu Rom.
+Athen damals und Deutschland heute:
+- Frage | Athen 430 v. Chr. | Heute bei uns
+- Wer stimmt mit? | Erwachsene Bürger (Männer) | Alle Bürger ab 18, auch Frauen
+- Wer macht Gesetze? | Die Bürger selbst | Der gewählte Bundestag
+- Wer bekommt Ämter? | Oft per Los, Strategen per Wahl | Gewählt oder ernannt
+- Rechte für alle? | Nein: Frauen, Metöken, Sklaven ohne Stimme | Ja, für jeden
+
+**Und du?** Wenn du im Klassenrat abstimmst oder später wählen gehst, nutzt du eine Idee, die in Athen begann. Heute verstehen wir sie aber anders: Auch die Stimmen der Frauen zählen. Mehr über Herrschaftsformen findest du in der Lern-App zu Rom.
 
 ### Übung
 
@@ -78,12 +90,14 @@ Athen damals und Deutschland heute:
 
 - Aufgabe `belege-kap2` (unten)
 
+- Aufgabe `ruderer-lage` (unten)
+
 ### Aufgabe vergleich
 
-- Aufgabe: Ordne zu: Was passt zu welcher Ordnung?
+- Aufgabe: Ordne zu: Welche Antwort passt zu welcher Frage?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Athen: Wer durfte abstimmen? – Nur erwachsene Bürger; Deutschland: Wer darf wählen? – Alle Staatsbürger ab 18 Jahren; Athen: Wie wurden viele Ämter besetzt? – Oft per Los; Deutschland: Wie wird der Bundestag bestimmt? – Durch Wahlen
-- Erklärung: Athen war direkter und schloss viele aus; heute ist die Demokratie offen für alle Erwachsenen.
+- Erklärung: In Athen entschieden die Bürger selbst, aber viele waren ausgeschlossen. Heute dürfen viel mehr Menschen wählen, und sie wählen Vertreter.
 - Link: [../?via=tutor#vergleich](../?via=tutor#vergleich)
 
 ### Aufgabe direkt
@@ -91,12 +105,12 @@ Athen damals und Deutschland heute:
 - Aufgabe: Ein Kind sagt: „Bei uns stimmen alle über jedes Gesetz selbst ab, wie in Athen.“ Was stimmt daran nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bei uns wählen wir Abgeordnete, die im Bundestag über Gesetze entscheiden. – Das heißt repräsentative Demokratie.
   - ✗ Bei uns entscheidet das Los, wer über Gesetze abstimmen darf. – Bei uns entscheiden Wahlen.
   - ✗ Bei uns bestimmt eine Regierung ohne Wahlen, welche Gesetze gelten. – Der Bundestag wird gewählt.
   - ✗ Bei uns dürfen nur Männer über Gesetze abstimmen, wie in Athen. – Heute dürfen auch Frauen wählen.
+  - ✓ Bei uns wählen wir Abgeordnete, die im Bundestag über Gesetze entscheiden. – Das heißt repräsentative Demokratie.
 - Lösung: Bei uns wählen wir Abgeordnete, die im Bundestag über Gesetze entscheiden.
-- Erklärung: Athen: Bürger stimmten selbst ab (direkt). Heute: Abgeordnete entscheiden (repräsentativ).
+- Erklärung: In Athen stimmten die Bürger selbst ab (direkt). Heute entscheiden Abgeordnete (repräsentativ).
 - Link: [../?via=tutor#direkt](../?via=tutor#direkt)
 
 ### Aufgabe gleich
@@ -104,13 +118,13 @@ Athen damals und Deutschland heute:
 - Aufgabe: Was haben die Demokratie in Athen und unsere gemeinsam? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Volk wählt oder entscheidet mit. – Das ist der Kern.
-  - ✓ Mehrere Einrichtungen kontrollieren sich gegenseitig. – Athen: Volksversammlung, Rat, Gerichte. Heute: Bundestag, Regierung, Gericht.
   - ✗ Frauen dürfen wählen und Ämter übernehmen. – Das gilt nur heute. In Athen durften Frauen nicht abstimmen.
+  - ✓ Das Volk wählt oder entscheidet mit. – Das ist der Kern.
   - ✗ Die Bürger entscheiden alles selbst, ohne Abgeordnete. – Das war nur in Athen so.
+  - ✓ Die Macht einzelner Einrichtungen wird kontrolliert. – Athen: Volksversammlung und Gerichte kontrollierten die Strategen. Heute: Das Verfassungsgericht kontrolliert Bundestag und Regierung.
   - ✗ Alle Menschen im Land haben dieselben politischen Rechte. – In Athen nicht, und heute dürfen zum Beispiel Ausländer nicht wählen.
-- Lösung: Das Volk wählt oder entscheidet mit.; Mehrere Einrichtungen kontrollieren sich gegenseitig.
-- Erklärung: Gleich ist die Idee und die Kontrolle der Macht, anders sind die Regeln.
+- Lösung: Das Volk wählt oder entscheidet mit.; Die Macht einzelner Einrichtungen wird kontrolliert.
+- Erklärung: Gleich sind zwei Ideen: Das Volk bestimmt mit, und die Macht wird kontrolliert. Die Regeln dafür sind anders.
 - Link: [../?via=tutor#gleich](../?via=tutor#gleich)
 
 ### Aufgabe antwort-kap2
@@ -118,12 +132,12 @@ Athen damals und Deutschland heute:
 - Aufgabe: Leitfrage: Wer durfte in Athen mitbestimmen, und was ist heute anders? Welche Antwort ist begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und über Abgeordnete. – Sie nennt, wer mitbestimmte, und was heute anders ist.
-  - ✗ In Athen alle Menschen der Stadt, heute nur wohlhabende Männer, aber ohne Abgeordnete. – Das stimmt für beide Zeiten nicht.
-  - ✗ In Athen nur die Adligen, heute alle Menschen im Land ohne jede Altersgrenze. – Die Bürger bestimmten mit, nicht nur Adlige.
-  - ✗ In Athen entschied ein Herrscher, heute das Los über alle Ämter. – Es gab keinen Herrscher in Athen, und heute wählt man.
-- Lösung: In Athen nur erwachsene Bürger, heute alle Staatsbürgerinnen und Staatsbürger ab 18, und über Abgeordnete.
-- Erklärung: Eine begründete Antwort vergleicht und nennt, wer mitbestimmen durfte.
+  - ✗ In Athen stimmten alle Menschen der Stadt ab. Heute wählen nur wohlhabende Männer Abgeordnete, die entscheiden. – Das stimmt für beide Zeiten nicht.
+  - ✗ In Athen stimmten nur die Adligen ab. Heute wählen alle Menschen im Land ohne Altersgrenze Abgeordnete. – Die Bürger bestimmten mit, nicht nur Adlige.
+  - ✓ In Athen stimmten nur erwachsene Bürger ab. Heute wählen alle Staatsbürger ab 18 Abgeordnete, die entscheiden. – Sie nennt, wer mitbestimmte, und was heute anders ist.
+  - ✗ In Athen entschied ein Herrscher für alle. Heute bestimmt das Los unter allen Staatsbürgern, wer entscheidet. – Es gab keinen Herrscher in Athen, und heute wählt man.
+- Lösung: In Athen stimmten nur erwachsene Bürger ab. Heute wählen alle Staatsbürger ab 18 Abgeordnete, die entscheiden.
+- Erklärung: Eine begründete Antwort vergleicht beide Zeiten und nennt, wer mitbestimmen darf.
 - Link: [../?via=tutor#antwort-kap2](../?via=tutor#antwort-kap2)
 
 ### Aufgabe belege-kap2
@@ -132,10 +146,22 @@ Athen damals und Deutschland heute:
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Frauen durften in der Volksversammlung nicht abstimmen. – Das belegen die Quellen.
-  - ✓ Metöken lebten dauerhaft in Athen, hatten aber keine Stimme. – Auch sie waren ausgeschlossen.
-  - ✓ Nur etwa jeder Zehnte Mensch in Attika war stimmberechtigt. – Das ist eine grobe Schätzung.
   - ✗ Die Volksversammlung tagte etwa 40-mal im Jahr. – Das sagt nichts darüber, wer abstimmen durfte.
+  - ✓ Metöken lebten dauerhaft in Athen, hatten aber keine Stimme. – Auch sie waren ausgeschlossen.
   - ✗ Viele Ämter wurden per Los an Bürger vergeben. – Das betrifft die Bürger, nicht die Ausgeschlossenen.
-- Lösung: Frauen durften in der Volksversammlung nicht abstimmen.; Metöken lebten dauerhaft in Athen, hatten aber keine Stimme.; Nur etwa jeder Zehnte Mensch in Attika war stimmberechtigt.
-- Erklärung: Belege nennen, wer ausgeschlossen war und wie groß die Gruppe der Bürger war.
+  - ✓ Nur etwa jeder zehnte Mensch in Attika war stimmberechtigt. – Das ist eine grobe Schätzung.
+- Lösung: Frauen durften in der Volksversammlung nicht abstimmen.; Metöken lebten dauerhaft in Athen, hatten aber keine Stimme.; Nur etwa jeder zehnte Mensch in Attika war stimmberechtigt.
+- Erklärung: Ein guter Beleg zeigt, wer ausgeschlossen war oder wie klein die Gruppe der Bürger war.
 - Link: [../?via=tutor#belege-kap2](../?via=tutor#belege-kap2)
+
+### Aufgabe ruderer-lage
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in Athen nach dem Sieg bei Salamis war und was die ärmeren Bürger dazu brachte, mehr Mitsprache zu fordern.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Lage: Die Flotte hatte die Perser besiegt, und Athen wurde die führende Seemacht. Quelle: [/demokratie-athen/perserkriege/#lernen](../../../demokratie-athen/perserkriege/#lernen)
+  - P2 (Inhalt) Die Gründe: Ärmere Bürger hatten gerudert und geholfen, Athen zu retten. Quelle: [/demokratie-athen/perserkriege/#lernen](../../../demokratie-athen/perserkriege/#lernen)
+  - P3 (Form) Die Gründe sind mit „weil“ oder „deshalb“ verbunden.
+- Musterantwort: Athens Flotte hatte die Perser bei Salamis besiegt. Athen wurde danach die führende Seemacht und brauchte seine Schiffe. Auf den Schiffen ruderten Tausende ärmere Bürger. Ohne sie fuhr kein Schiff, und sie hatten geholfen, Athen zu retten. Deshalb wollten sie auch mitbestimmen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#ruderer-lage](../?via=tutor#ruderer-lage)

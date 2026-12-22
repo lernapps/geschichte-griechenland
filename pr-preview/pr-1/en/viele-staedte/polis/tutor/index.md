@@ -45,27 +45,33 @@ Why Greece had many independent city-states, and what a polis is.
 
 **Guiding question of the chapter: What held the Greeks together although they lived in many cities of their own?**
 
-On this page you learn: Why did Greece have many small city-states, and what belongs to a polis? You already know that the Greeks live in ancient times. Now you look at the landscape.
+On this page you learn: Why were there so many small city-states in Greece? And what belonged to a polis? You already know that the Greeks lived in ancient times. Now you look at their landscape, because it explains a lot.
+
+Which cities governed themselves about 700 BC? The map shows this.
 
 Interactive: Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia), Argos (Argolis) and Elis with Olympia are areas of their own, separated by mountains and sea.
 
-Look at the map: Greece is made of peninsulas, mountains and many islands. High mountains lie between the valleys. Anyone who wants to go from one valley to the next walks a long way or goes by ship. There is no big road through the whole country.
+The map shows: Greece is made of peninsulas, mountains and many islands. High mountains separated the valleys. Anyone who wanted to go from one valley to the next had to walk a long way or go by ship. There was no big road through the whole country.
 
 ### What a polis is
 
-So many small communities grew up. Each had a city in the middle and land around it. The Greeks call such a city with its land a **polis**. The plural is **poleis**. Each polis makes its own laws, has its own army and often its own coins. We speak of **city-states**.
+That is why people lived in many small communities. Each had a city in the middle and land around it, the countryside. The Greeks called such a city with its countryside a **polis**, in the plural **poleis**.
 
-- **Polis**: A polis is a city-state: a city with the land around it that governs itself. The plural is poleis.
+Each polis decided its own affairs. It made its own laws, had its own army and often its own coins. That is why we also call the poleis **city-states**.
 
-- **Acropolis**: The acropolis is the hill fort of a polis. Temples stand on top.
+- **Polis**: A polis was a city-state: a city with its countryside that governed itself. The plural is poleis.
 
-- **Agora**: The agora is the market square of a polis. People shop there, meet and talk about politics.
+- **Acropolis**: The acropolis was the hill fort of a polis. Temples stood on top.
 
-Picture: Drawing of a polis. Top left (A) a hill with a temple, the acropolis. In the middle (B) a square with colonnades, the agora. A thick wall (C) runs round the town on the right. Outside the wall lie green fields (D). On the right by the sea is a harbour with two ships (E). Caption: A polis: a city with hill fort, market, wall, harbour and land around it. This is a modern drawing, not a source. Labels: A Acropolis, B Agora, C City wall, D Fields in the countryside, E Harbour
+- **Agora**: The agora was the market square of a polis. People shopped there, met and talked about politics.
+
+Which parts belonged to a polis? The drawing shows this.
+
+Picture: Drawing of a polis. Top left (A) a hill with a temple, the acropolis. In the middle (B) a square with colonnades, the agora. A thick wall (C) runs round the town on the right. Outside the wall lie green fields (D). On the right by the sea is a harbour with two ships (E). Caption: A polis: a city with hill fort, market square, wall, harbour and countryside. This is a modern drawing, not a source. Labels: A Acropolis, B Agora, C City wall, D Fields in the countryside, E Harbour
 
 **Remember: Remember**
 
-A polis is **more than the town**: the fields and villages around it belong to it too. And Greece was **not** one country with one government.
+A polis was **more than the town**: the fields and villages around it belonged to it too. And at that time Greece was **not** one country with one government.
 
 ### Practice
 
@@ -79,15 +85,15 @@ A polis is **more than the town**: the fields and villages around it belong to i
 
 ### Exercise warum-viele
 
-- Task: About 700 BC a traveller says that Greece has hundreds of independent cities. How do you best explain this?
+- Task: About 700 BC a traveller says that Greece has hundreds of cities that govern themselves. How do you best explain this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Mountains and sea separated the valleys, so each community ran its own affairs. – Right: routes were long, so each community stayed on its own.
   - ✗ A powerful king had divided the land into many cities for administration. – There was no king over the whole of Greece.
   - ✗ The Greeks were quarrelsome and did not want any common faith. – They had gods in common. The reason lies in the landscape.
+  - ✓ Mountains and sea separated the valleys, so each community ran its own affairs. – Right: routes were long, so each community stayed on its own.
   - ✗ Foreign conquerors had gradually divided the land into city territories. – The poleis grew from within, not through conquerors.
 - Solution: Mountains and sea separated the valleys, so each community ran its own affairs.
-- Explanation: The landscape separated the valleys. So the communities stayed small and independent.
+- Explanation: Mountains and sea separated the valleys. That is why the communities stayed small and independent.
 - Link: [../?via=tutor#warum-viele](../?via=tutor#warum-viele)
 
 ### Exercise teile-polis
@@ -103,19 +109,19 @@ A polis is **more than the town**: the fields and villages around it belong to i
 - Task: An Athenian and a Spartan meet about 700 BC. They speak the same language and pray to the same gods. Conclusion: they live in the same state.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Language and gods linked them, but Athens and Sparta were two poleis with laws and armies of their own.
+- Explanation: Language and gods linked the two. Still, Athens and Sparta were two poleis with laws and armies of their own.
 - Link: [../?via=tutor#ein-staat](../?via=tutor#ein-staat)
 
 ### Exercise gehoert-polis
 
-- Task: What belongs to a polis? Choose everything that is true.
+- Task: What belonged to a polis? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The town with hill fort and market square – The centre of the polis.
-  - ✓ The villages and fields around the town – The countryside belongs to the polis too.
-  - ✓ Its own laws and its own army – Each polis arranged this itself.
   - ✗ A common army of all Greeks – There was no such army. Armies belonged to the single poleis.
+  - ✓ The town with hill fort and market square – It was the centre of the polis.
   - ✗ Only the city wall and what lies inside – The polis also included the land outside.
+  - ✓ The villages and fields around the town – The countryside belonged to the polis too.
+  - ✓ Its own laws and its own army – Each polis arranged this itself.
 - Solution: The town with hill fort and market square; The villages and fields around the town; Its own laws and its own army
-- Explanation: A polis is a town and its land with its own laws and its own army.
+- Explanation: A polis was a city with its countryside. It had its own laws and its own army.
 - Link: [../?via=tutor#gehoert-polis](../?via=tutor#gehoert-polis)

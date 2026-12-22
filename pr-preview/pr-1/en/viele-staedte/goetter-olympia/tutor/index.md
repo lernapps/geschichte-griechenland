@@ -43,11 +43,15 @@ What the Greeks believed and what role the Olympic Games played for them.
 
 ### Start
 
-On this page you learn: What did the Greeks have in common although they lived in many poleis? First a source. An Athenian says what makes people Greek.
+On this page you learn: What did the Greeks have in common although they lived in many poleis? You already know that each polis governed itself. The poleis often even fought wars against each other. Still, their people felt that they were Greeks.
+
+What made Greeks Greek? This is what the source is about. The situation: the Persians, a powerful people in the east, had attacked Greece. You learn more about this on the page about the Persian Wars. Sparta feared that Athens might join the Persians. The Athenians answered that they would not do this. One reason: they were Greeks, like the Spartans.
 
 > Being Greek means: having the same blood and the same language, shared sanctuaries and sacrifices, and the same customs.
 >
-> – Herodotus, Histories 8.144, free translation, um 430 BC
+> – Herodotus, Histories 8.144, free translation, about 430 BC
+
+Who reports this speech, and was it really given like this? The source card shows this. The source uses some special words. "The same blood" means: everyone comes from the same ancestors. Sanctuaries are holy places. Sacrifices are gifts to the gods. Customs are habits that people share.
 
 Source card for Herodotus:
 - What? | A speech of the Athenians that Herodotus reports
@@ -59,23 +63,37 @@ Source card for Herodotus:
 
 ### Gods, myths and games
 
-The Greeks worshipped many gods in common; besides, each polis had cults of its own. The most important ones lived, so people believed, on Mount Olympus: **Zeus** was lord of the sky, **Hera** his wife, **Athena** goddess of wisdom, **Poseidon** god of the sea, **Apollo** god of light and music, **Artemis** goddess of hunting, **Demeter** goddess of the harvest. **Myths** told of the gods. These are old stories that explain how the world is. The poet **Homer** told of heroes and gods.
+The Greeks worshipped many gods. All Greeks knew the most important gods, and each polis also had customs of its own. The Greeks believed that the most important gods lived on Mount Olympus:
 
-Many poleis had a protecting goddess or god: Athens, for example, had Athena. And there were places for everyone, such as **Delphi**: people from all over Greece asked the oracle there.
+- **Zeus**, lord of the sky
+- **Hera**, his wife
+- **Athena**, goddess of wisdom
+- **Poseidon**, god of the sea
+- **Apollo**, god of light and music
+- **Artemis**, goddess of hunting
+- **Demeter**, goddess of the harvest
+
+**Myths** told of the gods. These are old stories that explain how the world is. The stories of the poet **Homer** about heroes and gods are famous.
+
+Many poleis had a protecting goddess or god: Athens, for example, had Athena. But there were also holy places for all Greeks, such as **Delphi**. People from all over Greece came there because they wanted to hear the advice of the gods from the oracle.
 
 - **Myth**: A myth is an old story of gods and heroes that explains how the world is.
 
 - **Oracle**: An oracle is a holy place where people ask the gods for advice, and the answer they get.
 
-Every four years Greeks met at **Olympia** for the Olympic Games. They honoured Zeus. According to tradition they began in 776 BC. During the games wars stopped: a holy peace applied. Free men who spoke Greek could take part. Winners received a wreath of olive branches.
+Every four years Greeks met at **Olympia** for the Olympic Games. With the games they honoured Zeus. According to tradition they were first held in 776 BC.
+
+During the games a holy peace applied: wars stopped so that athletes and spectators could travel safely. Only free men who spoke Greek could take part. Winners received a wreath of olive branches. A victory brought the athlete and his polis great fame.
+
+How were the games at Olympia different from the Olympic Games today? The table shows this.
 
 Olympia then and now:
 - Question | Then | Today
-- Who takes part? | Free men who speak Greek | Women and men from almost all countries of the world
+- Who takes part? | Free men who spoke Greek | Women and men from almost all countries of the world
 - Where? | Always at Olympia | In a different city each time
 - What for? | To honour Zeus | Sport and competition between countries
-- Prize? | A wreath of olive branches | Medals
-- Before the games? | Holy peace in Greece | A peace is called for, but wars often go on
+- Prize? | An olive wreath | Medals
+- War? | Holy peace during the games | A peace is called for, but wars often go on
 
 ### Practice
 
@@ -91,7 +109,7 @@ Olympia then and now:
 
 - Task: Match: what was the god or goddess responsible for?
 - Answer format: match each item on the left with one on the right
-- Solution: Zeus – Sky and thunder, lord of the gods; Athena – Wisdom, protecting goddess of Athens; Poseidon – The sea; Apollo – Light, music and the oracle of Delphi
+- Solution: Zeus – The sky; Athena – Wisdom and the protection of Athens; Poseidon – The sea; Apollo – Light and music
 - Explanation: Each deity had a field of its own. All Greeks knew them.
 - Link: [../?via=tutor#goetter](../?via=tutor#goetter)
 
@@ -100,8 +118,8 @@ Olympia then and now:
 - Task: Herodotus has the Athenians say that Greeks are linked by language, sanctuaries and customs. Which event shows this best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Poleis that otherwise fought wars sent athletes to the games at Olympia. – Shared gods and festivals linked even enemies.
   - ✗ All poleis jointly chose one ruler over the whole of Greece. – There was no common ruler.
+  - ✓ Poleis that otherwise fought wars sent athletes to the games at Olympia. – Shared gods and festivals linked even enemies.
   - ✗ Athens and Sparta merged their cities into one single polis. – Each polis stayed independent.
   - ✗ The poleis introduced uniform laws and a common army. – Laws and armies stayed separate.
 - Solution: Poleis that otherwise fought wars sent athletes to the games at Olympia.

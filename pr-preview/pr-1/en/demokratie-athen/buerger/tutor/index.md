@@ -43,33 +43,33 @@ Who could have a say in Athens and who could not: citizens, women, foreigners an
 
 ### Start
 
-On this page you learn: Who could have a say in Athens, and who could not? You are on the agora again. Four people stand there. All four are **invented**, based on what we know from sources. Ask yourself about each one: may he or she vote in the assembly?
+On this page you learn: Who could have a say in Athens, and who could not? You already know the assembly.
 
-Picture: Drawing of the agora of Athens with a long colonnade in the background and four people in front, from left to right: a man in a white cloak (1), a woman in a red dress with a water jug (2), a man with a travelling hat and green clothes (3) and a man in plain grey clothes carrying a load (4). Caption: The agora of Athens. A modern drawing, not a source. Labels: 1 Demetrios, citizen (invented), 2 Melitta, wife of a citizen (invented), 3 Xenon, metic (invented), 4 Manes, slave (invented)
+You are on the agora again. Four people stand in front of you. All four are **invented**, but they fit what we know from sources.
 
-**Demetrios** (citizen, invented): "I am a potter. My father was an Athenian, and my mother too. I go to the assembly."
+The drawing helps with this question: which of them may vote in the assembly?
+
+Picture: Drawing of the agora of Athens with a long colonnade in the background and four people in front, from left to right: a man in a white cloak (1), a woman in a red dress with a water jug (2), a man with a travelling hat and green clothes (3) and a man in plain grey clothes carrying a load (4). Caption: The agora of Athens, drawn by us. It is not a source. Labels: 1 Demetrios, citizen (invented), 2 Melitta, wife of a citizen (invented), 3 Xenon, metic (invented), 4 Manes, slave (invented)
+
+**Demetrios** (citizen, invented): "I am a potter. My father was an Athenian, and my mother too. That is why I go to the assembly."
 
 **Melitta** (wife of a citizen, invented): "I run the household and go to the festivals of the goddess. I may not go to the assembly."
 
-**Xenon** (metic, invented): "I come from Miletus and have lived here for years. I pay a tax and fight in the army. I may not vote."
+**Xenon** (metic, invented): "I come from Miletus and have lived here for years. I pay a tax and fight in the army. Still, I may not vote."
 
-**Manes** (slave, invented): "I belong to my master. I work in his workshop. You must ask him."
+**Manes** (slave, invented): "I belong to my master and work in his workshop. Ask him about me."
 
 ### Who belonged?
 
-**Citizens** were adult men whose parents were both Athenians. Only they voted. According to rough estimates this was only about one in ten of the people in Attica.
+**Citizens** were adult men whose father and mother were Athenians. Only they voted. According to rough estimates this was only about one in ten of the people in Attica, the land around Athens.
 
-**Women** from citizen families counted as citizens, but they had no political rights. They ran the household and had tasks at festivals.
+**Women** from citizen families counted as citizens. Still, they had no political rights, because politics was seen as men's business. The women ran the household and had tasks at festivals.
 
-**Metics** were foreigners who lived in Athens as free people. They paid a tax and served in the army, but could not vote or buy land.
+**Metics** were free foreigners who lived in Athens, often to work or trade there. They paid a tax and served in the army. Because they were not Athenians, they could neither vote nor buy land.
 
-**Slaves** belonged to an owner like a thing. They worked in houses, workshops and mines. They had almost no rights.
+**Slaves** belonged to an owner like a thing. They had to work in houses, workshops and mines. They had almost no rights.
 
-- **Citizen**: In Athens a citizen is an adult man whose parents are both Athenians. Only citizens could vote.
-
-- **Metic**: A metic is a free foreigner living in Athens. He pays taxes but may not vote.
-
-- **Non-citizen**: Non-citizens are all without political rights: women, metics and slaves. Women from citizen families still counted as citizens.
+The table answers two questions: who could vote, and who served in the army? Compare the metics with the citizens.
 
 Who could do what?:
 - Group | Vote | In the army
@@ -77,6 +77,10 @@ Who could do what?:
 - Women | no | no
 - Metics | no | yes
 - Slaves | no | no
+
+- **Citizen**: In Athens a citizen was an adult man whose father and mother were Athenians. Only citizens could vote.
+
+- **Metic**: A metic was a free foreigner living in Athens. He paid taxes but could not vote.
 
 ### Practice
 
@@ -93,7 +97,7 @@ Who could do what?:
 - Task: Match: which group does the person belong to?
 - Answer format: match each item on the left with one on the right
 - Solution: A man from Miletus who has lived in Athens for years and pays taxes – Metic; A potter whose parents are both Athenians – Citizen; A woman from an Athenian family who runs the household – Woman from a citizen family; A person who belongs to his master and works in the mine – Slave
-- Explanation: The group decides the rights.
+- Explanation: The group a person belonged to decided their rights.
 - Link: [../?via=tutor#gruppen](../?via=tutor#gruppen)
 
 ### Exercise nicht-abstimmen
@@ -102,11 +106,11 @@ Who could do what?:
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Women – Women had no political rights.
+  - ✗ Citizens – Citizens could vote.
   - ✓ Metics – Foreigners could not vote even after living there for long.
   - ✓ Slaves – They had almost no rights.
-  - ✗ Citizens – Citizens could vote.
 - Solution: Women; Metics; Slaves
-- Explanation: Only adult citizens voted.
+- Explanation: Only adult citizens could vote.
 - Link: [../?via=tutor#nicht-abstimmen](../?via=tutor#nicht-abstimmen)
 
 ### Exercise zehn
@@ -114,7 +118,7 @@ Who could do what?:
 - Task: In Attica about 300,000 people lived about 430 BC according to rough estimates, of whom about 30,000 were citizens. About how many out of 100 people could vote?
 - Answer format: type a number (out of 100)
 - Solution: 10 out of 100
-- Explanation: 30,000 out of 300,000 is 10 out of 100. Women, metics and slaves are missing.
+- Explanation: 30,000 out of 300,000 is 10 out of 100. Women, metics and slaves are not among these citizens.
 - Typical mistakes and what the app says:
   - 90: Those are the ones who could not vote. The question asks for the small group of citizens.
   - 1: You divided by 3,000,000. Work out 30,000 : 300,000 times 100.
@@ -125,10 +129,10 @@ Who could do what?:
 - Task: A child says: "Athens was a democracy because the people had a say." What is a reasoned judgement?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Yes, but only for citizens: women, metics and slaves had no say. – The judgement names who had a say and who did not.
   - ✗ Yes, because in Athens every adult could vote in the assembly. – Many adults could not vote.
+  - ✓ Yes, but only for citizens: women, metics and slaves had no say. – The judgement names who had a say and who did not.
   - ✗ No, because offices were filled by lot and not elected. – The lot gave all citizens equal chances. It does not make Athens undemocratic.
   - ✗ No, because the generals decided everything alone without the citizens. – The assembly decided.
 - Solution: Yes, but only for citizens: women, metics and slaves had no say.
-- Explanation: The judgement names who could have a say and who could not.
+- Explanation: A reasoned judgement says who could have a say and who could not.
 - Link: [../?via=tutor#urteil-demokratie](../?via=tutor#urteil-demokratie)

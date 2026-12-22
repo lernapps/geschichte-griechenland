@@ -43,11 +43,15 @@ Woran die Griechen glaubten und welche Rolle die Olympischen Spiele für sie spi
 
 ### Einstieg
 
-Auf dieser Seite lernst du: Was hatten die Griechen gemeinsam, obwohl sie in vielen Poleis lebten? Zuerst eine Quelle. Ein Athener sagt, was Griechen ausmacht.
+Auf dieser Seite lernst du: Was hatten die Griechen gemeinsam, obwohl sie in vielen Poleis lebten? Du weißt schon, dass jede Polis sich selbst regierte. Oft führten die Poleis sogar Krieg gegeneinander. Trotzdem fühlten sich ihre Bewohner als Griechen.
+
+Was machte Griechen zu Griechen? Darum geht es in der Quelle. Die Lage: Die Perser, ein mächtiges Volk im Osten, hatten Griechenland angegriffen. Mehr darüber erfährst du auf der Seite über die Perserkriege. Sparta fürchtete, Athen könnte sich mit den Persern verbünden. Die Athener antworteten, dass sie das nicht tun. Ein Grund: Sie waren Griechen wie die Spartaner.
 
 > Griechisch sein, das heißt: dasselbe Blut und dieselbe Sprache haben, gemeinsame Heiligtümer und Opfer und gleiche Sitten.
 >
-> – Herodot, Historien 8,144, freie Übersetzung, um 430 v. Chr.
+> – Herodot, Historien 8,144, freie Übersetzung, um 430 v. Chr
+
+Wer berichtet diese Rede, und wurde sie wirklich so gehalten? Das zeigt das Quellenkärtchen. Die Quelle benutzt einige besondere Wörter. „Dasselbe Blut“ heißt: Alle stammen von gemeinsamen Vorfahren ab. Heiligtümer sind heilige Orte. Opfer sind Gaben an die Götter. Sitten sind Gewohnheiten und Bräuche.
 
 Quellenkärtchen zu Herodot:
 - Was? | Eine Rede der Athener, die Herodot wiedergibt
@@ -59,23 +63,37 @@ Quellenkärtchen zu Herodot:
 
 ### Götter, Mythen und Spiele
 
-Die Griechen verehrten viele gemeinsame Götter; daneben hatte jede Polis eigene Kulte. Die wichtigsten wohnten nach dem Glauben auf dem Berg Olymp: **Zeus** war der Herr des Himmels, **Hera** seine Frau, **Athene** die Göttin der Weisheit, **Poseidon** der Gott des Meeres, **Apollon** der Gott des Lichts und der Musik, **Artemis** die Göttin der Jagd, **Demeter** die Göttin der Ernte. Von den Göttern erzählten **Mythen**. Das sind alte Geschichten, die erklären, wie die Welt ist. Der Dichter **Homer** erzählte von Helden und Göttern.
+Die Griechen verehrten viele Götter. Die wichtigsten Götter kannten alle Griechen, daneben hatte jede Polis eigene Bräuche. Nach dem Glauben der Griechen wohnten die wichtigsten Götter auf dem Berg Olymp:
 
-Viele Poleis hatten ihre Schutzgöttin oder ihren Schutzgott: Athen zum Beispiel Athene. Und es gab Orte für alle, etwa **Delphi**: Dort befragten Menschen aus ganz Griechenland das Orakel.
+- **Zeus**, der Herr des Himmels
+- **Hera**, seine Frau
+- **Athene**, die Göttin der Weisheit
+- **Poseidon**, der Gott des Meeres
+- **Apollon**, der Gott des Lichts und der Musik
+- **Artemis**, die Göttin der Jagd
+- **Demeter**, die Göttin der Ernte
+
+Von den Göttern erzählten **Mythen**. Das sind alte Geschichten, die erklären, wie die Welt ist. Berühmt sind die Geschichten des Dichters **Homer** über Helden und Götter.
+
+Viele Poleis hatten eine Schutzgöttin oder einen Schutzgott, Athen zum Beispiel Athene. Es gab aber auch heilige Orte für alle Griechen, etwa **Delphi**. Dorthin kamen Menschen aus ganz Griechenland, weil sie vom Orakel den Rat der Götter hören wollten.
 
 - **Mythos**: Ein Mythos ist eine alte Erzählung von Göttern und Helden, die erklärt, wie die Welt ist.
 
 - **Orakel**: Ein Orakel ist ein heiliger Ort, an dem Menschen die Götter um Rat fragen, und die Antwort, die sie bekommen.
 
-Alle vier Jahre trafen sich Griechen in **Olympia** zu den Olympischen Spielen. Sie ehrten Zeus. Nach der Überlieferung begannen sie im Jahr 776 v. Chr. Während der Spiele ruhten Kriege: Es galt ein heiliger Friede. Teilnehmen durften freie Männer, die Griechisch sprachen. Sieger bekamen einen Kranz aus Olivenzweigen.
+Alle vier Jahre trafen sich Griechen in **Olympia** zu den Olympischen Spielen. Mit den Spielen ehrten sie Zeus. Nach der Überlieferung fanden sie 776 v. Chr. zum ersten Mal statt.
+
+Während der Spiele galt ein heiliger Friede: Die Kriege ruhten, damit Sportler und Zuschauer sicher reisen konnten. Mitmachen durften nur freie Männer, die Griechisch sprachen. Wer siegte, bekam einen Kranz aus Olivenzweigen. Der Sieg brachte dem Sportler und seiner Polis großen Ruhm.
+
+Was war bei den Spielen in Olympia anders als bei den Olympischen Spielen heute? Das zeigt die Tabelle.
 
 Olympia damals und heute:
 - Frage | Damals | Heute
-- Wer macht mit? | Freie Männer, die Griechisch sprechen | Frauen und Männer aus fast allen Ländern der Welt
+- Wer macht mit? | Freie Männer, die Griechisch sprachen | Frauen und Männer aus fast allen Ländern der Welt
 - Wo? | Immer in Olympia | Jedes Mal in einer anderen Stadt
 - Wofür? | Zur Ehre von Zeus | Sport und Wettkampf der Länder
-- Preis? | Ein Kranz aus Olivenzweigen | Medaillen
-- Vor dem Spiel? | Heiliger Friede in Griechenland | Der Olympische Friede wird gefordert, aber Kriege gehen oft weiter
+- Preis? | Ein Olivenkranz | Medaillen
+- Krieg? | Heiliger Friede während der Spiele | Es wird zum Frieden aufgerufen, aber Kriege gehen oft weiter
 
 ### Übung
 
@@ -91,7 +109,7 @@ Olympia damals und heute:
 
 - Aufgabe: Ordne zu: Wofür war der Gott oder die Göttin zuständig?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Zeus – Himmel und Gewitter, Herr der Götter; Athene – Weisheit, Schutzgöttin Athens; Poseidon – Das Meer; Apollon – Licht, Musik und das Orakel von Delphi
+- Lösung: Zeus – Der Himmel; Athene – Die Weisheit und der Schutz Athens; Poseidon – Das Meer; Apollon – Das Licht und die Musik
 - Erklärung: Jede Gottheit hatte ihr Gebiet. Alle Griechen kannten sie.
 - Link: [../?via=tutor#goetter](../?via=tutor#goetter)
 
@@ -100,8 +118,8 @@ Olympia damals und heute:
 - Aufgabe: Herodot lässt die Athener sagen, Griechen verbänden gemeinsame Sprache, Heiligtümer und Sitten. Welches Ereignis zeigt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Poleis, die sonst Krieg führten, schickten Sportler zu den Spielen in Olympia. – Gemeinsame Götter und Feste verbanden auch Feinde.
   - ✗ Alle Poleis wählten gemeinsam einen Herrscher über ganz Griechenland. – Einen gemeinsamen Herrscher gab es nicht.
+  - ✓ Poleis, die sonst Krieg führten, schickten Sportler zu den Spielen in Olympia. – Gemeinsame Götter und Feste verbanden auch Feinde.
   - ✗ Athen und Sparta schlossen ihre Städte zu einer einzigen Polis zusammen. – Jede Polis blieb selbstständig.
   - ✗ Die Poleis führten einheitliche Gesetze und ein gemeinsames Heer ein. – Gesetze und Heere blieben getrennt.
 - Lösung: Poleis, die sonst Krieg führten, schickten Sportler zu den Spielen in Olympia.

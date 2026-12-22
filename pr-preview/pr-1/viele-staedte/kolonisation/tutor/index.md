@@ -43,19 +43,23 @@ Warum Griechen Kolonien rund um das Mittelmeer gründeten.
 
 ### Einstieg
 
-Auf dieser Seite lernst du: Warum zogen Griechen übers Meer und gründeten neue Städte? Die Karte zeigt zwei Stände. Schalte um und achte auf die dicken Ränder: Sie zeigen, was neu dazukommt.
+Auf dieser Seite lernst du: Warum fuhren Griechen übers Meer und gründeten neue Städte? Du weißt schon, dass die Griechen in vielen Poleis zwischen Bergen und Meer lebten.
 
-Interaktiv: Karte des Mittelmeers. Um 750 v. Chr. leben Griechen im Mutterland und in Ionien. Um 550 v. Chr. kommen Süditalien und Sizilien, Massalia in Südfrankreich, Kyrene in Libyen und die Küste des Schwarzen Meeres dazu.
+Wo lebten die Griechen zuerst, und wo kamen sie später dazu? Das zeigt die Karte mit zwei Ständen. Um 750 v. Chr. lebten sie in Griechenland und in Ionien an der Küste gegenüber. Schalte um und achte auf die dicken Ränder: Sie zeigen, was neu dazukam.
+
+Interaktiv: Karte des Mittelmeers. Um 750 v. Chr. leben Griechen in Griechenland und in Ionien. Um 550 v. Chr. kommen Süditalien und Sizilien, Massalia in Südfrankreich, Kyrene in Libyen und die Küste des Schwarzen Meeres dazu.
 
 ### Warum Kolonien?
 
-Eine **Kolonie** ist eine neue Stadt, die Griechen weit weg von zu Hause gründen. Sie ist meist eine eigene Polis. Die Stadt, aus der die Siedler kommen, heißt **Mutterstadt**. Eine Kolonie gehört der Mutterstadt nicht, aber beide bleiben verbunden.
+Die Griechen gründeten viele neue Städte weit weg von zu Hause. Eine solche Stadt heißt **Kolonie**. Die Stadt, aus der die Siedler kamen, heißt **Mutterstadt**.
 
-Es gab drei große Gründe:
+Eine Kolonie war meist eine eigene Polis. Sie gehörte der Mutterstadt also nicht. Trotzdem blieben beide verbunden.
 
-- **Zu wenig Land:** In den engen Tälern wuchs die Bevölkerung, aber es gab nicht genug Felder für alle.
-- **Handel:** Händler suchten Metalle, Getreide und gute Häfen.
-- **Streit:** Wer zu Hause verlor, zog manchmal fort und gründete anderswo neu.
+Warum verließen Menschen ihre Heimat? Es gab drei große Gründe:
+
+- **Zu wenig Land:** In den engen Tälern lebten immer mehr Menschen, aber die Felder reichten nicht für alle. Deshalb suchten manche anderswo Land.
+- **Handel:** Händler wollten Metalle und Getreide holen. Dafür brauchten sie gute Häfen.
+- **Streit:** Wer zu Hause einen Streit verlor, ging manchmal fort und fing anderswo neu an.
 
 - **Kolonie**: Eine Kolonie ist eine neue Stadt, die Siedler weit weg von ihrer Heimat gründen.
 
@@ -63,19 +67,23 @@ Es gab drei große Gründe:
 
 **Merke: Damals und heute**
 
-Auch heute verlassen Menschen ihre Heimat, weil Arbeit oder Land fehlen oder weil sie Streit haben. Ein Unterschied: Die griechischen Siedler gründeten eigene Städte, sie suchten nicht in fremden Städten Arbeit.
+Auch heute verlassen Menschen ihre Heimat, weil Arbeit oder Land fehlen oder weil sie Streit haben. Ein Unterschied: Die griechischen Siedler zogen nicht in fremde Städte, um dort zu arbeiten: Sie gründeten eigene.
+
+Die Griechen lebten nun weit verstreut an vielen Küsten. Trotzdem nennt der Philosoph Platon ihr Gebiet nur einen kleinen Teil des Meeres, denn die Erde war für ihn noch viel größer. Er beschreibt das mit einem Bild. Er nennt dabei zwei Enden: den Phasis, einen Fluss am Schwarzen Meer, und die Säulen des Herakles, die Meerenge von Gibraltar.
 
 > Wir Griechen, die wir vom Phasis bis zu den Säulen des Herakles wohnen, wohnen nur an einem kleinen Teil des Meeres, wie Ameisen oder Frösche um einen Teich.
 >
-> – Platon, Phaidon (109 a–b), freie Übersetzung, um 360 v. Chr.
+> – Platon, Phaidon (109 a–b), freie Übersetzung, um 360 v. Chr
+
+Wer schrieb diesen Satz, wann und wozu? Das beantwortet das Quellenkärtchen.
 
 Quellenkärtchen zu Platon:
-- Was? | Ein Satz aus einem Gespräch, das Platon aufschrieb. Es ist ein Bild, kein Bericht über Siedlungen.
-- Wer? | Platon, ein Philosoph aus Athen. Er lässt Sokrates sprechen.
+- Was? | Ein Satz aus einem Gespräch, das Platon aufschrieb. Er ist ein Bild, kein Bericht über Siedlungen.
+- Wer? | Platon, ein Philosoph aus Athen. Er lässt den Philosophen Sokrates sprechen.
 - Wann? | um 360 v. Chr.
 - Für wen? | Für Leserinnen und Leser, die Platon kannten
-- Warum? | Er beschreibt, wie weit die Griechen am Meer verstreut wohnten
-- Überrest oder Tradition? | Tradition: eine Handschrift, später abgeschrieben
+- Warum? | Er will zeigen, dass die Erde viel größer ist als das Gebiet der Griechen
+- Überrest oder Tradition? | Tradition: ein Text, den Menschen später immer wieder abgeschrieben haben
 
 ### Übung
 
@@ -89,48 +97,48 @@ Quellenkärtchen zu Platon:
 
 ### Aufgabe gruende
 
-- Aufgabe: Ein Mann aus einer überfüllten Polis erwägt, in eine Kolonie zu ziehen. Welche Gründe passen? Wähle alles, was stimmt.
+- Aufgabe: Ein Mann aus einer überfüllten Polis überlegt, in eine Kolonie zu ziehen. Welche Gründe passen? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Land reicht für alle Familien nicht mehr. – Das war ein Hauptgrund.
-  - ✓ Händler suchen neue Häfen für Metalle und Getreide. – Handel war ein Hauptgrund.
-  - ✓ Seine Gruppe verlor einen Streit und muss gehen. – Verlierer gründeten anderswo neu.
+  - ✓ Das Land reicht nicht mehr für alle Familien. – Das war ein Hauptgrund.
   - ✗ Die Mutterstadt will fremdes Land erobern und beherrschen. – Kolonien waren meist eigene Poleis, nicht Eroberungen der Mutterstadt.
+  - ✓ Händler suchen neue Häfen für Metalle und Getreide. – Handel war ein Hauptgrund.
+  - ✓ Seine Gruppe hat einen Streit verloren und muss gehen. – Wer verloren hatte, fing manchmal anderswo neu an.
   - ✗ Ein Gesetz aller Griechen verlangt, dass jeder fortzieht. – Es gab kein Gesetz für alle Griechen.
-- Lösung: Das Land reicht für alle Familien nicht mehr.; Händler suchen neue Häfen für Metalle und Getreide.; Seine Gruppe verlor einen Streit und muss gehen.
-- Erklärung: Land, Handel und Streit trieben Menschen übers Meer; erobern wollte die Mutterstadt meist nicht.
+- Lösung: Das Land reicht nicht mehr für alle Familien.; Händler suchen neue Häfen für Metalle und Getreide.; Seine Gruppe hat einen Streit verloren und muss gehen.
+- Erklärung: Zu wenig Land, Handel und Streit trieben Menschen übers Meer. Die Mutterstadt wollte dabei meist nichts erobern.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Aufgabe kolonien-zuordnen
 
 - Aufgabe: Ordne zu: Wo lagen diese griechischen Kolonien? Die Karte zeigt das Mittelmeer mit fünf Gebieten, die mit A bis E markiert sind.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: A – Mutterland (Griechenland); B – Süditalien und Sizilien; C – Südfrankreich (Massalia); D – Kyrene (Libyen); E – Schwarzes Meer
-- Erklärung: Die Karte zeigt A im Südosten Europas, B in Süditalien und Sizilien, C in Südfrankreich, D in Libyen und E am Schwarzen Meer.
+- Lösung: A – Griechenland; B – Süditalien und Sizilien; C – Südfrankreich (Massalia); D – Kyrene (Libyen); E – Schwarzes Meer
+- Erklärung: A ist Griechenland im Südosten Europas. B liegt in Süditalien und Sizilien, C in Südfrankreich, D in Libyen und E am Schwarzen Meer.
 - Link: [../?via=tutor#kolonien-zuordnen](../?via=tutor#kolonien-zuordnen)
 
 ### Aufgabe kolonie-gehoert
 
-- Aufgabe: Eine Kolonie, sagen Kinder, gehört der Mutterstadt so wie ein Dorf der Stadt. Was stimmt wirklich?
+- Aufgabe: Kinder sagen: Eine Kolonie gehörte der Mutterstadt so, wie ein Dorf zu einer Stadt gehört. Was stimmt wirklich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Kolonie ist meist eine eigene Polis, die mit der Mutterstadt verbunden bleibt. – Zum Beispiel durch gemeinsame Feste und Götter.
-  - ✗ Die Kolonie muss der Mutterstadt Steuern zahlen und ihre Gesetze befolgen. – Meist gab es eigene Gesetze in der Kolonie.
-  - ✗ Die Kolonie ist nur ein Handelslager, in dem keine Familien wohnen. – Siedler zogen mit Familien und gründeten Städte.
-  - ✗ Die Kolonie wird von einem Statthalter der Mutterstadt regiert. – Meist regierte sich die Kolonie selbst.
-- Lösung: Die Kolonie ist meist eine eigene Polis, die mit der Mutterstadt verbunden bleibt.
+  - ✓ Die Kolonie war meist eine eigene Polis, die mit der Mutterstadt verbunden blieb. – Zum Beispiel durch gemeinsame Feste und Götter.
+  - ✗ Die Kolonie musste der Mutterstadt Steuern zahlen und ihre Gesetze befolgen. – Meist gab es eigene Gesetze in der Kolonie.
+  - ✗ Die Kolonie war nur ein Handelslager, in dem keine Familien wohnten. – Siedler zogen mit Familien und gründeten Städte.
+  - ✗ Die Kolonie wurde von einem Statthalter der Mutterstadt regiert. – Meist regierte sich die Kolonie selbst.
+- Lösung: Die Kolonie war meist eine eigene Polis, die mit der Mutterstadt verbunden blieb.
 - Erklärung: Die Kolonie war meist eine eigene Polis mit Bindungen zur Mutterstadt.
 - Link: [../?via=tutor#kolonie-gehoert](../?via=tutor#kolonie-gehoert)
 
 ### Aufgabe platon
 
-- Aufgabe: Sokrates sagt bei Platon, die Griechen wohnten „wie Ameisen oder Frösche um einen Teich“. Was folgt daraus für die Frage, ob die Griechen ein Land waren?
+- Aufgabe: Bei Platon sagt Sokrates, die Griechen wohnten „wie Ameisen oder Frösche um einen Teich“. Was sagt dieses Bild darüber, ob die Griechen ein einziges Land waren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein. – Das Meer verband, aber es gab viele getrennte Städte.
   - ✗ Sie hatten sich schon zu einem großen Staat rund um das Meer zusammengeschlossen. – Das Bild nennt viele Tiere an einem Teich, nicht einen Staat.
   - ✗ Sie beherrschten das ganze Meer und alle Länder an seinen Küsten. – Der Satz sagt, sie nehmen nur einen kleinen Teil ein.
   - ✗ Sie lebten arm und bedeutungslos, weshalb andere sie verachteten. – Darüber sagt der Satz nichts.
+  - ✓ Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein. – Das Meer verband, aber es gab viele getrennte Städte.
 - Lösung: Sie wohnten in vielen kleinen Gruppen am selben Meer, ohne ein Land zu sein.
-- Erklärung: Das Bild zeigt: viele kleine Gruppen am selben Wasser, nicht ein Staat. Es ist ein Gleichnis, kein Siedlungsbericht.
+- Erklärung: Das Bild zeigt viele kleine Gruppen am selben Wasser, nicht einen Staat. Es ist ein Vergleich, kein Bericht über Siedlungen.
 - Link: [../?via=tutor#platon](../?via=tutor#platon)

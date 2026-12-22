@@ -43,21 +43,27 @@ Wie Alexander ein Weltreich eroberte und wie sich die griechische Kultur ausbrei
 
 ### Einstieg
 
-Auf dieser Seite lernst du: Wie kam die griechische Kultur bis nach Ägypten und Indien? Schalte die Karte durch und achte auf die dicken Ränder.
+Auf dieser Seite lernst du: Wie kam die griechische Kultur bis nach Ägypten und Indien? Dafür lernst du einen König kennen, der ein riesiges Reich eroberte. Du weißt schon, dass jede Polis sich selbst regierte.
+
+Wer herrschte wann über welches Land? Das zeigt die Karte mit drei Ständen. Schalte sie durch und achte auf die dicken Ränder.
 
 Interaktiv: Karte von Griechenland bis Indien in drei Ständen: 336 v. Chr. Makedonien, 323 v. Chr. das Reich Alexanders von Griechenland über Ägypten und Persien bis zum Indus, um 270 v. Chr. die drei Reiche der Antigoniden, Ptolemäer und Seleukiden.
 
 ### Ein König erobert die Welt
 
-Alexander war kein Athener. Er stammte aus **Makedonien**, einem Reich nördlich von Griechenland. 336 v. Chr. wurde er mit 20 Jahren König. Wer sich wehrte, wurde hart bestraft: Die Stadt Theben ließ er zerstören. Er besiegte den Großkönig der Perser bei Issos. Er eroberte Ägypten und gründete dort die Stadt **Alexandria**. Dann siegte er bei Gaugamela. Sein Heer zog weiter bis an den Indus. 323 v. Chr. starb Alexander in Babylon.
+**Ein König aus dem Norden.** Alexander kam nicht aus einer Polis wie Athen. Er stammte aus **Makedonien**, einem Königreich nördlich von Griechenland. Schon sein Vater hatte die griechischen Poleis unter seine Führung gebracht. 336 v. Chr. wurde Alexander mit 20 Jahren König.
 
-Danach stritten seine Feldherren, die Nachfolger. Das Reich zerfiel in große Reiche, zum Beispiel das der **Ptolemäer** in Ägypten und das der **Seleukiden** in Asien. In Makedonien und Griechenland herrschten die **Antigoniden**. Nicht alle Poleis gehörten dazu: Sparta und zwei Bünde von Poleis blieben unabhängig.
+**Theben wehrt sich.** Die Stadt Theben wollte wieder selbst über sich bestimmen. Deshalb wehrte sie sich gegen den jungen König. Alexander ließ die Stadt zerstören, weil er die anderen Poleis abschrecken wollte.
 
-So verbreitete sich die griechische Sprache und Kultur weit über Griechenland hinaus. Das nennt man **Hellenismus**. Griechisch wurde in vielen Ländern die Sprache der Gebildeten. In Alexandria entstand eine berühmte Bibliothek. Dabei mischte sich Griechisches mit Ägyptischem und Persischem.
+**Der Zug gegen die Perser.** Dann zog Alexander gegen das Reich der Perser. Er erklärte, er wolle sich für den früheren Angriff der Perser auf Griechenland rächen. Er wollte aber auch Macht und Ruhm. Bei Issos besiegte er den Großkönig der Perser. Danach eroberte er Ägypten und gründete dort die Stadt **Alexandria**. Bei Gaugamela siegte er erneut. Sein Heer zog weiter bis an den Indus. 323 v. Chr. starb Alexander in Babylon.
+
+**Streit um das Reich.** Alexander hinterließ keinen erwachsenen Erben. Deshalb kämpften seine Feldherren um die Macht, denn jeder wollte möglichst viel für sich. Man nennt sie **Diadochen**, das heißt Nachfolger. Am Ende gab es drei große Reiche: In Ägypten herrschten die **Ptolemäer**, in Asien die **Seleukiden**, in Makedonien und Griechenland die **Antigoniden**. Trotzdem blieben Sparta und zwei Bünde von Poleis unabhängig.
+
+**Griechisches in vielen Ländern.** Die neuen Herrscher sprachen Griechisch. Deshalb verbreiteten sich die griechische Sprache und Kultur weit über Griechenland hinaus. Das nennt man **Hellenismus**. Wer gebildet war, konnte nun in vielen Ländern Griechisch. In Alexandria entstand eine berühmte Bibliothek. Das Alte verschwand dabei nicht: Griechisches mischte sich mit Ägyptischem und Persischem.
 
 - **Hellenismus**: Der Hellenismus ist die Zeit nach Alexander, in der sich griechische Sprache und Kultur über ein riesiges Gebiet ausbreiteten.
 
-- **Diadochen**: Die Diadochen sind die Nachfolger Alexanders: Feldherren, die sein Reich unter sich aufteilten.
+- **Diadochen**: Die Diadochen sind die Nachfolger Alexanders: Feldherren, die um sein Reich kämpften und es unter sich aufteilten.
 
 ### Übung
 
@@ -77,11 +83,13 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 
 - Aufgabe `urteil-art` (unten)
 
+- Aufgabe `theben-lage` (unten)
+
 ### Aufgabe alexander-reihe
 
 - Aufgabe: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Alexander wird König von Makedonien, 2. Schlacht bei Issos, 3. Gründung von Alexandria in Ägypten, 4. Tod Alexanders in Babylon
+- Lösung: 1. Alexander wird König, 2. Schlacht bei Issos, 3. Bau von Alexandria, 4. Alexander stirbt
 - Erklärung: Reihenfolge: 336 v. Chr. König, 333 v. Chr. Issos, 331 v. Chr. Alexandria, 323 v. Chr. Tod.
 - Link: [../?via=tutor#alexander-reihe](../?via=tutor#alexander-reihe)
 
@@ -90,10 +98,10 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 - Aufgabe: In Alexandria lesen gebildete Ägypter um 250 v. Chr. Bücher auf Griechisch. Was zeigt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Griechische Sprache und Kultur hatten sich über Griechenland hinaus verbreitet. – Das nennt man Hellenismus.
   - ✗ Ägypten war nach Alexanders Tod wieder ein Teil der Poleis in Griechenland. – Ägypten wurde ein eigenes Reich der Ptolemäer.
   - ✗ Die Ägypter hatten ihre eigene Sprache und Götter ganz aufgegeben. – Es mischte sich Altes mit Neuem.
   - ✗ Athen hatte Ägypten erobert und dort griechische Schulen eingerichtet. – Erobert hatte Alexander von Makedonien, nicht Athen.
+  - ✓ Griechische Sprache und Kultur hatten sich über Griechenland hinaus verbreitet. – Das nennt man Hellenismus.
 - Lösung: Griechische Sprache und Kultur hatten sich über Griechenland hinaus verbreitet.
 - Erklärung: Nach Alexander wurde Griechisch in vielen Ländern Sprache der Gebildeten: Hellenismus.
 - Link: [../?via=tutor#athener](../?via=tutor#athener)
@@ -104,12 +112,12 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Reich der Ptolemäer in Ägypten – Ja, mit der Hauptstadt Alexandria.
-  - ✓ Das Reich der Seleukiden in Asien – Ja, es lag im Gebiet des alten Perserreichs.
-  - ✓ Das Reich der Antigoniden in Makedonien – Ja, es beherrschte Makedonien und Teile Griechenlands.
   - ✗ Ein neues Perserreich unter einem Großkönig – Das Perserreich war besiegt und kehrte nicht zurück.
+  - ✓ Das Reich der Seleukiden in Asien – Ja, es lag im Gebiet des alten Perserreichs.
   - ✗ Ein Reich aller Poleis unter der Führung Athens – Athen führte keinen solchen Bund mehr.
+  - ✓ Das Reich der Antigoniden in Makedonien – Ja, es beherrschte Makedonien und Teile Griechenlands.
 - Lösung: Das Reich der Ptolemäer in Ägypten; Das Reich der Seleukiden in Asien; Das Reich der Antigoniden in Makedonien
-- Erklärung: Die Feldherren teilten das Reich in mehrere Königreiche.
+- Erklärung: Die Feldherren kämpften um die Macht und teilten das Reich in mehrere Königreiche.
 - Link: [../?via=tutor#nachfolger](../?via=tutor#nachfolger)
 
 ### Aufgabe hellenismus
@@ -117,12 +125,12 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 - Aufgabe: Ein Kind sagt: „Hellenismus heißt, dass die Griechen Alexanders Reich regierten.“ Was ist daran falsch oder ungenau?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Hellenismus meint die Ausbreitung griechischer Kultur, nicht eine Herrschaft der Griechen. – Regiert haben Makedonen und ihre Nachfolger.
   - ✗ Alexanders Reich wurde nie von Griechen oder Makedonen regiert. – Makedonen regierten es, später ihre Nachfolger.
+  - ✓ Der Hellenismus meint die Ausbreitung griechischer Kultur, nicht eine Herrschaft der Griechen. – Regiert haben Makedonen und ihre Nachfolger.
   - ✗ Der Hellenismus begann erst, als die Römer Griechenland eroberten. – Er begann mit Alexanders Zug.
   - ✗ Der Hellenismus war die Zeit, in der Poleis die wichtigsten Staaten waren. – Jetzt waren große Reiche wichtiger.
 - Lösung: Der Hellenismus meint die Ausbreitung griechischer Kultur, nicht eine Herrschaft der Griechen.
-- Erklärung: Hellenismus bezeichnet die Verbreitung griechischer Sprache und Kultur nach Alexander.
+- Erklärung: Hellenismus meint, dass sich griechische Sprache und Kultur nach Alexander verbreiteten.
 - Link: [../?via=tutor#hellenismus](../?via=tutor#hellenismus)
 
 ### Aufgabe urteil-belege
@@ -130,11 +138,11 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 - Aufgabe: „Die Griechen hatten eine gemeinsame Kultur.“ Welche Belege stützen das? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie hatten dieselbe Regierung und dieselben Gesetze. – Jede Polis regierte sich selbst.
   - ✓ Sie sprachen dieselbe Sprache, wie Herodot sagt. – Eine Quelle nennt es ausdrücklich.
   - ✓ Sie kannten dieselben Götter und Mythen. – Götter verbanden Poleis wie Athen und Sparta.
-  - ✓ Sie trafen sich zu den Spielen in Olympia. – Dort ruhten die Kriege.
-  - ✗ Sie hatten dieselbe Regierung und dieselben Gesetze. – Jede Polis regierte sich selbst.
   - ✗ Sie führten gemeinsam alle Kriege gegen ihre Nachbarn. – Poleis führten oft Krieg gegeneinander.
+  - ✓ Sie trafen sich zu den Spielen in Olympia. – Dort ruhten die Kriege.
 - Lösung: Sie sprachen dieselbe Sprache, wie Herodot sagt.; Sie kannten dieselben Götter und Mythen.; Sie trafen sich zu den Spielen in Olympia.
 - Erklärung: Sprache, Götter und Feste waren gemeinsam, Regierung und Gesetze nicht.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -144,10 +152,23 @@ So verbreitete sich die griechische Sprache und Kultur weit über Griechenland h
 - Aufgabe: Ein Kind urteilt: „Die Griechen waren verbunden, obwohl sie in vielen Städten lebten.“ Welche Begründung macht das Urteil stark?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie nennt Gemeinsames wie Sprache, Götter und Spiele und sagt, dass die Regierung getrennt blieb. – Ein Urteil braucht Belege und nennt auch den Unterschied.
   - ✗ Sie sagt nur, dass Griechenland sehr schön und gebirgig war. – Das ist kein Beleg für Verbundenheit.
   - ✗ Sie nennt allein, dass Athen die größte und stärkste Polis war. – Das sagt nichts über das Verbindende.
+  - ✓ Sie nennt Gemeinsames wie Sprache, Götter und Spiele und sagt, dass die Regierung getrennt blieb. – Ein Urteil braucht Belege und nennt auch den Unterschied.
   - ✗ Sie behauptet, es habe einen König gegeben, der alle verband. – Einen solchen König gab es nicht.
 - Lösung: Sie nennt Gemeinsames wie Sprache, Götter und Spiele und sagt, dass die Regierung getrennt blieb.
 - Erklärung: Eine begründete Antwort nennt Belege und den Unterschied.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)
+
+### Aufgabe theben-lage
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Poleis war, als Alexander König wurde, und was die Menschen in Theben dazu brachte, sich gegen ihn zu wehren.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die griechischen Poleis standen unter der Führung des Königs von Makedonien. Quelle: [/viele-staedte/alexander/#lernen](../../../viele-staedte/alexander/#lernen)
+  - P2 (Inhalt) Eine Polis war es gewohnt, sich selbst zu regieren, mit eigenen Gesetzen und eigenem Heer. Quelle: [/viele-staedte/polis/#lernen](../../../viele-staedte/polis/#lernen)
+  - P3 (Inhalt) Die Menschen in Theben wollten wieder selbst über ihre Stadt bestimmen. Quelle: [/viele-staedte/alexander/#lernen](../../../viele-staedte/alexander/#lernen)
+  - P4 (Form) Ganze Sätze mit einer Begründung (weil …, deshalb …).
+- Musterantwort: Als Alexander König wurde, standen die griechischen Poleis unter der Führung Makedoniens. Schon sein Vater hatte das erreicht. Eine Polis war es aber gewohnt, sich selbst zu regieren: mit eigenen Gesetzen und eigenem Heer. Die Menschen in Theben wollten wieder selbst über ihre Stadt bestimmen. Deshalb wehrten sie sich gegen den jungen König.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#theben-lage](../?via=tutor#theben-lage)

@@ -43,19 +43,23 @@ Why Greeks founded colonies around the Mediterranean.
 
 ### Start
 
-On this page you learn: Why did Greeks sail across the sea and found new cities? The map shows two stages. Switch between them and look for the thick borders: they show what is new.
+On this page you learn: Why did Greeks sail across the sea and found new cities? You already know that the Greeks lived in many poleis between mountains and sea.
 
-Interactive: Map of the Mediterranean. About 750 BC Greeks live in the homeland and in Ionia. About 550 BC southern Italy and Sicily, Massalia in southern France, Cyrene in Libya and the coast of the Black Sea are added.
+Where did the Greeks live first, and where did they settle later? The map shows this in two stages. About 750 BC they lived in Greece and in Ionia on the coast opposite. Switch between the stages and look for the thick borders: they show what is new.
+
+Interactive: Map of the Mediterranean. About 750 BC Greeks live in Greece and in Ionia. About 550 BC southern Italy and Sicily, Massalia in southern France, Cyrene in Libya and the coast of the Black Sea are added.
 
 ### Why colonies?
 
-A **colony** is a new city that Greeks found far from home. It is usually a polis of its own. The city that the settlers come from is called the **mother city**. A colony does not belong to its mother city, but they stay linked.
+The Greeks founded many new cities far from home. Such a city is called a **colony**. The city that the settlers came from is called the **mother city**.
 
-There were three main reasons:
+A colony was usually a polis of its own. So it did not belong to its mother city. Still, the two stayed linked.
 
-- **Too little land:** In the narrow valleys the population grew, but there were not enough fields for everyone.
-- **Trade:** Traders looked for metals, grain and good harbours.
-- **Conflict:** People who lost out at home sometimes left and started anew somewhere else.
+Why did people leave their homes? There were three main reasons:
+
+- **Too little land:** More and more people lived in the narrow valleys, but there were not enough fields for everyone. So some looked for land elsewhere.
+- **Trade:** Traders wanted to get metals and grain. For this they needed good harbours.
+- **Conflict:** People who lost a quarrel at home sometimes left and started anew somewhere else.
 
 - **Colony**: A colony is a new city that settlers found far from their home.
 
@@ -63,19 +67,23 @@ There were three main reasons:
 
 **Remember: Then and now**
 
-People still leave their homes today because work or land is missing or because of conflict. One difference: the Greek settlers founded cities of their own; they did not look for work in foreign cities.
+People still leave their homes today because work or land is missing or because of conflict. One difference: the Greek settlers did not move to foreign cities to work there: they founded their own.
+
+The Greeks now lived widely scattered on many coasts. Still, the philosopher Plato calls their land only a small part of the sea, because for him the earth was much bigger. He describes this with a picture. He names two ends: the Phasis, a river on the Black Sea, and the Pillars of Heracles, the Strait of Gibraltar.
 
 > We Greeks, who live from the Phasis to the Pillars of Heracles, live on only a small part of the sea, like ants or frogs round a pond.
 >
-> – Plato, Phaedo (109a–b), free translation, um 360 BC
+> – Plato, Phaedo (109a–b), free translation, about 360 BC
+
+Who wrote this sentence, when and why? The source card answers this.
 
 Source card for Plato:
 - What? | A sentence from a conversation that Plato wrote down. It is a picture, not a report on settlements.
-- Who? | Plato, a philosopher from Athens. He lets Socrates speak.
+- Who? | Plato, a philosopher from Athens. He lets the philosopher Socrates speak.
 - When? | about 360 BC
 - For whom? | For readers who knew Plato
-- Why? | He describes how widely the Greeks lived scattered along the sea
-- Remains or tradition? | Tradition: a manuscript, copied later
+- Why? | He wants to show that the earth is much bigger than the land of the Greeks
+- Remains or tradition? | Tradition: a text that people copied again and again later
 
 ### Practice
 
@@ -93,44 +101,44 @@ Source card for Plato:
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The land is no longer enough for all families. – This was a main reason.
-  - ✓ Traders look for new harbours for metals and grain. – Trade was a main reason.
-  - ✓ His group lost a quarrel and has to leave. – Losers started anew elsewhere.
   - ✗ The mother city wants to conquer and rule foreign land. – Colonies were mostly poleis of their own, not conquests of the mother city.
+  - ✓ Traders look for new harbours for metals and grain. – Trade was a main reason.
+  - ✓ His group has lost a quarrel and has to leave. – Those who had lost sometimes started anew elsewhere.
   - ✗ A law of all Greeks demands that everyone leaves. – There was no law for all Greeks.
-- Solution: The land is no longer enough for all families.; Traders look for new harbours for metals and grain.; His group lost a quarrel and has to leave.
-- Explanation: Land, trade and conflict drove people across the sea; the mother city mostly did not want to conquer.
+- Solution: The land is no longer enough for all families.; Traders look for new harbours for metals and grain.; His group has lost a quarrel and has to leave.
+- Explanation: Too little land, trade and conflict drove people across the sea. The mother city mostly did not want to conquer anything.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Exercise kolonien-zuordnen
 
 - Task: Match: where were these Greek colonies? The map shows the Mediterranean with five areas marked A to E.
 - Answer format: match each item on the left with one on the right
-- Solution: A – Homeland (Greece); B – Southern Italy and Sicily; C – Southern France (Massalia); D – Cyrene (Libya); E – Black Sea
-- Explanation: The map shows A in south-east Europe, B in southern Italy and Sicily, C in southern France, D in Libya and E on the Black Sea.
+- Solution: A – Greece; B – Southern Italy and Sicily; C – Southern France (Massalia); D – Cyrene (Libya); E – Black Sea
+- Explanation: A is Greece in south-east Europe. B is in southern Italy and Sicily, C in southern France, D in Libya and E on the Black Sea.
 - Link: [../?via=tutor#kolonien-zuordnen](../?via=tutor#kolonien-zuordnen)
 
 ### Exercise kolonie-gehoert
 
-- Task: Children say a colony belongs to its mother city the way a village belongs to a town. What is really true?
+- Task: Children say: a colony belonged to its mother city the way a village belongs to a town. What is really true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The colony is usually a polis of its own that stays linked to its mother city. – For example through shared festivals and gods.
-  - ✗ The colony must pay taxes to the mother city and obey its laws. – Usually the colony had laws of its own.
-  - ✗ The colony is only a trading post where no families live. – Settlers moved with their families and founded cities.
-  - ✗ The colony is ruled by a governor from the mother city. – Usually the colony governed itself.
-- Solution: The colony is usually a polis of its own that stays linked to its mother city.
+  - ✓ The colony was usually a polis of its own that stayed linked to its mother city. – For example through shared festivals and gods.
+  - ✗ The colony had to pay taxes to the mother city and obey its laws. – Usually the colony had laws of its own.
+  - ✗ The colony was only a trading post where no families lived. – Settlers moved with their families and founded cities.
+  - ✗ The colony was ruled by a governor from the mother city. – Usually the colony governed itself.
+- Solution: The colony was usually a polis of its own that stayed linked to its mother city.
 - Explanation: The colony was usually a polis of its own with links to its mother city.
 - Link: [../?via=tutor#kolonie-gehoert](../?via=tutor#kolonie-gehoert)
 
 ### Exercise platon
 
-- Task: Socrates says in Plato that the Greeks lived "like ants or frogs round a pond". What does this tell us about whether the Greeks were one country?
+- Task: In Plato, Socrates says that the Greeks lived "like ants or frogs round a pond". What does this picture tell us about whether the Greeks were one single country?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They lived in many small groups by the same sea without being one country. – The sea linked them, but there were many separate cities.
   - ✗ They had already joined together in one big state around the sea. – The picture names many animals at a pond, not one state.
   - ✗ They ruled the whole sea and all the countries on its coasts. – The sentence says they take up only a small part.
   - ✗ They lived poor and unimportant, which is why others despised them. – The sentence says nothing about that.
+  - ✓ They lived in many small groups by the same sea without being one country. – The sea linked them, but there were many separate cities.
 - Solution: They lived in many small groups by the same sea without being one country.
-- Explanation: The picture shows many small groups at the same water, not one state. It is a simile, not a report on settlements.
+- Explanation: The picture shows many small groups by the same water, not one state. It is a comparison, not a report on settlements.
 - Link: [../?via=tutor#platon](../?via=tutor#platon)

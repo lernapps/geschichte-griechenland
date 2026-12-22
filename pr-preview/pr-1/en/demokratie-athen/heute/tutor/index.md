@@ -39,32 +39,44 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Democracy then and now”
 
-Compare democracy in Athens with our democracy and give a reasoned judgement.
+You compare democracy in Athens with ours and give reasons for your judgement.
 
 ### Start
 
-On this page you learn: What is the same in Athens and in our country, and what is different? You know the diagram of Athens. Next to it is a simple diagram of Germany today. Compare who elects whom.
+On this page you learn: What is the same in Athens and in our country, and what is different? You already know democracy in Athens.
 
-Interactive: Diagram of democracy in Athens: the citizens form the assembly, appoint the Council of 500 and the people's courts by lot, and elect the 10 generals. The council advises the assembly. Assembly and courts check the generals.
+The first diagram answers this question once more: who had which task in Athens?
+
+Interactive: Diagram of democracy in Athens: the citizens form the assembly and elect the 10 generals. They draw lots for the Council of 500 and the people's courts. The council advises the assembly. Assembly and courts check the generals.
+
+The second diagram answers this question: who elects and checks whom in Germany today? It is much simplified. Compare the sentences below the two diagrams.
+
+The **Bundestag** is the elected parliament. The **federal government** consists of the chancellor, the head of government, and the ministers. The **Basic Law** is Germany's constitution: the most important rules of the state.
 
 Interactive: Diagram of democracy in Germany today, simplified: the voters elect the Bundestag. The Bundestag elects the federal government. The Constitutional Court checks the Bundestag and the federal government.
 
 ### The comparison
 
-The biggest difference: in Athens the citizens voted **themselves**. This is called **direct democracy**. Today we elect **representatives** (elected delegates) who decide for us: a **representative democracy**. And today all citizens aged 18 and over may vote, women too. In Germany this has been so only since 1918. Even today foreigners may not vote in Bundestag elections, which is a little like the metics. In addition **basic rights** (rights every person has, for example freedom of speech) protect every person, including minorities, and a constitutional court watches over this.
+**Who decides?** The biggest difference: in Athens the citizens voted **themselves**. This is called **direct democracy**. Germany is far bigger than Athens. Not everyone can discuss every law. That is why we elect **representatives** (elected delegates) who decide for us. This is a **representative democracy**.
+
+**Who may vote?** Today all citizens aged 18 and over may vote. In Germany women have had this right only since 1918. But even today foreigners may not vote in Bundestag elections. This is a little like the metics.
+
+**Who is protected?** **Basic rights** are rights that every person has, for example freedom of speech. They protect minorities too, that is, small groups that differ from the majority, because even the majority should not simply abolish them. A constitutional court watches over this.
 
 - **Direct democracy**: In a direct democracy the citizens vote on decisions themselves.
 
 - **Representative democracy**: In a representative democracy the citizens elect representatives who decide for them.
 
+The table answers this question: how do Athens then and Germany today differ?
+
 Athens then and Germany today:
 - Question | Athens about 430 BC | Germany today
-- Who may vote? | Adult citizens (men) | All citizens aged 18 and over
-- Who decides? | The citizens themselves in the assembly | Elected representatives in the Bundestag
-- How are offices filled? | Often by lot, generals elected | By election and by appointment
-- Rights for all? | No: women, metics, slaves without a vote | Basic rights for every person
+- Who has a say? | Adult citizens (men) | All citizens from 18, women too
+- Who makes laws? | The citizens themselves | The elected Bundestag
+- Who gets offices? | Often by lot, generals by election | Elected or appointed
+- Rights for all? | No: women, metics, slaves had no vote | Yes, for everyone
 
-**Today:** When you vote in your class council or later at an election, you use an idea that began in Athens. But how we understand it today is different: with us every vote counts, including women's. You can read more about forms of government in the learning app on Rome.
+**And you?** When you vote in your class council or later at an election, you use an idea that began in Athens. But today we understand it differently: women's votes count too. You can read more about forms of government in the learning app on Rome.
 
 ### Practice
 
@@ -78,12 +90,14 @@ Athens then and Germany today:
 
 - Exercise `belege-kap2` (below)
 
+- Exercise `ruderer-lage` (below)
+
 ### Exercise vergleich
 
-- Task: Match: what fits which order?
+- Task: Match: which answer fits which question?
 - Answer format: match each item on the left with one on the right
 - Solution: Athens: who could vote? – Only adult citizens; Germany: who may vote? – All citizens aged 18 and over; Athens: how were many offices filled? – Often by lot; Germany: how is the Bundestag chosen? – By elections
-- Explanation: Athens was more direct and excluded many; today democracy is open to all adults.
+- Explanation: In Athens the citizens decided themselves, but many were excluded. Today far more people may vote, and they elect representatives.
 - Link: [../?via=tutor#vergleich](../?via=tutor#vergleich)
 
 ### Exercise direkt
@@ -91,12 +105,12 @@ Athens then and Germany today:
 - Task: A child says: "In our country everyone votes on every law themselves, as in Athens." What is wrong?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ We elect representatives who decide on laws in the Bundestag. – This is called representative democracy.
   - ✗ With us the lot decides who may vote on laws. – With us elections decide.
   - ✗ With us a government decides without elections which laws apply. – The Bundestag is elected.
   - ✗ With us only men may vote on laws, as in Athens. – Today women may vote too.
+  - ✓ We elect representatives who decide on laws in the Bundestag. – This is called representative democracy.
 - Solution: We elect representatives who decide on laws in the Bundestag.
-- Explanation: Athens: citizens voted themselves (direct). Today: representatives decide (representative).
+- Explanation: In Athens the citizens voted themselves (direct). Today representatives decide (representative).
 - Link: [../?via=tutor#direkt](../?via=tutor#direkt)
 
 ### Exercise gleich
@@ -104,13 +118,13 @@ Athens then and Germany today:
 - Task: What do democracy in Athens and ours have in common? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The people elect or decide. – That is the core.
-  - ✓ Several institutions check each other. – Athens: assembly, council, courts. Today: Bundestag, government, court.
   - ✗ Women may vote and hold offices. – That is true only today. In Athens women could not vote.
+  - ✓ The people elect or decide. – That is the core.
   - ✗ The citizens decide everything themselves without representatives. – That was so only in Athens.
+  - ✓ The power of some institutions is checked. – Athens: the assembly and courts checked the generals. Today: the Constitutional Court checks the Bundestag and government.
   - ✗ All people in the country have the same political rights. – Not in Athens, and today foreigners for example may not vote.
-- Solution: The people elect or decide.; Several institutions check each other.
-- Explanation: The idea and the checking of power are the same; the rules differ.
+- Solution: The people elect or decide.; The power of some institutions is checked.
+- Explanation: Two ideas are the same: the people have a say, and power is checked. The rules for this are different.
 - Link: [../?via=tutor#gleich](../?via=tutor#gleich)
 
 ### Exercise antwort-kap2
@@ -118,12 +132,12 @@ Athens then and Germany today:
 - Task: Guiding question: Who could have a say in Athens, and what is different today? Which answer is reasoned?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In Athens only adult citizens, today all citizens aged 18 and over, and through representatives. – It says who had a say and what is different today.
-  - ✗ In Athens all people of the city, today only wealthy men, but without representatives. – That is wrong for both times.
-  - ✗ In Athens only nobles, today all people in the country without any age limit. – The citizens had a say, not only nobles.
-  - ✗ In Athens a ruler decided, today the lot decides all offices. – There was no ruler in Athens, and today people vote.
-- Solution: In Athens only adult citizens, today all citizens aged 18 and over, and through representatives.
-- Explanation: A reasoned answer compares and says who could have a say.
+  - ✗ In Athens all people of the city voted. Today only wealthy men elect representatives who decide. – That is wrong for both times.
+  - ✗ In Athens only nobles voted. Today all people in the country elect representatives, with no age limit. – The citizens had a say, not only nobles.
+  - ✓ In Athens only adult citizens voted. Today all citizens aged 18 and over elect representatives who decide. – It says who had a say and what is different today.
+  - ✗ In Athens a ruler decided for everyone. Today lots are drawn among all citizens to choose who decides. – There was no ruler in Athens, and today people vote.
+- Solution: In Athens only adult citizens voted. Today all citizens aged 18 and over elect representatives who decide.
+- Explanation: A reasoned answer compares both times and says who may have a say.
 - Link: [../?via=tutor#antwort-kap2](../?via=tutor#antwort-kap2)
 
 ### Exercise belege-kap2
@@ -132,10 +146,22 @@ Athens then and Germany today:
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Women could not vote in the assembly. – The sources show this.
-  - ✓ Metics lived permanently in Athens but had no vote. – They too were excluded.
-  - ✓ Only about one in ten people in Attica could vote. – This is a rough estimate.
   - ✗ The assembly met about 40 times a year. – This says nothing about who could vote.
+  - ✓ Metics lived permanently in Athens but had no vote. – They too were excluded.
   - ✗ Many offices were given to citizens by lot. – This concerns the citizens, not those excluded.
+  - ✓ Only about one in ten people in Attica could vote. – This is a rough estimate.
 - Solution: Women could not vote in the assembly.; Metics lived permanently in Athens but had no vote.; Only about one in ten people in Attica could vote.
-- Explanation: Evidence names who was excluded and how big the group of citizens was.
+- Explanation: Good evidence shows who was excluded or how small the group of citizens was.
 - Link: [../?via=tutor#belege-kap2](../?via=tutor#belege-kap2)
+
+### Exercise ruderer-lage
+
+- Task: Describe in your own words what the situation in Athens was after the victory at Salamis and what made the poorer citizens demand more say.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The situation: the fleet had defeated the Persians, and Athens became the leading sea power. Source: [/demokratie-athen/perserkriege/#lernen](../../../demokratie-athen/perserkriege/#lernen)
+  - P2 (content) The reasons: poorer citizens had rowed and helped to save Athens. Source: [/demokratie-athen/perserkriege/#lernen](../../../demokratie-athen/perserkriege/#lernen)
+  - P3 (form) The reasons are linked with "because" or "so".
+- Model answer: Athens' fleet had defeated the Persians at Salamis. Afterwards Athens became the leading sea power and needed its ships. Thousands of poorer citizens rowed on these ships. Without them no ship could sail, and they had helped to save Athens. That is why they wanted a say too.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#ruderer-lage](../?via=tutor#ruderer-lage)

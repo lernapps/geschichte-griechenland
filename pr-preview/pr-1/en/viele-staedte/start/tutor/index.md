@@ -43,13 +43,15 @@ Recap: where do ancient times lie on the timeline?
 
 **Guiding question of this chapter: What held the Greeks together although they lived in many cities of their own?**
 
-Do you know this already? You are in the right place if you know the periods. This belongs to the building block "Historical periods". It says: I can put the periods prehistory, ancient times, the Middle Ages and modern times in the right order and date them roughly.
+Do you know this already? For this chapter you should know the four periods of history: prehistory, ancient times, the Middle Ages and modern times. Put them in the right order. You should also know roughly when they were.
 
-Ancient times begin with the first great civilisations, for example in Egypt. The Greeks live in ancient times. The timeline shows where their time lies.
+The Greeks in this chapter lived in ancient times. Ancient times begin with the first great civilisations, for example in Egypt.
 
-Interactive: Timeline with four periods: prehistory, ancient times, the Middle Ages, modern times. Greece is highlighted from about 800 BC to 30 BC within ancient times. Marked before: Egypt about 3000 BC.
+When did the ancient Greeks live, compared with the other periods? The timeline shows this.
+
+Interactive: Timeline with four periods: prehistory, ancient times, the Middle Ages, modern times. Greece is highlighted from about 800 BC to 30 BC within ancient times. For comparison: start of civilisation in Egypt about 3000 BC.
 
 Short test: Which period begins after ancient times?
 - Prehistory: Prehistory comes before ancient times.
-- The Middle Ages ✓: The order is prehistory, ancient times, the Middle Ages, modern times.
 - Modern times: Modern times only come after the Middle Ages.
+- The Middle Ages ✓: The order is prehistory, ancient times, the Middle Ages, modern times.

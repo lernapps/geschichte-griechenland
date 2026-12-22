@@ -45,27 +45,33 @@ Warum es in Griechenland viele selbstständige Stadtstaaten gab, und was eine Po
 
 **Leitfrage des Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
 
-Auf dieser Seite lernst du: Warum gab es in Griechenland viele kleine Stadtstaaten, und was gehört zu einer Polis? Du weißt schon, dass die Griechen in der Antike leben. Jetzt schaust du auf die Landschaft.
+Auf dieser Seite lernst du: Warum gab es in Griechenland so viele kleine Stadtstaaten? Und was gehörte zu einer Polis? Du weißt schon, dass die Griechen in der Antike lebten. Jetzt schaust du dir ihre Landschaft an, denn sie erklärt viel.
+
+Welche Städte regierten sich um 700 v. Chr. selbst? Das zeigt die Karte.
 
 Interaktiv: Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos (Argolis) und Elis mit Olympia sind eigene Gebiete, getrennt durch Berge und Meer.
 
-Schau auf die Karte: Griechenland besteht aus Halbinseln, Bergen und vielen Inseln. Zwischen den Tälern liegen hohe Berge. Wer von einem Tal ins nächste will, geht zu Fuß lange oder fährt mit dem Schiff. Eine große Straße durch das ganze Land gibt es nicht.
+Die Karte zeigt: Griechenland besteht aus Halbinseln, Bergen und vielen Inseln. Hohe Berge trennten die Täler voneinander. Wer von einem Tal ins nächste wollte, musste lange zu Fuß gehen oder mit dem Schiff fahren. Eine große Straße durch das ganze Land gab es nicht.
 
 ### Was eine Polis ist
 
-Darum entstanden viele kleine Gemeinschaften. Jede hatte eine Stadt in der Mitte und Land ringsum. Eine solche Stadt mit ihrem Umland nennen die Griechen **Polis**. Die Mehrzahl heißt **Poleis**. Jede Polis macht ihre eigenen Gesetze, hat ihr eigenes Heer und oft eigene Münzen. Man spricht von **Stadtstaaten**.
+Deshalb lebten die Menschen in vielen kleinen Gemeinschaften. Jede hatte eine Stadt in der Mitte und Land ringsum, das Umland. Eine solche Stadt mit ihrem Umland nannten die Griechen **Polis**, in der Mehrzahl **Poleis**.
 
-- **Polis**: Eine Polis ist ein Stadtstaat: eine Stadt mit dem Land ringsum, die sich selbst regiert. Die Mehrzahl heißt Poleis.
+Jede Polis bestimmte selbst über sich. Sie machte ihre eigenen Gesetze, hatte ihr eigenes Heer und oft eigene Münzen. Deshalb nennen wir die Poleis auch **Stadtstaaten**.
 
-- **Akropolis**: Die Akropolis ist der Burgberg einer Polis. Oben stehen Tempel.
+- **Polis**: Eine Polis war ein Stadtstaat: eine Stadt mit ihrem Umland, die sich selbst regierte. Die Mehrzahl heißt Poleis.
 
-- **Agora**: Die Agora ist der Marktplatz einer Polis. Dort kaufen die Menschen ein, treffen sich und reden über Politik.
+- **Akropolis**: Die Akropolis war der Burgberg einer Polis. Oben standen Tempel.
 
-Bild: Zeichnung einer Polis. Links oben (A) ein Burgberg mit Tempel, die Akropolis. In der Mitte (B) ein Platz mit Säulenhallen, die Agora. Rechts um die Stadt läuft eine dicke Mauer (C). Außerhalb der Mauer liegen grüne Felder (D). Rechts am Meer ist ein Hafen mit zwei Schiffen (E). Bildunterschrift: Eine Polis: Stadt mit Burgberg, Markt, Mauer, Hafen und Land ringsum. Das ist eine Darstellung, keine Quelle. Beschriftungen: A Akropolis, B Agora, C Stadtmauer, D Felder im Umland, E Hafen
+- **Agora**: Die Agora war der Marktplatz einer Polis. Dort kauften die Menschen ein, trafen sich und redeten über Politik.
+
+Welche Teile gehörten zu einer Polis? Das zeigt die Zeichnung.
+
+Bild: Zeichnung einer Polis. Links oben (A) ein Burgberg mit Tempel, die Akropolis. In der Mitte (B) ein Platz mit Säulenhallen, die Agora. Rechts um die Stadt läuft eine dicke Mauer (C). Außerhalb der Mauer liegen grüne Felder (D). Rechts am Meer ist ein Hafen mit zwei Schiffen (E). Bildunterschrift: Eine Polis: Stadt mit Burgberg, Marktplatz, Mauer, Hafen und Umland. Die Zeichnung ist von heute, sie ist keine Quelle. Beschriftungen: A Akropolis, B Agora, C Stadtmauer, D Felder im Umland, E Hafen
 
 **Merke: Merke**
 
-Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörfer ringsum. Und Griechenland war **kein** gemeinsames Land mit einer Regierung.
+Eine Polis war **mehr als die Stadt**: Auch die Felder und Dörfer ringsum gehörten dazu. Und Griechenland war damals **kein** gemeinsames Land mit einer Regierung.
 
 ### Übung
 
@@ -79,15 +85,15 @@ Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörf
 
 ### Aufgabe warum-viele
 
-- Aufgabe: Um 700 v. Chr. erzählt ein Reisender, in Griechenland gebe es Hunderte selbstständiger Städte. Wie erklärst du das am besten?
+- Aufgabe: Um 700 v. Chr. erzählt ein Reisender, in Griechenland gebe es Hunderte Städte, die sich selbst regieren. Wie erklärst du das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gebirge und Meer trennten die Täler, daher regelte jede Gemeinschaft ihre Dinge selbst. – Genau: Wege waren lang, jede Gemeinschaft blieb für sich.
   - ✗ Ein mächtiger König hatte das Land in viele Städte zur Verwaltung aufgeteilt. – Es gab keinen König über ganz Griechenland.
   - ✗ Die Griechen waren zerstritten und wollten keinen gemeinsamen Glauben haben. – Sie hatten gemeinsame Götter. Der Grund liegt in der Landschaft.
+  - ✓ Gebirge und Meer trennten die Täler, deshalb regelte jede Gemeinschaft ihre Dinge selbst. – Genau: Die Wege waren lang, deshalb blieb jede Gemeinschaft für sich.
   - ✗ Fremde Eroberer hatten das Land nach und nach in Stadtgebiete geteilt. – Die Poleis wuchsen von innen, nicht durch Eroberer.
-- Lösung: Gebirge und Meer trennten die Täler, daher regelte jede Gemeinschaft ihre Dinge selbst.
-- Erklärung: Die Landschaft trennte die Täler. So blieben die Gemeinschaften klein und unabhängig.
+- Lösung: Gebirge und Meer trennten die Täler, deshalb regelte jede Gemeinschaft ihre Dinge selbst.
+- Erklärung: Berge und Meer trennten die Täler. Deshalb blieben die Gemeinschaften klein und selbstständig.
 - Link: [../?via=tutor#warum-viele](../?via=tutor#warum-viele)
 
 ### Aufgabe teile-polis
@@ -103,19 +109,19 @@ Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörf
 - Aufgabe: Ein Athener und ein Spartaner treffen sich um 700 v. Chr. Sie sprechen dieselbe Sprache und beten zu denselben Göttern. Folgerung: Sie leben im selben Staat.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Sprache und Götter verbanden sie, aber Athen und Sparta waren zwei Poleis mit eigenen Gesetzen und Heeren.
+- Erklärung: Sprache und Götter verbanden die beiden. Trotzdem waren Athen und Sparta zwei Poleis mit eigenen Gesetzen und Heeren.
 - Link: [../?via=tutor#ein-staat](../?via=tutor#ein-staat)
 
 ### Aufgabe gehoert-polis
 
-- Aufgabe: Was gehört zu einer Polis? Wähle alles, was stimmt.
+- Aufgabe: Was gehörte zu einer Polis? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Stadt mit Burgberg und Marktplatz – Das Zentrum der Polis.
-  - ✓ Die Dörfer und Felder rund um die Stadt – Auch das Umland gehört zur Polis.
-  - ✓ Eigene Gesetze und ein eigenes Heer – Jede Polis regelte das selbst.
   - ✗ Ein gemeinsames Heer aller Griechen – Ein solches Heer gab es nicht. Heere gehörten den einzelnen Poleis.
+  - ✓ Die Stadt mit Burgberg und Marktplatz – Sie war die Mitte der Polis.
   - ✗ Nur die Stadtmauer und das, was innerhalb liegt – Die Polis umfasste auch das Land draußen.
+  - ✓ Die Dörfer und Felder rund um die Stadt – Auch das Umland gehörte zur Polis.
+  - ✓ Eigene Gesetze und ein eigenes Heer – Jede Polis regelte das selbst.
 - Lösung: Die Stadt mit Burgberg und Marktplatz; Die Dörfer und Felder rund um die Stadt; Eigene Gesetze und ein eigenes Heer
-- Erklärung: Eine Polis ist Stadt und Umland mit eigenen Gesetzen und eigenem Heer.
+- Erklärung: Eine Polis war eine Stadt mit ihrem Umland. Sie hatte eigene Gesetze und ein eigenes Heer.
 - Link: [../?via=tutor#gehoert-polis](../?via=tutor#gehoert-polis)

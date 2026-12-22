@@ -39,35 +39,55 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Persian Wars”
 
-How the Persian Wars made Athens the leading sea power and strengthened democracy.
+Why the Persian Wars made Athens the leading sea power and strengthened democracy.
 
 ### Start
 
-On this page you learn: How are the Persian Wars and democracy linked? The map has three stages. Look at the thick borders and at who rules the Aegean in the end.
+On this page you learn: How are the Persian Wars and democracy linked? You already know: in Athens the citizens made the decisions themselves.
+
+The map answers this question: who ruled which area before, during and after the wars? It has three stages. Look at who rules the Aegean in the end. That is the name of the sea between Greece and what is now Turkey.
 
 Interactive: Map of the Persian empire and Greece in three stages: about 500 BC the huge Persian empire, 490 to 479 BC the places of the battles in Greece, about 450 BC the Delian League in the Aegean.
 
 ### From war to sea power
 
-The **Persian empire** was the biggest empire in the world. When Greek cities in Ionia rebelled against the Persians, the Athenians helped them. The Persians then marched against Greece. At **Marathon** the Athenians won in 490 BC. Ten years later the Great King Xerxes came with a huge army. The Greeks held out briefly at Thermopylae and lost. But at **Salamis** the Athenian fleet defeated the Persians at sea in 480 BC. A year later the Greeks also won on land at Plataea.
+**Revolt in Ionia.** The **Persian empire** was the biggest empire in the world. In Ionia, on the coast of what is now Turkey, there were Greek cities. They no longer wanted to live under Persian rule. That is why they rebelled. The Athenians helped them, because the Ionians were Greeks too.
+
+**The Persians strike back.** The Great King, as the Persian ruler was called, wanted to punish Athens for this. His army marched against Greece. But at **Marathon** the Athenians won in 490 BC.
+
+**The second attack.** Ten years later the Great King Xerxes came with a huge army. He wanted to avenge the defeat and conquer Greece. The Greeks wanted to stay free. At Thermopylae they held out briefly and lost.
+
+**Before the battle: advice from Delphi.** Before the battle of Salamis the Athenians were afraid of the Persians. That is why they asked the oracle at Delphi for advice. The answer spoke of a "wooden wall". Themistocles, a politician from Athens, said: this means our ships.
+
+The source card below the saying answers: who passed it on, when and why?
+
+> Only the wooden wall will stay unharmed and help you and your children.
+>
+> – Herodotus, oracle of Delphi, Histories 7.141, free translation, about 430 BC
+
+Source card for the oracle:
+- What? | An oracle for the Athenians
+- Who? | Herodotus reports it
+- When? | Oracle in 480 BC, written down about 430 BC
+- For whom? | For Athenians and Greek readers
+- Why? | Herodotus wants to tell why the Athenians put their trust in the fleet. Themistocles read the "wall" as ships. Others thought it was a wooden wall on the acropolis.
+- Remains or tradition? | Tradition: copied manuscripts
+
+**Victory at sea.** So the Athenians put their trust in their ships. At **Salamis** the Athenian fleet defeated the Persians in 480 BC. A year later the Greeks also won on land, at Plataea.
 
 - **Persian Wars**: The Persian Wars are the wars between the Persian empire and the Greeks from 490 to 479 BC.
 
 - **Sea power**: A sea power is a state that controls the sea and other countries with its fleet.
 
-> Only the wooden wall will stay unharmed and help you and your children.
->
-> – Herodotus, oracle of Delphi, Histories 7.141, free translation, um 430 BC
+**An alliance against the Persians.** The Greeks feared that the Persians would return. That is why Athens founded the **Delian League** with many poleis. The members paid money and wanted protection in return. With the money Athens built a large fleet.
 
-Source card for the oracle:
-- What? | An oracle that the Athenians received
-- Who? | Herodotus reports it
-- When? | Oracle in 480 BC, written down about 430 BC
-- For whom? | For Athenians and Greek readers
-- Why? | Herodotus shows how the Athenians put their trust in the fleet. Themistocles read the "wall" as ships; others thought of a wooden fence on the acropolis.
-- Remains or tradition? | Tradition: copied manuscripts
+**Athens forces its partners.** Later some poleis wanted to leave, for example Naxos. Athens did not want to lose money and power. That is why it kept them in the League by force.
 
-After that Athens founded the **Delian League** with many poleis. All paid money, and Athens built a large fleet with it. Those who wanted to leave were held by force, for example Naxos. Sparta led the victory on land at Plataea: Athens became the leading **sea power**. Thousands of poorer citizens rowed on the ships. They said: "We saved Athens, so we want a say." Ancient writers read it this way: this strengthened democracy. About 450 BC citizens even received pay for holding office, so that poor people could do it too.
+**Athens becomes a sea power.** On land Sparta had led the Greeks to victory. But at sea Athens was the strongest. So Athens became the leading **sea power**.
+
+**The rowers demand a say.** Thousands of poorer citizens rowed on the ships. Without them no ship could sail, and they had helped to save Athens. That is why they wanted a say too. So the ordinary people gained more weight. Ancient writers tell us: this strengthened democracy.
+
+**Pay for offices.** Whoever held an office had less time to work. So about 450 BC citizens even received money for it. This helped poorer citizens to take part.
 
 ### Practice
 
@@ -84,20 +104,20 @@ After that Athens founded the **Delian League** with many poleis. All paid money
 - Task: Put these events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Athenian victory at Marathon, 2. Battle at Thermopylae, 3. Sea battle at Salamis, 4. Founding of the Delian League
-- Explanation: Order: 490 BC Marathon, 480 Thermopylae then Salamis, 478 League.
+- Explanation: First came Marathon in 490 BC. In 480 Thermopylae followed and then Salamis. The Persians were beaten but could return, so the League was founded in 478.
 - Link: [../?via=tutor#perser-reihe](../?via=tutor#perser-reihe)
 
 ### Exercise ruderer
 
-- Task: After the victory at Salamis rowers from poor families demand more say in Athens. Why did this carry weight?
+- Task: After the victory at Salamis, poorer citizens who had rowed demand more say in Athens. Why could the rowers demand this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The fleet had saved Athens and needed them, so they wanted a say. – Those who helped win demanded rights.
   - ✗ Rich citizens had voluntarily given up all offices after the victory. – The sources do not report this.
   - ✗ Sparta had forced Athens into popular rule after the victory. – Sparta was not a democracy.
+  - ✓ The fleet had saved Athens, and without rowers no ship could sail. – Those who helped win demanded rights.
   - ✗ The Persians had promised the rowers land and offices. – The Persians were Athens' enemies.
-- Solution: The fleet had saved Athens and needed them, so they wanted a say.
-- Explanation: Ancient writers read it this way: the rowers of the fleet strengthened democracy.
+- Solution: The fleet had saved Athens, and without rowers no ship could sail.
+- Explanation: Without rowers no ship could sail. That is why they could demand a say.
 - Link: [../?via=tutor#ruderer](../?via=tutor#ruderer)
 
 ### Exercise orte-ereignisse
@@ -105,18 +125,18 @@ After that Athens founded the **Delian League** with many poleis. All paid money
 - Task: Match: what happened at this place?
 - Answer format: match each item on the left with one on the right
 - Solution: Marathon – The Athenians defeat a Persian army.; Salamis – The Greek fleet defeats the Persians at sea.; Delphi – The oracle gives the saying about the wooden wall.
-- Explanation: Places and events belong together.
+- Explanation: At Marathon Athens fought on land, at Salamis at sea. The advice came from Delphi.
 - Link: [../?via=tutor#orte-ereignisse](../?via=tutor#orte-ereignisse)
 
 ### Exercise folgen
 
-- Task: Which statement about the results of the Persian Wars can be justified with this page?
+- Task: Which statement about the results of the Persian Wars can you justify with this page?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Athens became the leading sea power, and many poleis paid into the League. – The League made Athens powerful.
   - ✗ Athens lost its fleet and had to hand it to the Spartans. – Athens built up a large fleet.
   - ✗ The poleis joined together into a single state. – They stayed independent; only Athens led a league.
   - ✗ The Persian empire fell apart and the Persians were driven out of Asia. – The Persian empire remained.
+  - ✓ Athens became the leading sea power, and many poleis paid into the League. – The League made Athens powerful.
 - Solution: Athens became the leading sea power, and many poleis paid into the League.
-- Explanation: The victory made Athens strong and gave the League its power.
+- Explanation: After the victory Athens was strong at sea. So it could lead the League and grew even more powerful.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)

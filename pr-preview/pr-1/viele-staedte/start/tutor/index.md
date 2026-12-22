@@ -43,13 +43,15 @@ Wiederholung: Wo liegt die Antike auf dem Zeitstrahl?
 
 **Leitfrage dieses Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
 
-Kannst du das schon? Du bist hier richtig, wenn du die Epochen kennst. Dazu gehört der Baustein „Epochen der Geschichte“. Er sagt: Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige Reihenfolge bringen und ungefähr datieren.
+Kannst du das schon? Für dieses Kapitel solltest du die vier Epochen der Geschichte kennen: Urgeschichte, Antike, Mittelalter und Neuzeit. Bring sie in die richtige Reihenfolge. Du solltest auch ungefähr wissen, wann sie waren.
 
-Die Antike beginnt mit den ersten Hochkulturen, zum Beispiel in Ägypten. Die Griechen leben in der Antike. Auf dem Zeitstrahl siehst du, wo ihre Zeit liegt.
+Die Griechen, um die es hier geht, lebten in der Antike. Die Antike beginnt mit den ersten Hochkulturen, zum Beispiel in Ägypten.
 
-Interaktiv: Zeitstrahl mit vier Epochen: Urgeschichte, Antike, Mittelalter, Neuzeit. Hervorgehoben ist Griechenland von etwa 800 v. Chr. bis 30 v. Chr. in der Antike. Davor schon eingetragen: Ägypten um 3000 v. Chr.
+Wann lebten die alten Griechen, verglichen mit den anderen Epochen? Das zeigt der Zeitstrahl.
+
+Interaktiv: Zeitstrahl mit vier Epochen: Urgeschichte, Antike, Mittelalter, Neuzeit. Hervorgehoben ist Griechenland von etwa 800 v. Chr. bis 30 v. Chr. in der Antike. Zum Vergleich: Beginn der Hochkultur in Ägypten um 3000 v. Chr.
 
 Kurztest: Welche Epoche beginnt nach der Antike?
 - Die Urgeschichte: Die Urgeschichte liegt vor der Antike.
-- Das Mittelalter ✓: Die Reihenfolge ist Urgeschichte, Antike, Mittelalter, Neuzeit.
 - Die Neuzeit: Die Neuzeit kommt erst nach dem Mittelalter.
+- Das Mittelalter ✓: Die Reihenfolge ist Urgeschichte, Antike, Mittelalter, Neuzeit.
