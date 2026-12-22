@@ -16,17 +16,25 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Leitfrage des Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
+          de: >-
+            **Leitfrage des Kapitels: Was verband die Griechen, obwohl sie in vielen eigenen Städten lebten?**
 
 
-            Auf dieser Seite lernst du: Warum gab es in Griechenland viele kleine Stadtstaaten, und was gehört zu einer Polis?
-            Du weißt schon, dass die Griechen in der Antike leben. Jetzt schaust du auf die Landschaft."
-          en:
-            "**Guiding question of the chapter: What held the Greeks together although they lived in many cities of their own?**
+            Auf dieser Seite lernst du: Warum gab es in Griechenland so viele kleine Stadtstaaten? Und was gehörte zu
+            einer Polis? Du weißt schon, dass die Griechen in der Antike lebten. Jetzt schaust du dir ihre Landschaft
+            an, denn sie erklärt viel.
+          en: >-
+            **Guiding question of the chapter: What held the Greeks together although they lived in many cities of their
+            own?**
 
 
-            On this page you learn: Why did Greece have many small city-states, and what belongs to a polis? You already know
-            that the Greeks live in ancient times. Now you look at the landscape."
+            On this page you learn: Why were there so many small city-states in Greece? And what belonged to a polis?
+            You already know that the Greeks lived in ancient times. Now you look at their landscape, because it
+            explains a lot.
+      - type: text
+        text:
+          de: Welche Städte regierten sich um 700 v. Chr. selbst? Das zeigt die Karte.
+          en: Which cities governed themselves about 700 BC? The map shows this.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -84,21 +92,21 @@ blocks:
               en: Use the arrow keys to change the stage.
         nojs:
           de:
-            "Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos (Argolis)
-            und Elis mit Olympia sind eigene Gebiete, getrennt durch Berge und Meer."
+            "Karte von Griechenland um 700 v. Chr.: Athen (Attika), Sparta (Lakonien), Korinth, Theben (Böotien), Argos
+            (Argolis) und Elis mit Olympia sind eigene Gebiete, getrennt durch Berge und Meer."
           en:
             "Map of Greece about 700 BC: Athens (Attica), Sparta (Laconia), Corinth, Thebes (Boeotia), Argos (Argolis) and Elis
             with Olympia are areas of their own, separated by mountains and sea."
       - type: text
         text:
           de:
-            "Schau auf die Karte: Griechenland besteht aus Halbinseln, Bergen und vielen Inseln. Zwischen den Tälern liegen
-            hohe Berge. Wer von einem Tal ins nächste will, geht zu Fuß lange oder fährt mit dem Schiff. Eine große Straße durch
-            das ganze Land gibt es nicht."
+            "Die Karte zeigt: Griechenland besteht aus Halbinseln, Bergen und vielen Inseln. Hohe Berge trennten die Täler
+            voneinander. Wer von einem Tal ins nächste wollte, musste lange zu Fuß gehen oder mit dem Schiff fahren.
+            Eine große Straße durch das ganze Land gab es nicht."
           en:
-            "Look at the map: Greece is made of peninsulas, mountains and many islands. High mountains lie between the valleys.
-            Anyone who wants to go from one valley to the next walks a long way or goes by ship. There is no big road through
-            the whole country."
+            "The map shows: Greece is made of peninsulas, mountains and many islands. High mountains separated the valleys.
+            Anyone who wanted to go from one valley to the next had to walk a long way or go by ship. There was no big
+            road through the whole country."
   - type: section
     id: lernen
     title:
@@ -107,46 +115,57 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Darum entstanden viele kleine Gemeinschaften. Jede hatte eine Stadt in der Mitte und Land ringsum. Eine solche Stadt
-            mit ihrem Umland nennen die Griechen **Polis**. Die Mehrzahl heißt **Poleis**. Jede Polis macht ihre eigenen Gesetze,
-            hat ihr eigenes Heer und oft eigene Münzen. Man spricht von **Stadtstaaten**.
-          en:
-            So many small communities grew up. Each had a city in the middle and land around it. The Greeks call such a city
-            with its land a **polis**. The plural is **poleis**. Each polis makes its own laws, has its own army and often its
-            own coins. We speak of **city-states**.
+          de: >-
+            Deshalb lebten die Menschen in vielen kleinen Gemeinschaften. Jede hatte eine Stadt in der Mitte und Land
+            ringsum, das Umland. Eine solche Stadt mit ihrem Umland nannten die Griechen **Polis**, in der Mehrzahl
+            **Poleis**.
+
+
+            Jede Polis bestimmte selbst über sich. Sie machte ihre eigenen Gesetze, hatte ihr eigenes Heer und oft
+            eigene Münzen. Deshalb nennen wir die Poleis auch **Stadtstaaten**.
+          en: >-
+            That is why people lived in many small communities. Each had a city in the middle and land around it, the
+            countryside. The Greeks called such a city with its countryside a **polis**, in the plural **poleis**.
+
+
+            Each polis decided its own affairs. It made its own laws, had its own army and often its own coins. That is
+            why we also call the poleis **city-states**.
       - type: definition
         term:
           de: Polis
           en: Polis
         explanation:
-          de: "Eine Polis ist ein Stadtstaat: eine Stadt mit dem Land ringsum, die sich selbst regiert. Die Mehrzahl heißt Poleis."
-          en: "A polis is a city-state: a city with the land around it that governs itself. The plural is poleis."
+          de: "Eine Polis war ein Stadtstaat: eine Stadt mit ihrem Umland, die sich selbst regierte. Die Mehrzahl heißt Poleis."
+          en: "A polis was a city-state: a city with its countryside that governed itself. The plural is poleis."
       - type: definition
         term:
           de: Akropolis
           en: Acropolis
         explanation:
-          de: Die Akropolis ist der Burgberg einer Polis. Oben stehen Tempel.
-          en: The acropolis is the hill fort of a polis. Temples stand on top.
+          de: Die Akropolis war der Burgberg einer Polis. Oben standen Tempel.
+          en: The acropolis was the hill fort of a polis. Temples stood on top.
       - type: definition
         term:
           de: Agora
           en: Agora
         explanation:
-          de: Die Agora ist der Marktplatz einer Polis. Dort kaufen die Menschen ein, treffen sich und reden über Politik.
-          en: The agora is the market square of a polis. People shop there, meet and talk about politics.
+          de: Die Agora war der Marktplatz einer Polis. Dort kauften die Menschen ein, trafen sich und redeten über Politik.
+          en: The agora was the market square of a polis. People shopped there, met and talked about politics.
+      - type: text
+        text:
+          de: Welche Teile gehörten zu einer Polis? Das zeigt die Zeichnung.
+          en: Which parts belonged to a polis? The drawing shows this.
       - type: labelled-figure
         image: images/polis-plan.svg
         alt:
           de:
-            Zeichnung einer Polis. Links oben (A) ein Burgberg mit Tempel, die Akropolis. In der Mitte (B) ein Platz mit Säulenhallen,
-            die Agora. Rechts um die Stadt läuft eine dicke Mauer (C). Außerhalb der Mauer liegen grüne Felder (D). Rechts am
-            Meer ist ein Hafen mit zwei Schiffen (E).
+            Zeichnung einer Polis. Links oben (A) ein Burgberg mit Tempel, die Akropolis. In der Mitte (B) ein Platz mit
+            Säulenhallen, die Agora. Rechts um die Stadt läuft eine dicke Mauer (C). Außerhalb der Mauer liegen grüne
+            Felder (D). Rechts am Meer ist ein Hafen mit zwei Schiffen (E).
           en:
             Drawing of a polis. Top left (A) a hill with a temple, the acropolis. In the middle (B) a square with colonnades,
-            the agora. A thick wall (C) runs round the town on the right. Outside the wall lie green fields (D). On the right
-            by the sea is a harbour with two ships (E).
+            the agora. A thick wall (C) runs round the town on the right. Outside the wall lie green fields (D). On the
+            right by the sea is a harbour with two ships (E).
         legend: true
         labels:
           - marker: A
@@ -185,8 +204,12 @@ blocks:
         licence: CC-BY-4.0
         author: Oliver Jägle
         caption:
-          de: "Eine Polis: Stadt mit Burgberg, Markt, Mauer, Hafen und Land ringsum. Das ist eine Darstellung, keine Quelle."
-          en: "A polis: a city with hill fort, market, wall, harbour and land around it. This is a modern drawing, not a source."
+          de:
+            "Eine Polis: Stadt mit Burgberg, Marktplatz, Mauer, Hafen und Umland. Die Zeichnung ist von heute, sie ist keine
+            Quelle."
+          en:
+            "A polis: a city with hill fort, market square, wall, harbour and countryside. This is a modern drawing, not a
+            source."
       - type: note
         title:
           de: Merke
@@ -195,11 +218,11 @@ blocks:
           - type: text
             text:
               de:
-                "Eine Polis ist **mehr als die Stadt**: Zu ihr gehören auch die Felder und Dörfer ringsum. Und Griechenland war
-                **kein** gemeinsames Land mit einer Regierung."
+                "Eine Polis war **mehr als die Stadt**: Auch die Felder und Dörfer ringsum gehörten dazu. Und Griechenland war
+                damals **kein** gemeinsames Land mit einer Regierung."
               en:
-                "A polis is **more than the town**: the fields and villages around it belong to it too. And Greece was **not**
-                one country with one government."
+                "A polis was **more than the town**: the fields and villages around it belonged to it too. And at that time Greece
+                was **not** one country with one government."
   - type: section
     id: uebung
     title:
@@ -210,17 +233,12 @@ blocks:
         type: single-choice
         text:
           de:
-            Um 700 v. Chr. erzählt ein Reisender, in Griechenland gebe es Hunderte selbstständiger Städte. Wie erklärst du das
-            am besten?
-          en: About 700 BC a traveller says that Greece has hundreds of independent cities. How do you best explain this?
+            Um 700 v. Chr. erzählt ein Reisender, in Griechenland gebe es Hunderte Städte, die sich selbst regieren. Wie
+            erklärst du das am besten?
+          en:
+            About 700 BC a traveller says that Greece has hundreds of cities that govern themselves. How do you best explain
+            this?
         options:
-          - text:
-              de: Gebirge und Meer trennten die Täler, daher regelte jede Gemeinschaft ihre Dinge selbst.
-              en: Mountains and sea separated the valleys, so each community ran its own affairs.
-            correct: true
-            info:
-              de: "Genau: Wege waren lang, jede Gemeinschaft blieb für sich."
-              en: "Right: routes were long, so each community stayed on its own."
           - text:
               de: Ein mächtiger König hatte das Land in viele Städte zur Verwaltung aufgeteilt.
               en: A powerful king had divided the land into many cities for administration.
@@ -236,6 +254,13 @@ blocks:
               de: Sie hatten gemeinsame Götter. Der Grund liegt in der Landschaft.
               en: They had gods in common. The reason lies in the landscape.
           - text:
+              de: Gebirge und Meer trennten die Täler, deshalb regelte jede Gemeinschaft ihre Dinge selbst.
+              en: Mountains and sea separated the valleys, so each community ran its own affairs.
+            correct: true
+            info:
+              de: "Genau: Die Wege waren lang, deshalb blieb jede Gemeinschaft für sich."
+              en: "Right: routes were long, so each community stayed on its own."
+          - text:
               de: Fremde Eroberer hatten das Land nach und nach in Stadtgebiete geteilt.
               en: Foreign conquerors had gradually divided the land into city territories.
             correct: false
@@ -243,8 +268,8 @@ blocks:
               de: Die Poleis wuchsen von innen, nicht durch Eroberer.
               en: The poleis grew from within, not through conquerors.
         explanation:
-          de: Die Landschaft trennte die Täler. So blieben die Gemeinschaften klein und unabhängig.
-          en: The landscape separated the valleys. So the communities stayed small and independent.
+          de: Berge und Meer trennten die Täler. Deshalb blieben die Gemeinschaften klein und selbstständig.
+          en: Mountains and sea separated the valleys. That is why the communities stayed small and independent.
       - id: teile-polis
         type: matching
         text:
@@ -260,8 +285,8 @@ blocks:
                 "Zeichnung einer Polis mit fünf markierten Teilen A bis E: Burgberg mit Tempel links oben (A), Marktplatz in der
                 Mitte (B), Stadtmauer rechts (C), Felder unten links (D), Hafen am Meer rechts (E)."
               en:
-                "Drawing of a polis with five marked parts A to E: hill with temple top left (A), market square in the middle
-                (B), city wall on the right (C), fields bottom left (D), harbour by the sea on the right (E)."
+                "Drawing of a polis with five marked parts A to E: hill with temple top left (A), market square in the middle (B),
+                city wall on the right (C), fields bottom left (D), harbour by the sea on the right (E)."
             legend: false
             labels:
               - marker: A
@@ -302,8 +327,8 @@ blocks:
         pairsFrom: material
         explanation:
           de:
-            Auf der Zeichnung steht A für den Burgberg mit Tempeln, B für den Marktplatz, C für die Mauer, D für die Felder
-            und E für den Hafen.
+            Auf der Zeichnung steht A für den Burgberg mit Tempeln, B für den Marktplatz, C für die Mauer, D für die Felder und
+            E für den Hafen.
           en: In the drawing A is the hill fort with temples, B the market square, C the wall, D the fields and E the harbour.
       - id: ein-staat
         type: true-false
@@ -316,35 +341,16 @@ blocks:
             they live in the same state."
         answer: false
         explanation:
-          de: Sprache und Götter verbanden sie, aber Athen und Sparta waren zwei Poleis mit eigenen Gesetzen und Heeren.
-          en: Language and gods linked them, but Athens and Sparta were two poleis with laws and armies of their own.
+          de:
+            Sprache und Götter verbanden die beiden. Trotzdem waren Athen und Sparta zwei Poleis mit eigenen Gesetzen und
+            Heeren.
+          en: Language and gods linked the two. Still, Athens and Sparta were two poleis with laws and armies of their own.
       - id: gehoert-polis
         type: multiple-choice
         text:
-          de: Was gehört zu einer Polis? Wähle alles, was stimmt.
-          en: What belongs to a polis? Choose everything that is true.
+          de: Was gehörte zu einer Polis? Wähle alles, was stimmt.
+          en: What belonged to a polis? Choose everything that is true.
         options:
-          - text:
-              de: Die Stadt mit Burgberg und Marktplatz
-              en: The town with hill fort and market square
-            correct: true
-            info:
-              de: Das Zentrum der Polis.
-              en: The centre of the polis.
-          - text:
-              de: Die Dörfer und Felder rund um die Stadt
-              en: The villages and fields around the town
-            correct: true
-            info:
-              de: Auch das Umland gehört zur Polis.
-              en: The countryside belongs to the polis too.
-          - text:
-              de: Eigene Gesetze und ein eigenes Heer
-              en: Its own laws and its own army
-            correct: true
-            info:
-              de: Jede Polis regelte das selbst.
-              en: Each polis arranged this itself.
           - text:
               de: Ein gemeinsames Heer aller Griechen
               en: A common army of all Greeks
@@ -353,12 +359,33 @@ blocks:
               de: Ein solches Heer gab es nicht. Heere gehörten den einzelnen Poleis.
               en: There was no such army. Armies belonged to the single poleis.
           - text:
+              de: Die Stadt mit Burgberg und Marktplatz
+              en: The town with hill fort and market square
+            correct: true
+            info:
+              de: Sie war die Mitte der Polis.
+              en: It was the centre of the polis.
+          - text:
               de: Nur die Stadtmauer und das, was innerhalb liegt
               en: Only the city wall and what lies inside
             correct: false
             info:
               de: Die Polis umfasste auch das Land draußen.
               en: The polis also included the land outside.
+          - text:
+              de: Die Dörfer und Felder rund um die Stadt
+              en: The villages and fields around the town
+            correct: true
+            info:
+              de: Auch das Umland gehörte zur Polis.
+              en: The countryside belonged to the polis too.
+          - text:
+              de: Eigene Gesetze und ein eigenes Heer
+              en: Its own laws and its own army
+            correct: true
+            info:
+              de: Jede Polis regelte das selbst.
+              en: Each polis arranged this itself.
         explanation:
-          de: Eine Polis ist Stadt und Umland mit eigenen Gesetzen und eigenem Heer.
-          en: A polis is a town and its land with its own laws and its own army.
+          de: Eine Polis war eine Stadt mit ihrem Umland. Sie hatte eigene Gesetze und ein eigenes Heer.
+          en: A polis was a city with its countryside. It had its own laws and its own army.

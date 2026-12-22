@@ -3,7 +3,8 @@ title:
   de: Die Demokratie in Athen
   en: Democracy in Athens
 description:
-  de: "Wie die Demokratie in Athen um 430 v. Chr. funktionierte: Volksversammlung, Rat, Strategen, Volksgerichte und Scherbengericht."
+  de: "So funktionierte die Demokratie in Athen um 430 v. Chr.: Volksversammlung, Rat, Strategen, Volksgerichte und
+    Scherbengericht."
   en: "How democracy worked in Athens about 430 BC: assembly, council, generals, people's courts and ostracism."
 competencies:
   - attische-demokratie
@@ -19,13 +20,17 @@ blocks:
           de: "**Leitfrage des Kapitels: Wer durfte in Athen mitbestimmen, und was ist heute anders?**
 
 
-            Auf dieser Seite lernst du: Wie funktionierte die Demokratie in Athen? Du kennst Athen schon als Polis. Das Schaubild
-            zeigt die Ordnung um 430 v. Chr. Lies die Pfeile: Wer setzt wen ein, wer kontrolliert wen?"
+            Auf dieser Seite lernst du: Wie funktionierte die Demokratie in Athen? Du kennst Athen schon als Polis.
+
+
+            Der Zeitstrahl beantwortet zuerst die Frage: Wann gab es diese Demokratie?"
           en: "**Guiding question of the chapter: Who could have a say in Athens, and what is different today?**
 
 
-            On this page you learn: How did democracy work in Athens? You already know Athens as a polis. The diagram shows the
-            order about 430 BC. Read the arrows: who appoints whom, who checks whom?"
+            On this page you learn: How did democracy work in Athens? You already know Athens as a polis.
+
+
+            The timeline first answers this question: when did this democracy exist?"
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -38,8 +43,8 @@ blocks:
               en: Athenian democracy
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
-              en: "Scale: the big timeline"
+              de: "Die ganze Zeitleiste. Bei ≈ ist sie stark gekürzt."
+              en: "The whole timeline. At ≈ it is cut very short."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -68,29 +73,46 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Zum Vergleich:"
+              en: "For comparison:"
             kaestchen:
               de: Ein Kästchen ist ein Jahr.
               en: One box is one year.
             satz:
               de: "Zeitstrahl: Die Demokratie in Athen von 508 v. Chr. bis 322 v. Chr., in der Antike."
               en: "Timeline: democracy in Athens from 508 BC to 322 BC, in ancient times."
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
           frueher:
             - name:
                 de: Ägypten
                 en: Egypt
               jahr: -3000
         nojs:
-          de: "Zeitstrahl: Die Demokratie in Athen besteht etwa von 508 bis 322 v. Chr., mitten in der Antike."
-          en: "Timeline: democracy in Athens lasts from about 508 to 322 BC, in the middle of ancient times."
+          de: "Zeitstrahl: Die Demokratie in Athen bestand etwa von 508 bis 322 v. Chr., mitten in der Antike."
+          en: "Timeline: democracy in Athens lasted from about 508 to 322 BC, in the middle of ancient times."
+      - type: text
+        text:
+          de:
+            "Das Schaubild beantwortet die Frage: Wer hatte um 430 v. Chr. in Athen welche Aufgabe? Unter dem Schaubild steht
+            alles noch einmal in Sätzen.
+
+
+            Achte darauf, wer wen kontrolliert: Die Volksversammlung und die Volksgerichte kontrollieren die Strategen."
+          en:
+            "The diagram answers this question: who had which task in Athens about 430 BC? Below the diagram you find it all
+            again in sentences.
+
+
+            Look at who checks whom: the assembly and the people's courts check the generals."
       - type: vue-component
         component: SchaubildAnzeige
         props:
           kaesten:
             - id: volk
               art: volk
-              platz: unten
+              platz: unten-links
               name:
                 de: Bürger
                 en: Citizens
@@ -198,11 +220,11 @@ blocks:
                 en: form
             - id: setzt-ein
               text:
-                de: setzt ein
-                en: appoints
+                de: bestimmt per Los
+                en: draws lots for
               mehr:
-                de: setzen ein
-                en: appoint
+                de: bestimmen per Los
+                en: draw lots for
             - id: waehlt
               text:
                 de: wählt
@@ -242,8 +264,8 @@ blocks:
               de: bis
               en: until
             liste:
-              de: "Die Pfeile als Sätze:"
-              en: "The arrows as sentences:"
+              de: "Das Schaubild in Sätzen:"
+              en: "The diagram in sentences:"
             volk:
               de: Volk
               en: People
@@ -261,12 +283,13 @@ blocks:
               en: "Diagram: Athens about 430 BC"
         nojs:
           de:
-            "Schaubild der Demokratie in Athen: Die Bürger bilden die Volksversammlung, setzen per Los den Rat der 500 und die
-            Volksgerichte ein und wählen die 10 Strategen. Der Rat berät die Volksversammlung. Volksversammlung und Volksgerichte
-            kontrollieren die Strategen."
+            "Schaubild der Demokratie in Athen: Die Bürger bilden die Volksversammlung und wählen die 10 Strategen. Den Rat der
+            500 und die Volksgerichte bestimmen sie per Los. Der Rat berät die Volksversammlung. Volksversammlung und
+            Volksgerichte kontrollieren die Strategen."
           en:
-            "Diagram of democracy in Athens: the citizens form the assembly, appoint the Council of 500 and the people's courts
-            by lot, and elect the 10 generals. The council advises the assembly. Assembly and courts check the generals."
+            "Diagram of democracy in Athens: the citizens form the assembly and elect the 10 generals. They draw lots for the
+            Council of 500 and the people's courts. The council advises the assembly. Assembly and courts check the
+            generals."
   - type: section
     id: lernen
     title:
@@ -276,22 +299,50 @@ blocks:
       - type: text
         text:
           de:
-            "**Demokratie** heißt „Herrschaft des Volkes“. In Athen bestimmten die **Bürger** selbst mit. Sie trafen sich auf
-            einem Hügel, der Pnyx, zur **Volksversammlung**. Dort beschlossen sie Gesetze, über Krieg und Frieden und über Geld.
+            "**Das Volk herrscht.** **Demokratie** heißt „Herrschaft des Volkes“. In Athen entschieden die **Bürger** selbst.
 
 
-            Ein **Rat der 500** bereitete die Beschlüsse vor. Seine Mitglieder wurden per **Los** bestimmt, für ein Jahr. Auch
-            viele andere Ämter gab es per Los: So kam jeder einmal dran. Nur die zehn **Strategen** (Heerführer) wurden gewählt,
-            denn sie mussten etwas können. **Volksgerichte** sprachen Recht. Dort urteilten viele Geschworene: Bürger, die als
+            **Die Volksversammlung entschied.** Die Bürger aus Athen und aus Attika, dem Land rund um die Stadt, trafen
+            sich auf einem Hügel, der Pnyx. Dort beschlossen sie Gesetze. Sie entschieden auch über Krieg, Frieden und
+            Geld.
+
+
+            **Der Rat bereitete vor.** Damit die Versammlung entscheiden konnte, bereitete ein **Rat der 500** die
+            Beschlüsse vor.
+
+
+            **Das Los verteilte Ämter.** Die Mitglieder des Rates wurden für ein Jahr per **Los** bestimmt. Auch viele
+            andere Ämter verloste man. So hatte jeder Bürger die Chance, an die Reihe zu kommen.
+
+
+            **Strategen wurden gewählt.** Die zehn **Strategen** (Heerführer) loste man nicht aus. Wer ein Heer führt,
+            muss etwas können. Deshalb wählten die Bürger die Fähigsten.
+
+
+            **Bürger sprachen Recht.** In den **Volksgerichten** urteilten viele Geschworene. Das waren Bürger, die als
             Richter dienten."
           en:
-            '**Democracy** means "rule of the people". In Athens the **citizens** took part in decisions themselves. They met
-            on a hill, the Pnyx, for the **assembly**. There they decided laws, war and peace, and money.
+            '**The people rule.** **Democracy** means "rule of the people". In Athens the **citizens** made the decisions
+            themselves.
 
 
-            A **Council of 500** prepared the decisions. Its members were chosen by **lot**, for one year. Many other offices
-            were filled by lot too: so everyone got a turn. Only the ten **generals** (army leaders) were elected, because they
-            needed skills. **People''s courts** gave judgement. Many jurors, citizens serving as judges, decided there.'
+            **The assembly decided.** The citizens from Athens and from Attica, the land around the city, met on a hill,
+            the Pnyx. There they passed laws. They also decided on war, peace and money.
+
+
+            **The council prepared.** So that the assembly could decide, a **Council of 500** prepared the decisions.
+
+
+            **The lot shared out offices.** The members of the council were chosen by **lot** for one year. Many other
+            offices were filled by lot too. So every citizen had a chance to get a turn.
+
+
+            **Generals were elected.** The ten **generals** (army leaders) were not chosen by lot. Whoever leads an army
+            needs skill. That is why the citizens elected the ablest.
+
+
+            **Citizens gave judgement.** In the **people''s courts** many jurors decided. These were citizens who served
+            as judges.'
       - type: definition
         term:
           de: Demokratie
@@ -302,18 +353,32 @@ blocks:
       - type: definition
         term:
           de: Los
-          en: Lot
+          en: Drawing lots
         explanation:
           de: Beim Los entscheidet der Zufall, wer ein Amt bekommt. So hat jeder dieselbe Chance.
-          en: With a lot, chance decides who gets an office. So everyone has the same chance.
+          en: "Drawing lots: chance decides who gets an office. So everyone has the same chance."
       - type: text
         text:
-          de:
-            Wer zu mächtig wurde, konnte weggeschickt werden. Beim **Scherbengericht** schrieben die Bürger einen Namen auf
-            eine Tonscherbe. Wer die meisten Scherben bekam, musste Athen für zehn Jahre verlassen.
-          en:
-            Anyone who became too powerful could be sent away. In **ostracism** the citizens wrote a name on a pottery shard.
-            The person with the most shards had to leave Athens for ten years.
+          de: >-
+            **Schutz vor zu viel Macht.** Die Athener fürchteten, dass ein einzelner Mann zu mächtig wird und allein
+            herrscht. Deshalb konnten sie ihn wegschicken.
+
+
+            Beim **Scherbengericht** ritzte jeder Bürger einen Namen in eine Tonscherbe. Wer die meisten Scherben bekam,
+            musste Athen für zehn Jahre verlassen.
+
+
+            Wie sah so eine Scherbe aus? Das Foto zeigt eine echte.
+          en: >-
+            **Protection against too much power.** The Athenians feared that one man might become too powerful and rule
+            alone. That is why they could send him away.
+
+
+            In **ostracism** each citizen scratched a name into a pottery shard. The person with the most shards had to
+            leave Athens for ten years.
+
+
+            What did such a shard look like? The photo shows a real one.
       - type: definition
         term:
           de: Scherbengericht
@@ -340,6 +405,31 @@ blocks:
         source: https://commons.wikimedia.org/wiki/File:Ostracon_with_the_name_of_Themistocles.jpg
         licence: CC-BY-4.0
         author: Marsyas
+      - type: text
+        text:
+          de: >-
+            **Lob für die Demokratie.** Wie sahen die Athener selbst ihre Demokratie? Der Politiker Perikles lobte sie
+            in einer Rede für gefallene Soldaten. Er wollte die Toten ehren und den Lebenden Mut machen. Er spricht von
+            der „Verfassung“. Das sind die Regeln, nach denen ein Staat regiert wird.
+
+
+            Die Tonscherbe auf dem Foto ist ein **Überrest**: Sie stammt selbst aus der damaligen Zeit. Die Rede kennen
+            wir nur als **Tradition**: Jemand hat sie aufgeschrieben, um davon zu berichten, und andere haben den Text
+            abgeschrieben.
+
+
+            Das Quellenkärtchen unter dem Zitat beantwortet: Wer hat die Rede überliefert, wann und wozu?
+          en: >-
+            **Praise for democracy.** How did the Athenians themselves see their democracy? The politician Pericles
+            praised it in a speech for fallen soldiers. He wanted to honour the dead and give courage to the living. He
+            speaks of the "constitution". These are the rules by which a state is governed.
+
+
+            The pottery shard in the photo is **remains**: it comes from that time itself. We know the speech only as
+            **tradition**: someone wrote it down to report it, and others copied the text.
+
+
+            The source card below the quotation answers: who passed on the speech, when and why?
       - type: quote
         text:
           de: Unsere Verfassung heißt Demokratie, weil der Staat nicht auf wenigen, sondern auf der Mehrheit ruht.
@@ -352,8 +442,8 @@ blocks:
             de: Geschichte des Peloponnesischen Krieges 2,37, freie Übersetzung
             en: History of the Peloponnesian War 2.37, free translation
           year:
-            de: um 400 v. Chr.
-            en: um 400 BC
+            de: um 400 v. Chr
+            en: about 400 BC
         source:
           de: Thukydides 2,37, eigene freie Übersetzung
           en: Thucydides 2.37, own free translation
@@ -382,8 +472,8 @@ blocks:
               en: For the Athenians, later for readers
           - - de: Warum?
               en: Why?
-            - de: Perikles lobt Athen. Thukydides hat die Worte vermutlich selbst geformt.
-              en: Pericles praises Athens. Thucydides probably shaped the words himself.
+            - de: Perikles will Athen loben. Die Worte hat vermutlich Thukydides selbst geformt.
+              en: Pericles wants to praise Athens. Thucydides probably shaped the words himself.
           - - de: Überrest oder Tradition?
               en: Remains or tradition?
             - de: "Tradition: abgeschriebene Handschriften"
@@ -391,14 +481,17 @@ blocks:
         rowHeaders: true
       - type: text
         text:
-          de:
-            "**Auf der Agora:** Ein Bürger, **Demetrios** (erfundener Töpfer), sagt: „Ich gehe morgen zur Volksversammlung.
-            Dort stimme ich mit, wenn es um die Schiffe geht.“ Ob alle so mitbestimmen durften, fragst du ihn auf der Seite „Wer
-            durfte mitbestimmen?“."
+          de: "**Auf der Agora.** **Demetrios** ist ein Töpfer, den wir erfunden haben. Er sagt: „Morgen gehe ich zur
+            Volksversammlung. Es geht um die Schiffe, da will ich mitstimmen.“
+
+
+            Durften alle so mitbestimmen wie er? Das erfährst du auf der Seite „Wer durfte mitbestimmen?“."
           en:
-            '**On the agora:** A citizen, **Demetrios** (an invented potter), says: "Tomorrow I am going to the assembly. I
-            vote there when it is about the ships." You will ask him whether everyone could have a say like that on the page "Who
-            could have a say?".'
+            '**On the agora.** **Demetrios** is a potter whom we have invented. He says: "Tomorrow I am going to the assembly.
+            It is about the ships, so I want to vote."
+
+
+            Could everyone have a say like him? You will find out on the page "Who could have a say?".'
   - type: section
     id: uebung
     title:
@@ -415,8 +508,8 @@ blocks:
               de: Volksversammlung
               en: Assembly
             right:
-              de: Alle Bürger beschließen Gesetze und über Krieg
-              en: All citizens decide laws and war
+              de: Alle Bürger beschließen Gesetze und Krieg
+              en: All citizens decide on laws and war
           - left:
               de: Rat der 500
               en: Council of 500
@@ -436,8 +529,8 @@ blocks:
               de: Geschworene sprechen Recht
               en: Jurors give judgement
         explanation:
-          de: Jede Einrichtung hatte eine eigene Aufgabe; zusammen hielten sie die Macht verteilt.
-          en: Each institution had its own task; together they spread the power.
+          de: Jede Einrichtung hatte eine eigene Aufgabe. So lag die Macht nicht bei einem allein.
+          en: Each institution had its own task. So the power did not lie with one person alone.
       - id: quelle-demokratie
         type: single-choice
         text:
@@ -458,21 +551,14 @@ blocks:
                 de: Geschichte des Peloponnesischen Krieges 2,37, freie Übersetzung
                 en: History of the Peloponnesian War 2.37, free translation
               year:
-                de: um 400 v. Chr.
-                en: um 400 BC
+                de: um 400 v. Chr
+                en: about 400 BC
             source:
               de: Thukydides 2,37, eigene freie Übersetzung
               en: Thucydides 2.37, own free translation
             licence: CC-BY-4.0
             author: Oliver Jägle
         options:
-          - text:
-              de: Perikles war Politiker und lobte Athen; die Rede sagt nicht, wer zur Mehrheit zählte.
-              en: Pericles was a politician and praised Athens; the speech does not say who belonged to the majority.
-            correct: true
-            info:
-              de: Die Quelle zeigt eine Sicht von Athenern, nicht die aller Menschen dort.
-              en: The source shows a view of Athenians, not of everyone there.
           - text:
               de: Perikles war ein unbeteiligter Fremder, daher gilt jedes Wort als sicher.
               en: Pericles was an uninvolved foreigner, so every word counts as certain.
@@ -488,6 +574,13 @@ blocks:
               de: Thukydides schrieb sie auf; sie ist kein Gesetz.
               en: Thucydides wrote it down; it is not a law.
           - text:
+              de: Perikles war Politiker und lobte Athen; die Rede sagt nicht, wer zur Mehrheit zählte.
+              en: Pericles was a politician and praised Athens; the speech does not say who belonged to the majority.
+            correct: true
+            info:
+              de: Die Quelle zeigt eine Sicht von Athenern, nicht die aller Menschen dort.
+              en: The source shows a view of Athenians, not of everyone there.
+          - text:
               de: Die Rede beschreibt die Verfassung Spartas und lobt dort die Könige.
               en: The speech describes the constitution of Sparta and praises its kings.
             correct: false
@@ -495,21 +588,14 @@ blocks:
               de: Sie handelt von Athen.
               en: It is about Athens.
         explanation:
-          de: Eine Quelle zeigt eine Sicht. Perikles wirbt für Athen und nennt nicht, wer ausgeschlossen war.
-          en: A source shows one view. Pericles promotes Athens and does not name who was excluded.
+          de: Eine Quelle zeigt eine Sicht. Perikles will Athen loben und sagt deshalb nicht, wer ausgeschlossen war.
+          en: A source shows one view. Pericles wants to praise Athens, so he does not say who was excluded.
       - id: strategen-gewaehlt
         type: single-choice
         text:
-          de: Die meisten Ämter in Athen wurden per Los vergeben, die Strategen aber gewählt. Warum?
-          en: Most offices in Athens were filled by lot, but the generals were elected. Why?
+          de: Viele Ämter in Athen wurden verlost, die Strategen aber gewählt. Warum?
+          en: Many offices in Athens were filled by lot, but the generals were elected. Why?
         options:
-          - text:
-              de: Strategen brauchten Können im Krieg, bei anderen Ämtern sollte jeder dieselbe Chance haben.
-              en: Generals needed skill in war, while for other offices everyone should have the same chance.
-            correct: true
-            info:
-              de: Das Los gab allen gleiche Chancen, Wahl suchte die Fähigsten.
-              en: The lot gave everyone equal chances, election looked for the ablest.
           - text:
               de: Strategen waren Adlige, die ihr Amt von ihren Vätern erbten.
               en: Generals were nobles who inherited their office from their fathers.
@@ -517,6 +603,13 @@ blocks:
             info:
               de: Sie wurden jedes Jahr gewählt.
               en: They were elected every year.
+          - text:
+              de: Strategen brauchten Können im Krieg, bei anderen Ämtern sollte jeder dieselbe Chance haben.
+              en: Generals needed skill in war, while for other offices everyone should have the same chance.
+            correct: true
+            info:
+              de: Das Los gab allen gleiche Chancen, Wahl suchte die Fähigsten.
+              en: The lot gave everyone equal chances, election looked for the ablest.
           - text:
               de: Das Los war bei Kriegsführung verboten, weil es als unheilig galt.
               en: The lot was forbidden for warfare because it counted as unholy.
@@ -532,25 +625,18 @@ blocks:
               de: Das Volk wählte sie für ein Jahr.
               en: The people elected them for one year.
         explanation:
-          de: Für Können wählte man, für gleiche Chancen loste man.
-          en: For skill people elected, for equal chances they used the lot.
+          de: Wo es auf Können ankam, wählte man. Wo jeder dieselbe Chance haben sollte, loste man.
+          en: Where skill mattered, people elected. Where everyone should have the same chance, they used the lot.
       - id: versammlung-jahr
         type: single-choice
         text:
           de:
-            Die Volksversammlung tagte etwa 40-mal im Jahr, nur Bürger durften hingehen. Was bedeutete das für einen armen Bauern,
-            der weit entfernt wohnte?
+            Die Volksversammlung tagte etwa 40-mal im Jahr, nur Bürger durften hingehen. Was bedeutete das für einen armen
+            Bauern, der weit entfernt wohnte?
           en:
             The assembly met about 40 times a year and only citizens could attend. What did this mean for a poor farmer who
             lived far away?
         options:
-          - text:
-              de: Er durfte mitbestimmen, konnte aber oft nicht kommen, weil Weg und Arbeit zu viel Zeit kosteten.
-              en: He could have a say but often could not come because the way and the work cost too much time.
-            correct: true
-            info:
-              de: Mitbestimmen heißt auch, Zeit dafür zu haben.
-              en: Having a say also means having time for it.
           - text:
               de: Er wurde für jede Sitzung von der Polis mit einem Esel abgeholt.
               en: He was fetched by the polis with a donkey for each meeting.
@@ -572,9 +658,16 @@ blocks:
             info:
               de: Beschlossen hat die Volksversammlung.
               en: The assembly decided.
+          - text:
+              de: Er durfte mitbestimmen, konnte aber oft nicht kommen, weil Weg und Arbeit zu viel Zeit kosteten.
+              en: He could have a say but often could not come because the way and the work cost too much time.
+            correct: true
+            info:
+              de: Mitbestimmen heißt auch, Zeit dafür zu haben.
+              en: Having a say also means having time for it.
         explanation:
-          de: Die Rechte standen allen Bürgern zu, genutzt haben sie vor allem die, die Zeit hatten.
-          en: The rights belonged to all citizens; mostly those used them who had time.
+          de: Alle Bürger durften kommen. Genutzt haben das Recht aber vor allem die, die Zeit hatten.
+          en: All citizens could attend. But mostly those who had time used this right.
       - id: scherben
         type: single-choice
         text:
@@ -610,5 +703,5 @@ blocks:
               de: Es ging um zehn Jahre Verbannung.
               en: It was about ten years of banishment.
         explanation:
-          de: Das Scherbengericht war ein Mittel gegen zu viel Macht eines einzelnen Mannes.
-          en: Ostracism was a means against too much power of one man.
+          de: Das Scherbengericht sollte verhindern, dass ein einzelner Mann zu viel Macht bekommt.
+          en: Ostracism was meant to stop one man from getting too much power.

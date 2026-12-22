@@ -5,14 +5,19 @@ title:
   de: "Griechenland: Poleis und Demokratie"
   en: "Greece: city-states and democracy"
 intro:
-  de: |
-    Die Griechen lebten nicht in einem Staat, sondern in vielen selbstständigen Städten. Und in einer dieser Städte,
-    in Athen, entstand eine Demokratie, die anders war als unsere. Auf einer Karte des Mittelmeers siehst du, wie
-    die griechische Welt wächst. Auf der Agora von Athen triffst du Menschen und fragst sie, ob sie mitbestimmen
-    dürfen.
-  en: |
-    The Greeks did not live in one state but in many independent cities. In one of them, Athens, a democracy
-    began that was different from ours. On a map of the Mediterranean you see how the Greek world grows. On the
-    agora of Athens you meet people and ask them whether they may have a say.
+  de: >
+    Die alten Griechen lebten nicht in einem Staat, sondern in vielen Städten. Jede Stadt regierte sich selbst. Trotzdem
+    hatten die Griechen vieles gemeinsam. Auf Karten des Mittelmeers siehst du, wie ihre Welt wuchs.
+
+
+    In einer dieser Städte, in Athen, entstand eine Demokratie. Sie war anders als unsere. Auf der Agora, dem Marktplatz
+    von Athen, erzählen dir Menschen, ob sie mitbestimmen dürfen.
+  en: >
+    The ancient Greeks did not live in one state but in many cities. Each city governed itself. Still, the Greeks had a
+    lot in common. On maps of the Mediterranean you see how their world grew.
+
+
+    In one of these cities, Athens, a democracy began. It was different from ours. On the agora, the market square of
+    Athens, people tell you whether they may have a say.
 languages: [de, en]
 chapters: [viele-staedte, demokratie-athen]

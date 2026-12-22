@@ -3,8 +3,8 @@ title:
   de: Die Perserkriege
   en: The Persian Wars
 description:
-  de: Wie die Perserkriege Athen zur führenden Seemacht machten und die Demokratie stärkten.
-  en: How the Persian Wars made Athens the leading sea power and strengthened democracy.
+  de: Warum die Perserkriege Athen zur führenden Seemacht machten und die Demokratie stärkten.
+  en: Why the Persian Wars made Athens the leading sea power and strengthened democracy.
 competencies:
   - perserkriege
 blocks:
@@ -17,11 +17,20 @@ blocks:
       - type: text
         text:
           de:
-            "Auf dieser Seite lernst du: Wie hängen die Perserkriege und die Demokratie zusammen? Die Karte hat drei Stände.
-            Achte auf die dicken Ränder und darauf, wer am Ende die Ägäis beherrscht."
+            "Auf dieser Seite lernst du: Wie hängen die Perserkriege und die Demokratie zusammen? Du weißt schon: In Athen
+            entschieden die Bürger selbst.
+
+
+            Die Karte beantwortet die Frage: Wer beherrschte vor, in und nach den Kriegen welches Gebiet? Sie hat drei
+            Stände. Achte darauf, wer am Ende die Ägäis beherrscht. So heißt das Meer zwischen Griechenland und der
+            heutigen Türkei."
           en:
-            "On this page you learn: How are the Persian Wars and democracy linked? The map has three stages. Look at the thick
-            borders and at who rules the Aegean in the end."
+            "On this page you learn: How are the Persian Wars and democracy linked? You already know: in Athens the citizens
+            made the decisions themselves.
+
+
+            The map answers this question: who ruled which area before, during and after the wars? It has three stages.
+            Look at who rules the Aegean in the end. That is the name of the sea between Greece and what is now Turkey."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -40,15 +49,16 @@ blocks:
               gebiete:
                 - perserreich
                 - mutterland
+                - ionien
               orte:
                 - susa
                 - sardes
                 - athen
               satz:
-                de: "Um 500 v. Chr.: Das Perserreich ist riesig. Die Griechen im Mutterland sind frei, Ionien gehört zu Persien."
-                en: "About 500 BC: the Persian empire is huge. The Greeks in the homeland are free, Ionia belongs to Persia."
+                de: "Um 500 v. Chr.: Das Perserreich ist riesig. Griechenland ist frei, aber Ionien gehört zu Persien."
+                en: "About 500 BC: the Persian empire is huge. Greece is free, but Ionia belongs to Persia."
               ausschnitt:
-                west: 19
+                west: 16
                 ost: 52
                 sued: 28
                 nord: 43
@@ -67,9 +77,9 @@ blocks:
                 - plataiai
               satz:
                 de:
-                  "490 bis 479 v. Chr.: Die Perser greifen Griechenland an. Orte der Schlachten: Marathon, Thermopylen, Salamis,
+                  "490 bis 479 v. Chr.: Die Perser greifen Griechenland an. Gekämpft wird bei Marathon, Thermopylen, Salamis und
                   Plataiai."
-                en: "490 to 479 BC: the Persians attack Greece. Places of the battles: Marathon, Thermopylae, Salamis, Plataea."
+                en: "490 to 479 BC: the Persians attack Greece. There is fighting at Marathon, Thermopylae, Salamis and Plataea."
               ausschnitt:
                 west: 20.0
                 ost: 29.5
@@ -86,8 +96,12 @@ blocks:
               orte:
                 - athen
               satz:
-                de: "Um 450 v. Chr.: Der Attische Seebund unter Führung Athens umfasst viele Inseln und Küsten der Ägäis."
-                en: "About 450 BC: the Delian League led by Athens covers many islands and coasts of the Aegean."
+                de:
+                  "Um 450 v. Chr.: Athen führt den Attischen Seebund, ein Bündnis von Städten am Meer. Sparta führt ein eigenes
+                  Bündnis auf dem Peloponnes, der Halbinsel im Süden."
+                en:
+                  "About 450 BC: Athens leads the Delian League, an alliance of cities by the sea. Sparta leads its own alliance in
+                  the Peloponnese, the peninsula in the south."
               ausschnitt:
                 west: 20.5
                 ost: 28
@@ -120,11 +134,11 @@ blocks:
               en: Use the arrow keys to change the stage.
         nojs:
           de:
-            "Karte des Perserreichs und Griechenlands in drei Ständen: um 500 v. Chr. das große Perserreich, 490 bis 479 v.
-            Chr. die Orte der Schlachten in Griechenland, um 450 v. Chr. der Attische Seebund in der Ägäis."
+            "Karte des Perserreichs und Griechenlands in drei Ständen: um 500 v. Chr. das große Perserreich, 490 bis 479 v. Chr.
+            die Orte der Schlachten in Griechenland, um 450 v. Chr. der Attische Seebund in der Ägäis."
           en:
-            "Map of the Persian empire and Greece in three stages: about 500 BC the huge Persian empire, 490 to 479 BC the places
-            of the battles in Greece, about 450 BC the Delian League in the Aegean."
+            "Map of the Persian empire and Greece in three stages: about 500 BC the huge Persian empire, 490 to 479 BC the
+            places of the battles in Greece, about 450 BC the Delian League in the Aegean."
   - type: section
     id: lernen
     title:
@@ -133,32 +147,47 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Das **Perserreich** war das größte Reich der Welt. Als griechische Städte in Ionien sich gegen die Perser auflehnten,
-            halfen ihnen die Athener. Darauf zogen die Perser gegen Griechenland. Bei **Marathon** siegten die Athener 490 v.
-            Chr. Zehn Jahre später kam der Großkönig Xerxes mit einem riesigen Heer. Die Griechen hielten bei den Thermopylen
-            kurz stand und verloren. Aber bei **Salamis** besiegte die athenische Flotte 480 v. Chr. die Perser auf dem Meer.
-            Ein Jahr später siegten die Griechen auch zu Lande bei Plataiai.
-          en:
-            The **Persian empire** was the biggest empire in the world. When Greek cities in Ionia rebelled against the Persians,
-            the Athenians helped them. The Persians then marched against Greece. At **Marathon** the Athenians won in 490 BC.
-            Ten years later the Great King Xerxes came with a huge army. The Greeks held out briefly at Thermopylae and lost.
-            But at **Salamis** the Athenian fleet defeated the Persians at sea in 480 BC. A year later the Greeks also won on
-            land at Plataea.
-      - type: definition
-        term:
-          de: Perserkriege
-          en: Persian Wars
-        explanation:
-          de: Die Perserkriege sind die Kriege zwischen dem Perserreich und den Griechen von 490 bis 479 v. Chr.
-          en: The Persian Wars are the wars between the Persian empire and the Greeks from 490 to 479 BC.
-      - type: definition
-        term:
-          de: Seemacht
-          en: Sea power
-        explanation:
-          de: Eine Seemacht ist ein Staat, der mit seiner Flotte das Meer und andere Länder beherrscht.
-          en: A sea power is a state that controls the sea and other countries with its fleet.
+          de: >-
+            **Aufstand in Ionien.** Das **Perserreich** war das größte Reich der Welt. In Ionien, an der Küste der
+            heutigen Türkei, lagen griechische Städte. Sie wollten nicht länger unter persischer Herrschaft leben.
+            Deshalb lehnten sie sich auf. Die Athener halfen ihnen, denn die Ionier waren auch Griechen.
+
+
+            **Die Perser schlagen zurück.** Dafür wollte der Großkönig, so hieß der Herrscher der Perser, Athen
+            bestrafen. Sein Heer zog gegen Griechenland. Doch bei **Marathon** siegten 490 v. Chr. die Athener.
+
+
+            **Der zweite Angriff.** Zehn Jahre später kam der Großkönig Xerxes mit einem riesigen Heer. Er wollte die
+            Niederlage rächen und Griechenland unterwerfen. Die Griechen wollten frei bleiben. Bei den Thermopylen
+            hielten sie kurz stand und verloren.
+          en: >-
+            **Revolt in Ionia.** The **Persian empire** was the biggest empire in the world. In Ionia, on the coast of
+            what is now Turkey, there were Greek cities. They no longer wanted to live under Persian rule. That is why
+            they rebelled. The Athenians helped them, because the Ionians were Greeks too.
+
+
+            **The Persians strike back.** The Great King, as the Persian ruler was called, wanted to punish Athens for
+            this. His army marched against Greece. But at **Marathon** the Athenians won in 490 BC.
+
+
+            **The second attack.** Ten years later the Great King Xerxes came with a huge army. He wanted to avenge the
+            defeat and conquer Greece. The Greeks wanted to stay free. At Thermopylae they held out briefly and lost.
+      - type: text
+        text:
+          de: >-
+            **Vor der Schlacht: Rat aus Delphi.** Vor der Schlacht bei Salamis hatten die Athener Angst vor den Persern.
+            Deshalb fragten sie das Orakel in Delphi um Rat. Die Antwort nannte eine „hölzerne Mauer“. Themistokles, ein
+            Politiker aus Athen, sagte: Damit sind unsere Schiffe gemeint.
+
+
+            Das Quellenkärtchen unter dem Spruch beantwortet: Wer hat ihn überliefert, wann und wozu?
+          en: >-
+            **Before the battle: advice from Delphi.** Before the battle of Salamis the Athenians were afraid of the
+            Persians. That is why they asked the oracle at Delphi for advice. The answer spoke of a "wooden wall".
+            Themistocles, a politician from Athens, said: this means our ships.
+
+
+            The source card below the saying answers: who passed it on, when and why?
       - type: quote
         text:
           de: Allein die hölzerne Mauer wird unzerstört bleiben und dir und deinen Kindern helfen.
@@ -171,8 +200,8 @@ blocks:
             de: Historien 7,141, freie Übersetzung
             en: Histories 7.141, free translation
           year:
-            de: um 430 v. Chr.
-            en: um 430 BC
+            de: um 430 v. Chr
+            en: about 430 BC
         source:
           de: Herodot 7,141, eigene freie Übersetzung
           en: Herodotus 7.141, own free translation
@@ -185,8 +214,8 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: Ein Orakelspruch, den die Athener erhielten
-              en: An oracle that the Athenians received
+            - de: Ein Orakelspruch für die Athener
+              en: An oracle for the Athenians
           - - de: Wer?
               en: Who?
             - de: Herodot gibt ihn wieder
@@ -202,11 +231,11 @@ blocks:
           - - de: Warum?
               en: Why?
             - de:
-                Herodot zeigt, wie die Athener auf die Flotte setzten. Themistokles deutete die „Mauer“ als Schiffe, andere meinten
-                eine Mauer aus Holz auf der Akropolis.
+                Herodot will erzählen, warum die Athener auf die Flotte setzten. Themistokles deutete die „Mauer“ als Schiffe.
+                Andere meinten, es sei eine Mauer aus Holz auf der Akropolis.
               en:
-                Herodotus shows how the Athenians put their trust in the fleet. Themistocles read the "wall" as ships; others
-                thought of a wooden fence on the acropolis.
+                Herodotus wants to tell why the Athenians put their trust in the fleet. Themistocles read the "wall" as ships.
+                Others thought it was a wooden wall on the acropolis.
           - - de: Überrest oder Tradition?
               en: Remains or tradition?
             - de: "Tradition: abgeschriebene Handschriften"
@@ -215,17 +244,69 @@ blocks:
       - type: text
         text:
           de:
-            "Danach gründete Athen mit vielen Poleis den **Attischen Seebund**. Alle zahlten Geld, Athen baute dafür eine große
-            Flotte. Wer austreten wollte, wurde mit Gewalt gehalten, zum Beispiel Naxos. Den Sieg zu Lande bei Plataiai führte
-            Sparta an: Athen wurde die führende **Seemacht**. Auf den Schiffen ruderten Tausende ärmere Bürger. Sie sagten: „Wir
-            haben Athen gerettet, also wollen wir mitbestimmen.“ Antike Schriftsteller deuten es so: Das stärkte die Demokratie.
-            Um 450 v. Chr. bekamen Bürger sogar Geld für Ämter, sodass auch Arme sie übernehmen konnten."
+            "**Sieg auf dem Meer.** Deshalb setzten die Athener auf ihre Schiffe. Bei **Salamis** besiegte die athenische Flotte
+            480 v. Chr. die Perser. Ein Jahr später siegten die Griechen auch an Land, bei Plataiai."
           en:
-            'After that Athens founded the **Delian League** with many poleis. All paid money, and Athens built a large fleet
-            with it. Those who wanted to leave were held by force, for example Naxos. Sparta led the victory on land at Plataea:
-            Athens became the leading **sea power**. Thousands of poorer citizens rowed on the ships. They said: "We saved Athens,
-            so we want a say." Ancient writers read it this way: this strengthened democracy. About 450 BC citizens even received
-            pay for holding office, so that poor people could do it too.'
+            "**Victory at sea.** So the Athenians put their trust in their ships. At **Salamis** the Athenian fleet defeated the
+            Persians in 480 BC. A year later the Greeks also won on land, at Plataea."
+      - type: definition
+        term:
+          de: Perserkriege
+          en: Persian Wars
+        explanation:
+          de: Die Perserkriege sind die Kriege zwischen dem Perserreich und den Griechen von 490 bis 479 v. Chr.
+          en: The Persian Wars are the wars between the Persian empire and the Greeks from 490 to 479 BC.
+      - type: definition
+        term:
+          de: Seemacht
+          en: Sea power
+        explanation:
+          de: Eine Seemacht ist ein Staat, der mit seiner Flotte das Meer und andere Länder beherrscht.
+          en: A sea power is a state that controls the sea and other countries with its fleet.
+      - type: text
+        text:
+          de:
+            "**Ein Bündnis gegen die Perser.** Die Griechen fürchteten, dass die Perser zurückkommen. Deshalb gründete Athen mit
+            vielen Poleis den **Attischen Seebund**. Die Mitglieder zahlten Geld und suchten dafür Schutz. Athen baute
+            mit dem Geld eine große Flotte.
+
+
+            **Athen zwingt die Partner.** Manche Poleis wollten später austreten, zum Beispiel Naxos. Athen wollte Geld
+            und Macht nicht verlieren. Deshalb hielt es sie mit Gewalt im Seebund.
+
+
+            **Athen wird Seemacht.** An Land hatte Sparta die Griechen zum Sieg geführt. Auf dem Meer aber war Athen am
+            stärksten. So wurde Athen die führende **Seemacht**.
+
+
+            **Die Ruderer fordern Mitsprache.** Auf den Schiffen ruderten Tausende ärmere Bürger. Ohne sie fuhr kein
+            Schiff, und sie hatten geholfen, Athen zu retten. Deshalb wollten sie auch mitbestimmen. So bekam das
+            einfache Volk mehr Gewicht. Antike Schriftsteller sagen: Das stärkte die Demokratie.
+
+
+            **Geld für Ämter.** Wer ein Amt übernahm, hatte weniger Zeit zum Arbeiten. Um 450 v. Chr. bekamen Bürger
+            deshalb sogar Geld dafür. Das half ärmeren Bürgern mitzumachen."
+          en:
+            "**An alliance against the Persians.** The Greeks feared that the Persians would return. That is why Athens founded
+            the **Delian League** with many poleis. The members paid money and wanted protection in return. With the
+            money Athens built a large fleet.
+
+
+            **Athens forces its partners.** Later some poleis wanted to leave, for example Naxos. Athens did not want to
+            lose money and power. That is why it kept them in the League by force.
+
+
+            **Athens becomes a sea power.** On land Sparta had led the Greeks to victory. But at sea Athens was the
+            strongest. So Athens became the leading **sea power**.
+
+
+            **The rowers demand a say.** Thousands of poorer citizens rowed on the ships. Without them no ship could
+            sail, and they had helped to save Athens. That is why they wanted a say too. So the ordinary people gained
+            more weight. Ancient writers tell us: this strengthened democracy.
+
+
+            **Pay for offices.** Whoever held an office had less time to work. So about 450 BC citizens even received
+            money for it. This helped poorer citizens to take part."
   - type: section
     id: uebung
     title:
@@ -247,21 +328,22 @@ blocks:
           - de: Gründung des Attischen Seebundes
             en: Founding of the Delian League
         explanation:
-          de: "Reihenfolge: 490 v. Chr. Marathon, 480 Thermopylen und Salamis, 478 Seebund. Thermopylen kommt vor Salamis."
-          en: "Order: 490 BC Marathon, 480 Thermopylae then Salamis, 478 League."
+          de:
+            "Erst kam 490 v. Chr. Marathon. 480 folgten die Thermopylen und danach Salamis. Weil die Perser besiegt waren, aber
+            wiederkommen konnten, entstand 478 der Seebund."
+          en:
+            "First came Marathon in 490 BC. In 480 Thermopylae followed and then Salamis. The Persians were beaten but could
+            return, so the League was founded in 478."
       - id: ruderer
         type: single-choice
         text:
-          de: Nach dem Sieg bei Salamis fordern Ruderer aus armen Familien mehr Mitsprache in Athen. Warum hatte das Gewicht?
-          en: After the victory at Salamis rowers from poor families demand more say in Athens. Why did this carry weight?
+          de:
+            Nach dem Sieg bei Salamis fordern ärmere Bürger, die gerudert hatten, mehr Mitsprache in Athen. Warum konnten die
+            Ruderer das fordern?
+          en:
+            After the victory at Salamis, poorer citizens who had rowed demand more say in Athens. Why could the rowers demand
+            this?
         options:
-          - text:
-              de: Die Flotte hatte Athen gerettet und brauchte sie, deshalb wollten sie mitentscheiden.
-              en: The fleet had saved Athens and needed them, so they wanted a say.
-            correct: true
-            info:
-              de: Wer zum Sieg beitrug, forderte Rechte.
-              en: Those who helped win demanded rights.
           - text:
               de: Reiche Bürger hatten nach dem Sieg freiwillig alle Ämter abgegeben.
               en: Rich citizens had voluntarily given up all offices after the victory.
@@ -277,6 +359,13 @@ blocks:
               de: Sparta war keine Demokratie.
               en: Sparta was not a democracy.
           - text:
+              de: Die Flotte hatte Athen gerettet, und ohne Ruderer fuhr kein Schiff.
+              en: The fleet had saved Athens, and without rowers no ship could sail.
+            correct: true
+            info:
+              de: Wer zum Sieg beitrug, forderte Rechte.
+              en: Those who helped win demanded rights.
+          - text:
               de: Die Perser hatten den Ruderern Land und Ämter versprochen.
               en: The Persians had promised the rowers land and offices.
             correct: false
@@ -284,8 +373,8 @@ blocks:
               de: Die Perser waren Gegner Athens.
               en: The Persians were Athens' enemies.
         explanation:
-          de: "Antike Schriftsteller deuten es so: Die Ruderer der Flotte stärkten die Demokratie."
-          en: "Ancient writers read it this way: the rowers of the fleet strengthened democracy."
+          de: "Ohne Ruderer fuhr kein Schiff. Deshalb konnten sie Mitsprache verlangen."
+          en: "Without rowers no ship could sail. That is why they could demand a say."
       - id: orte-ereignisse
         type: matching
         text:
@@ -314,21 +403,14 @@ blocks:
           - de: Athen und Sparta gründen gemeinsam den Seebund.
             en: Athens and Sparta found the Delian League together.
         explanation:
-          de: Orte und Ereignisse gehören zusammen.
-          en: Places and events belong together.
+          de: Bei Marathon kämpfte Athen an Land, bei Salamis auf dem Meer. Aus Delphi kam der Rat.
+          en: At Marathon Athens fought on land, at Salamis at sea. The advice came from Delphi.
       - id: folgen
         type: single-choice
         text:
-          de: Welche Aussage über die Folgen der Perserkriege lässt sich mit der Seite begründen?
-          en: Which statement about the results of the Persian Wars can be justified with this page?
+          de: Welche Aussage über die Folgen der Perserkriege kannst du mit dieser Seite begründen?
+          en: Which statement about the results of the Persian Wars can you justify with this page?
         options:
-          - text:
-              de: Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund.
-              en: Athens became the leading sea power, and many poleis paid into the League.
-            correct: true
-            info:
-              de: Der Seebund machte Athen mächtig.
-              en: The League made Athens powerful.
           - text:
               de: Athen verlor seine Flotte und musste sie den Spartanern ausliefern.
               en: Athens lost its fleet and had to hand it to the Spartans.
@@ -350,6 +432,13 @@ blocks:
             info:
               de: Das Perserreich blieb bestehen.
               en: The Persian empire remained.
+          - text:
+              de: Athen wurde die führende Seemacht, und viele Poleis zahlten an den Seebund.
+              en: Athens became the leading sea power, and many poleis paid into the League.
+            correct: true
+            info:
+              de: Der Seebund machte Athen mächtig.
+              en: The League made Athens powerful.
         explanation:
-          de: Der Sieg machte Athen stark und gab dem Seebund seine Macht.
-          en: The victory made Athens strong and gave the League its power.
+          de: Athen war nach dem Sieg stark zur See. Deshalb konnte es den Seebund führen und wurde noch mächtiger.
+          en: After the victory Athens was strong at sea. So it could lead the League and grew even more powerful.

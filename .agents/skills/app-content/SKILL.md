@@ -50,12 +50,18 @@ why the fleet and the poorer citizens mattered, then follows who was excluded)
 
 ## Terminology
 
-- Terms: Polis (plural Poleis), Stadtstaat, Kolonie, Mutterstadt, Bürger, Nichtbürger, Metöke, Agora, Volksversammlung,
+- Terms: Polis (plural Poleis), Stadtstaat, Kolonie, Mutterstadt, Bürger, Metöke, Agora, Volksversammlung,
   Rat der 500, Strategen, Scherbengericht, Hellenismus. Each is explained on each page where it first appears and is in
   the glossary (`definition`).
 - German in plain language, "du"; English in plain English, "you", terms as in Key Stage 3 (city-state, metic, ostracism).
 - Years: "753 v. Chr." / "753 BC"; centuries "5. Jahrhundert v. Chr.". No class level.
 - `ordering`: no number of any kind in the options; years belong in the explanation.
+- Style (German after Wolf Schneider, English alike): short sentences, one thought per paragraph, say how statements
+  connect and what drove each side. Clarity and consistency beat brevity; one thing has one name on every page.
+- Before every map, table, diagram, timeline and source card stands a sentence with the question it answers.
+  "Darstellung" only next to a source. Separate "abstimmen" (on a matter) from "wählen" (persons).
+- A chapter where parties act against each other ends with one open task (situation and motives) with a model answer
+  from the chapter (`alexander.yaml`, `theben-lage`; `heute.yaml`, `ruderer-lage`).
 
 ## Exercise patterns
 

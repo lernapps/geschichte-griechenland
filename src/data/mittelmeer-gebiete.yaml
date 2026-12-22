@@ -46,19 +46,19 @@
   x: 392.2
   y: 287.8
 - id: "mutterland"
-  name: { "de": "Mutterland", "en": "Homeland" }
-  kuerzel: "M"
+  name: { "de": "Griechenland", "en": "Greece" }
+  kuerzel: "H"
   muster: 1
   pfad: "M375.9 257.9L388.0 245.4L404.8 245.4L415.7 251.6L422.9 270.5L421.7 289.4L412.0 308.3L402.4 308.3L394.0 302.0L391.6 286.2L386.7 275.2L379.5 270.5Z"
-  x: 404.8
-  y: 259.5
+  x: 370
+  y: 275
 - id: "ionien"
   name: { "de": "Ionien", "en": "Ionia" }
   kuerzel: "I"
   muster: 2
   pfad: "M448.2 262.7L462.7 262.7L465.1 280.0L465.1 294.1L451.8 297.3L448.2 283.1Z"
   x: 485.5
-  y: 276.8
+  y: 293
 - id: "grossgriechenland"
   name: { "de": "Süditalien, Sizilien", "en": "S. Italy, Sicily" }
   kuerzel: "G"
@@ -113,8 +113,8 @@
   kuerzel: "M"
   muster: 3
   pfad: "M377.1 237.5L397.6 224.9L427.7 228.1L427.7 243.8L409.6 250.1L391.6 251.6Z"
-  x: 397.6
-  y: 235.9
+  x: 352
+  y: 218
 - id: "alexanderreich"
   name: { "de": "Reich Alexanders", "en": "Alexander's empire" }
   kuerzel: "X"
@@ -141,7 +141,7 @@
   kuerzel: "W"
   muster: 4
   pfad: "M375.9 257.9L378.3 239.1L397.6 224.9L427.7 228.1L427.7 243.8L422.9 270.5L421.7 289.4L412.0 308.3L402.4 308.3L394.0 302.0L391.6 286.2L386.7 275.2L379.5 270.5Z"
-  x: 396.4
+  x: 370
   y: 264.2
 - id: "pergamon"
   name: { "de": "Reich von Pergamon", "en": "Pergamon" }
