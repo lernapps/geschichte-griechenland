@@ -7,6 +7,11 @@ description:
   en: You compare democracy in Athens with ours and give reasons for your judgement.
 competencies:
   - demokratie-damals-heute
+scope:
+  de: >-
+    Vergleich Athen um 430 v. Chr. und Deutschland heute. In Athen stimmten die Bürger selbst ab (direkte Demokratie), in Deutschland wählen die Wahlberechtigten den Bundestag, der Gesetze macht und die Bundesregierung wählt (repräsentative Demokratie), auch weil nicht alle über jedes Gesetz beraten können. Ein Verfassungsgericht kontrolliert und schützt die Grundrechte aus dem Grundgesetz, auch für Minderheiten. Heute dürfen Staatsbürgerinnen und Staatsbürger ab 18 wählen, Frauen seit 1918; Ausländer dürfen bei Bundestagswahlen nicht wählen. In Athen waren Frauen, Metöken und Sklaven ausgeschlossen. Gemeinsam ist: Das Volk bestimmt mit, und Macht wird kontrolliert. Zur Lage nach Salamis: Athens Flotte hatte die Perser besiegt, Athen wurde führende Seemacht und brauchte seine Schiffe. Ärmere Bürger hatten gerudert und Athen mit gerettet, deshalb forderten sie mehr Mitsprache.
+  en: >-
+    Comparison of Athens about 430 BC and Germany today. In Athens citizens voted themselves (direct democracy); in Germany the voters elect the Bundestag, which makes laws and elects the federal government (representative democracy), also because not everyone can discuss every law. A constitutional court controls and protects the basic rights of the Basic Law, also for minorities. Today citizens aged 18 and over can vote, women since 1918; foreigners cannot vote in Bundestag elections. In Athens women, metics and slaves were excluded. What they share: the people have a say, and power is controlled. The situation after Salamis: the fleet of Athens had defeated the Persians, Athens became the leading sea power and needed its ships. Poorer citizens had rowed and helped to save Athens, so they demanded more say.
 blocks:
   - type: section
     id: einstieg

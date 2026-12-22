@@ -21,3 +21,18 @@ intro:
     Athens, people tell you whether they may have a say.
 languages: [de, en]
 chapters: [viele-staedte, demokratie-athen]
+scope:
+  text:
+    de: >-
+      Die Welt der alten Griechen: viele selbstständige Stadtstaaten (Poleis) und was sie trotzdem verband, Kolonien, Götter und Olympia, Alexander und der Hellenismus. Dazu die Demokratie in Athen: ihre Einrichtungen, die Perserkriege, wer mitbestimmen durfte und ein Vergleich mit Deutschland heute.
+    en: >-
+      The world of the ancient Greeks: many independent city-states (poleis) and what still linked them, colonies, the gods and Olympia, Alexander and Hellenism. Also democracy in Athens: its institutions, the Persian Wars, who could have a say, and a comparison with Germany today.
+  out:
+    - de: Rom und andere Herrschaftsformen
+      en: Rome and other forms of government
+    - de: Sparta im Einzelnen und der Peloponnesische Krieg
+      en: Sparta in detail and the Peloponnesian War
+    - de: Griechische Philosophie
+      en: Greek philosophy
+    - de: Parteien und Politik von heute über den Vergleich mit Athen hinaus
+      en: Today's parties and politics beyond the comparison with Athens

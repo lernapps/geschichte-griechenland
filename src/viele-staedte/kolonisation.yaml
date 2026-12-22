@@ -7,6 +7,11 @@ description:
   en: Why Greeks founded colonies around the Mediterranean.
 competencies:
   - griechische-kolonisation
+scope:
+  de: >-
+    Griechen gründeten Kolonien weit weg von zu Hause. Gründe waren zu wenig Land, Handel mit Metallen und Getreide und Streit in der Heimatstadt. Die Stadt, aus der die Siedler kamen, heißt Mutterstadt. Eine Kolonie war meist eine eigene Polis, blieb aber mit der Mutterstadt verbunden. Um 750 v. Chr. lebten Griechen in Griechenland und Ionien, um 550 v. Chr. auch in Süditalien und Sizilien, in Massalia, in Kyrene und am Schwarzen Meer. Platon vergleicht die Griechen rund ums Meer mit Ameisen oder Fröschen um einen Teich: viele getrennte Gruppen, nicht ein Staat.
+  en: >-
+    Greeks founded colonies far from home. The reasons were too little land, trade in metals and grain, and conflict in the home city. The city the settlers came from is called the mother city. A colony was usually a polis of its own but stayed linked to its mother city. About 750 BC Greeks lived in Greece and Ionia, about 550 BC also in southern Italy and Sicily, in Massalia, in Cyrene and on the Black Sea. Plato compares the Greeks around the sea with ants or frogs round a pond: many separate groups, not one state.
 blocks:
   - type: section
     id: einstieg

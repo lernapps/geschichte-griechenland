@@ -11,6 +11,11 @@ recapTitles:
   geschichte/epochen:
     de: Epochen der Geschichte
     en: Periods of history
+scope:
+  de: >-
+    Wiederholung der Epochen. Die Reihenfolge ist Urgeschichte, Antike, Mittelalter, Neuzeit. Die alten Griechen lebten in der Antike. Die Antike beginnt mit den ersten Hochkulturen, zum Beispiel in Ägypten um 3000 v. Chr. Der Zeitstrahl hebt Griechenland von etwa 800 bis 30 v. Chr. hervor.
+  en: >-
+    Recap of the periods of history. The order is prehistory, ancient times, the Middle Ages, modern times. The ancient Greeks lived in ancient times. Ancient times begin with the first great civilisations, for example in Egypt about 3000 BC. The timeline highlights Greece from about 800 to 30 BC.
 blocks:
   - type: text
     text:
